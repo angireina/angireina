@@ -362,6 +362,52 @@ const mobileModalHistory = (() => {
 })();
 
 /* =============================================
+   CONTACT FORM
+   ============================================= */
+(function() {
+    const form = document.getElementById('contactBriefForm');
+    if (!form) return;
+
+    const status = form.querySelector('[data-form-status]');
+
+    form.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        if (typeof form.reportValidity === 'function' && !form.reportValidity()) {
+            return;
+        }
+
+        const data = new FormData(form);
+        const getValue = (name) => String(data.get(name) || '').trim();
+        const name = getValue('nombre');
+        const email = getValue('email');
+        const brand = getValue('negocio') || 'No indicado';
+        const need = getValue('necesidad');
+        const message = getValue('mensaje');
+
+        const subject = `Consulta web - ${name || 'Nuevo contacto'}`;
+        const body = [
+            'Hola Angi, te escribo desde el formulario de la web.',
+            '',
+            `Nombre: ${name}`,
+            `Email: ${email}`,
+            `Negocio o marca: ${brand}`,
+            `Necesidad: ${need}`,
+            '',
+            'Mensaje:',
+            message
+        ].join('\n');
+
+        window.location.href = `mailto:hola@angireina.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+        if (status) {
+            status.textContent = 'Listo: se abrio tu app de email. Si no se abrio, escribime a hola@angireina.com.';
+            status.classList.add('is-active');
+        }
+    });
+})();
+
+/* =============================================
    SERVICES MODAL
    ============================================= */
 (function() {
