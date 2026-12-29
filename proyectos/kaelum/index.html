@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Primera prenda del perchero. Mantener las medidas de arma() para no pedir dos variantes. -->
+<link rel="preload" as="image" fetchpriority="high"
+ imagesrcset="img/sobrecamisa-grafito-340.webp 340w, img/sobrecamisa-grafito-620.webp 620w, img/sobrecamisa-grafito.webp 991w"
+ imagesizes="(min-width:900px) min(42.565svh, 26.63vw, 511px), (max-height:760px) max(171px, 27.49svh), min(387px, 32.2svh)">
+<title>kælum | Branding, packaging y redes · Angi Reina</title>
+<meta name="description" content="Identidad visual para kælum, marca conceptual de ropa básica. Recorré el diseño del logo, las etiquetas, el packaging y las piezas para redes.">
+  <link rel="icon" href="../../img/reina-icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="kælum | Branding, packaging y redes · Angi Reina">
+  <meta property="og:description" content="Identidad visual para kælum, marca conceptual de ropa básica. Recorré el diseño del logo, las etiquetas, el packaging y las piezas para redes.">
+  <meta property="og:image" content="https://angireina.com/img/reina-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reina, Branding y Social Media">
+  <script>
+    // Continuar el color de la tarjeta desde el primer fotograma.
+    try {
+      const key = "reina:page-transition";
+      const entry = JSON.parse(sessionStorage.getItem(key));
+      sessionStorage.removeItem(key);
+      if (entry?.url === location.href && Date.now() - entry.time < 10000 &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.style.setProperty("--arrive-color", entry.color);
+        document.documentElement.classList.add("is-arriving");
+      }
+    } catch {}
+  </script>
+<style>.cierre {
+--linea: rgba(255, 255, 255, .14);
+--suave: cubic-bezier(.16, 1, .3, 1);position: relative;
+z-index: 10;
+background: #4B2479;
+color: #fff;
+font: 400 16px/1.5 Manrope, system-ui, sans-serif;
+letter-spacing: normal;
+text-transform: none;
+}.cierre *,
+.cierre *::before { box-sizing: border-box; }.cierre h2,
+.cierre h3,
+.cierre p { margin: 0; padding: 0; max-width: none; text-transform: none; }.cierre h2,
+.cierre h3 {
+color: inherit;
+font-family: "Bricolage Grotesque", sans-serif;
+font-weight: 800;
+letter-spacing: -.045em;
+line-height: .95;
+}.cierre a { text-decoration: none; }
+.cierre :focus-visible { outline: 3px solid #CDE343; outline-offset: 4px; }.cierre__ancho {
+max-width: 1200px;
+margin-inline: auto;
+padding-inline: 16px;
+}.cierre__proyectos {
+padding-block: clamp(56px, 11vw, 160px) clamp(80px, 10vw, 140px);
+background: var(--marca);
+}.cierre__proyectos > .cierre__ancho {
+display: grid;
+justify-items: center;
+gap: clamp(32px, 8vw, 72px);
+}.cierre .project-next {
+display: grid;
+grid-template-columns: minmax(0, 1fr) auto;
+align-items: end;
+gap: 10px;
+width: 100%;
+padding: 20px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background-color: var(--next-bg);
+color: var(--next-ink);
+transition: transform 600ms var(--suave);
+}.cierre .project-next[data-theme="light"] { --linea: rgba(26, 23, 48, .18); }
+.cierre__antetitulo { font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.cierre .cierre__antetitulo { text-transform: uppercase; }
+.cierre .cierre__nombre { margin-block: 9px; font-size: 3.2rem; overflow-wrap: anywhere; }
+.cierre .cierre__rubro { margin-bottom: 6px; }
+.cierre__chips { display: flex; flex-wrap: wrap; gap: 6px; }.cierre__chips span {
+padding: 4px 10px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+font-size: 13px;
+line-height: 1.3;
+}.cierre__flecha {
+display: grid;
+place-items: center;
+width: 44px;
+height: 44px;
+border-radius: 50%;
+background: var(--next-ink);
+color: var(--next-bg);
+}.cierre svg { flex: none; width: 14px; height: 14px; transition: transform 360ms var(--suave); }.cierre__contacto { padding-block: 80px 24px; background: #4B2479; scroll-margin-top: 0; }
+.cierre__contacto > .cierre__ancho { display: grid; gap: 12px; }.cierre .cierre__firma {
+justify-self: start;
+margin-bottom: 4px;
+color: #CDE343;
+font: 400 2.6rem/1.1 Sacramento, cursive;
+transform: rotate(-4deg);
+}.cierre__tarjeta {
+padding: 16px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background: rgba(255, 255, 255, .05);
+box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}.cierre__tarjeta h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.cierre__tarjeta h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.cierre .cierre__mensaje { margin-top: 10px; }
+.cierre__acciones { display: grid; gap: 8px; margin-top: 18px; }
+.cierre__redes { display: grid; gap: 12px; }.cierre__boton {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+min-height: 46px;
+padding: 12px 20px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+color: #fff;
+font-size: 13px;
+font-weight: 700;
+transition: transform 360ms var(--suave);
+}.cierre__boton--lima { border-color: transparent; background: #CDE343; color: #1A1730; }
+.cierre__boton--volver { border-color: transparent; background: var(--volver-bg); color: var(--volver-ink); }
+.cierre .cierre__pie { padding: 40px 16px 0; color: rgba(255, 255, 255, .6); font-size: 12px; text-align: center; }@media (min-width: 641px) {
+.cierre__ancho { padding-inline: 24px; }
+.cierre .project-next { align-items: center; padding: 34px 40px; border-radius: 28px; }
+.cierre .cierre__nombre { font-size: clamp(4rem, 7.6vw, 7.4rem); }
+.cierre__flecha { width: 64px; height: 64px; }
+.cierre .cierre__firma { margin-bottom: 0; font-size: clamp(3.4rem, 5.4vw, 5.2rem); }
+.cierre__contacto > .cierre__ancho { gap: 14px; }
+.cierre__tarjeta { padding: 34px; border-radius: 30px; }
+.cierre__tarjeta h2 { font-size: clamp(2.8rem, 4vw, 3.9rem); }
+.cierre__tarjeta h3 { font-size: clamp(2rem, 2.8vw, 2.6rem); }
+.cierre__acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.cierre__redes { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; }
+.cierre__boton { font-size: 14px; }
+.cierre .cierre__pie { padding-top: 24px; }
+}@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+.cierre .project-next:hover { transform: scale(1.01); }
+.cierre .project-next:hover svg { transform: translateX(3px); }
+.cierre__boton:hover { transform: translateY(-1px); }
+}@media (prefers-reduced-motion: reduce) {
+.cierre .project-next, .cierre__boton, .cierre svg { transition: none; }
+}.cierre__pie img { display: inline-block; width: 56px; height: auto; margin-left: 2px; vertical-align: -2px; }@media (prefers-reduced-motion: no-preference) {
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: 300ms; }
+}html:has(dialog:modal) { overflow: hidden; }
+@media (pointer: coarse) {
+#ham, #mmx { min-width: 44px; min-height: 44px; }
+}.page-transition, html.is-arriving::after {
+position: fixed;
+inset: 0;
+z-index: 10000;
+pointer-events: none;
+transform-origin: top left;
+background: var(--page-transition-color, var(--arrive-color));
+}
+@media (prefers-reduced-motion: no-preference) {
+html.is-arriving::after {
+content: "";
+animation: reina-arrival 560ms cubic-bezier(.35,0,.2,1) forwards;
+}
+}
+@keyframes reina-arrival {
+0%, 8% { opacity: 1; }
+100% { opacity: 0; }
+}</style>
+<script defer src="../../js/rutas.js"></script>
+<script defer src="../../js/data.js"></script>
+<script defer src="../../js/cierre.js"></script>
+<script defer src="../../js/animations.js"></script>
+
+<style>@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwDVXplDs.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwA1Xp.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJnecmNE.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJfecg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<style>
+@font-face{font-family:Dotbet;src:url(fonts/dotbet.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/spacemono-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/spacemono-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--gra:#1A1B1E;--pie:#E7E3DA;--cob:#A8532F;--hum:#C9CCD1;--violeta:#3D2178;--lavanda:#BFA8F7;--pear:#D6E84F;--dark:#1C1230;--ivory:#FBF8F1;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--pie);color:var(--gra);font:400 16px/1.65 "Space Mono",ui-monospace,monospace;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%;height:auto}
+h2,h3,.d{font-family:Dotbet,"Space Mono",sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,10.4vw,4rem)}@media(min-width:900px){h2{font-size:clamp(3rem,5.9vw,5.2rem)}}h3{font-size:clamp(1.9rem,3.6vw,3rem)}
+button,input{font:inherit;color:inherit;margin:0}button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--cob);outline-offset:3px}
+section{position:relative;padding:clamp(88px,11vw,170px) 0}.w{width:min(1280px,100% - 40px);margin-inline:auto}
+.osc{background:var(--gra);color:var(--pie)}.hu{background:var(--hum)}
+.h{display:flex;align-items:center;gap:12px;margin-bottom:22px;font-weight:700;font-size:17px}.h::before{content:"";width:14px;height:14px;background:var(--cob)}
+.lead{max-width:34em;font-size:clamp(1rem,1.25vw,1.12rem)}
+.cab{display:grid;gap:34px}@media(min-width:900px){.cab{grid-template-columns:7fr 5fr;gap:40px 70px;align-items:end}}
+.lg{display:block;background:currentColor;aspect-ratio:1200/311;-webkit-mask:url(img/logo.svg) center/contain no-repeat;mask:url(img/logo.svg) center/contain no-repeat}
+.skip{position:fixed;left:16px;top:-80px;z-index:60;padding:12px 20px;background:var(--pie)}.skip:focus{top:16px}
+.fo{display:block;width:100%;overflow:hidden}.fo img{width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+  <link rel="canonical" href="https://angireina.com/proyectos/kaelum/">
+  <meta property="og:url" content="https://angireina.com/proyectos/kaelum/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Angi Reina">
+  <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://angireina.com/#sitio","url":"https://angireina.com/","name":"Angi Reina","publisher":{"@id":"https://angireina.com/#angi"}},{"@type":"Person","@id":"https://angireina.com/#angi","name":"Angi Reina","alternateName":["reinabyangi","Reina by Angi"],"url":"https://angireina.com/sobre-mi/","image":"https://angireina.com/img/cv/angi.webp","jobTitle":"Diseñadora gráfica y community manager","description":"Diseñadora gráfica y community manager venezolana que vive en Villa Gobernador Gálvez, Argentina.","address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","nationality":{"@type":"Country","name":"Venezuela"},"knowsLanguage":["es","en"],"sameAs":["https://www.instagram.com/reinabyangi/"],"knowsAbout":["Diseño gráfico","Branding","Identidad visual","Rediseño de logo","Packaging","Gestión de redes sociales","Community management","Edición de videos","Contenido con inteligencia artificial","Tiendanube"]},{"@type":"ProfessionalService","@id":"https://angireina.com/#reina","name":"Reina · Angi Reina","url":"https://angireina.com/","description":"Servicio freelance de Angi Reina: branding, identidad visual y contenido para redes para PyMEs locales e internacionales.","image":"https://angireina.com/img/reina-compartir.png","logo":"https://angireina.com/img/logos/reina.svg","founder":{"@id":"https://angireina.com/#angi"},"address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","sameAs":["https://www.instagram.com/reinabyangi/"],"areaServed":["Villa Gobernador Gálvez","Rosario","Santa Fe","Argentina","Chile","Italia","Estados Unidos"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding e identidad visual","description":"Logo, colores, tipografías y aplicaciones para tu marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social media y community management","description":"Contenido para redes y community management, alineado a la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Edición de videos","description":"Edición de videos para redes, con la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tiendas online en Tiendanube","description":"Armado de tienda online en Tiendanube con la imagen de la marca.","provider":{"@id":"https://angireina.com/#reina"}}}]}},{"@type":"WebPage","url":"https://angireina.com/proyectos/kaelum/","name":"kælum | Branding, packaging y redes · Angi Reina","description":"Identidad visual para kælum, marca conceptual de ropa básica. Recorré el diseño del logo, las etiquetas, el packaging y las piezas para redes.","inLanguage":"es-AR","isPartOf":{"@id":"https://angireina.com/#sitio"},"mainEntity":{"@type":"CreativeWork","name":"kælum","description":"kælum es una marca conceptual de ropa básica con un detalle street. Diseñé el logo, las etiquetas, el packaging y las redes.","creator":{"@id":"https://angireina.com/#angi"},"genre":"Proyecto conceptual","about":"Branding, packaging y redes","image":"https://angireina.com/img/inicio/kaelum-800.webp"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://angireina.com/"},{"@type":"ListItem","position":2,"name":"Proyectos","item":"https://angireina.com/proyectos/"},{"@type":"ListItem","position":3,"name":"kælum","item":"https://angireina.com/proyectos/kaelum/"}]}]}</script>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;z-index:30;top:14px;left:50%;translate:-50% 0;width:min(1200px,100% - 32px);height:64px;padding:0 10px 0 22px;display:flex;align-items:center;justify-content:space-between;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(28,18,48,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ivory);font:600 16px Poppins,sans-serif}
+.nav img{width:96px}.nav ul{display:none;gap:4px}.nav ul a,.mm a{color:inherit;text-decoration:none}.nav ul a{display:block;padding:11px 17px;border-radius:99px}.nav ul a:hover,.nav ul a[aria-current]{background:rgba(255,255,255,.16)}
+.ham{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--pear);color:var(--dark)}.ham svg{width:20px}
+@media(min-width:700px){.nav ul{display:flex}.ham{display:none}}
+.mm{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:14px 16px;border:0;background:rgba(28,18,48,.96);color:var(--ivory)}.mm header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px 9px 22px}.mm img{width:96px}.mm ul{display:grid;gap:10px;margin-top:20px}.mm li a{display:block;padding:18px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);font:800 26px "Bricolage Grotesque",sans-serif}
+
+.cm{position:fixed;z-index:29;left:50%;translate:-50% 0;bottom:max(12px,env(safe-area-inset-bottom));width:min(460px,100% - 32px);height:62px;background:var(--pie);color:var(--gra);border:2px solid var(--gra);box-shadow:0 0 0 2px var(--pie);visibility:hidden;transition:transform .5s cubic-bezier(.3,.9,.25,1)}.cm.on{visibility:visible}.cm.re{transform:translateY(calc(100% - 6px))}.cm.re:focus-within,.cm.re:hover{transform:none}
+.cm ul{display:flex;height:100%;overflow-x:auto;scrollbar-width:none;padding:0 calc(50% - 56px);touch-action:pan-x}.cm ul::-webkit-scrollbar{display:none}
+.cm li{flex:0 0 112px}.cm a{display:grid;align-content:end;justify-items:center;height:100%;padding-bottom:6px;color:inherit;text-decoration:none;font-size:14px;line-height:1.2;background:linear-gradient(var(--gra),var(--gra)) 50% 0/2px 15px no-repeat,repeating-linear-gradient(90deg,var(--gra) 0 1px,transparent 1px 14px) 0 0/112px 7px no-repeat}.cm a b{font-size:15px}
+.cm::after{content:"";position:absolute;left:50%;translate:-50% 0;top:-9px;width:4px;height:26px;background:var(--cob);pointer-events:none}.cm a:focus-visible{outline-offset:-4px}
+.ver{margin:auto;padding:0;border:0;background:none;max-width:calc(100% - 24px);max-height:calc(100% - 24px);overflow:visible}.ver::backdrop{background:rgba(26,27,30,.92)}.ver img{max-width:100%;max-height:calc(100dvh - 40px)}.ver .x{position:absolute;right:0;top:0;width:48px;height:48px;background:var(--cob);color:var(--pie);display:grid;place-items:center}.x svg{width:20px}
+</style>
+<a class="skip" href="#ficha">Ir al manual</a>
+<nav class="nav" aria-label="Navegación principal"><a href="../../" aria-label="Reina, inicio"><img src="../../img/logos/reina.svg" alt="" width="96" height="31"></a><ul><li><a href="../../proyectos/" aria-current="page">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul><button class="ham" id="ham" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></nav>
+<dialog class="mm" id="mm" aria-label="Menú"><header><img src="../../img/logos/reina.svg" alt="Reina" width="96" height="31"><button class="ham" id="mmx" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><ul><li><a href="../../proyectos/">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul></dialog>
+
+
+<nav class="cm" id="cm" aria-label="Manual de kælum, por horas"><ul id="cmu"></ul></nav>
+<dialog class="ver" id="ver" aria-label="Pieza de cerca"><img alt=""><button class="x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></dialog>
+
+<style>
+.hero{padding:0;height:100svh;min-height:620px;max-height:1200px;overflow:hidden;isolation:isolate;background:linear-gradient(105deg,#DDD4C9,#CDC1B4 70%,#C3B6A8)}
+.sol{position:absolute;z-index:-1;inset:-70% -40%;background:repeating-linear-gradient(90deg,rgba(255,248,232,.55) 0 7vw,transparent 7vw 11vw);-webkit-mask:linear-gradient(100deg,transparent 38%,#000 52%,#000 66%,transparent 82%);mask:linear-gradient(100deg,transparent 38%,#000 52%,#000 66%,transparent 82%);transform:rotate(-24deg);filter:blur(9px)}
+.hero>.lg{position:absolute;left:20px;right:20px;top:calc(104px + 44px + 41svh + 26px)}
+.rie{position:absolute;inset:0;touch-action:pan-y;cursor:grab}.rie.ag{cursor:grabbing}.rie::before{content:"";position:absolute;left:0;right:0;top:104px;height:7px;background:linear-gradient(#4a4b50,#1A1B1E 45%,#0e0f11);box-shadow:0 12px 14px rgba(60,44,30,.28)}
+.pr{position:absolute;left:0;top:104px;width:0;height:0;will-change:transform;pointer-events:none}.pr img{position:absolute;max-width:none;filter:drop-shadow(-16px 18px 16px rgba(60,44,30,.34));-webkit-user-drag:none}.pr svg{position:absolute;overflow:visible;left:0;top:0;fill:none;stroke:#1f2023;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.hp{position:absolute;inset:auto 0 0;padding:0 20px 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;pointer-events:none}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;font:600 14px/1.3 Poppins,sans-serif;background:var(--pear);color:var(--dark)}.hp h1{margin:8px 0 0;font:800 clamp(3rem,8vw,6rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em}.hp p{margin-top:8px;font:600 15px/1.4 Poppins,sans-serif}
+.ir{pointer-events:auto;flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1.5px solid var(--gra);color:var(--gra)}.ir svg{width:20px}
+@media(max-width:899px) and (max-height:760px){.hero>.lg{top:calc(104px + 44px + 35svh + 16px)}.hp{padding-bottom:18px}.hp h1{font-size:2.6rem}}
+@media(min-width:900px){.hero>.lg{left:max(32px,calc((100vw - 1280px)/2));right:auto;width:min(48vw,680px);top:26%}.hp{padding:0 max(32px,calc((100vw - 1280px)/2)) 44px}}
+</style>
+<section class="hero" data-transition-cover="kaelum" id="inicio"><div class="sol"></div>
+ <span class="lg" role="img" aria-label="Logo de kælum"></span>
+ <div class="rie" id="rie" aria-hidden="true"></div>
+ <div class="hp"><div><span class="tag">Marca conceptual</span><h1>kælum</h1><p>Ropa básica · Branding, packaging y redes</p></div><a class="ir" href="#ficha" aria-label="Bajar al proyecto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a></div>
+</section>
+
+<style>
+#ficha{padding:clamp(100px,9vw,130px) 0 clamp(64px,9vw,130px);color:var(--gra);background:repeating-linear-gradient(116deg,rgba(255,255,255,.035) 0 2px,transparent 2px 5px),repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 1px,transparent 1px 4px),#232428}
+.fic{position:relative;width:min(1040px,100% - 32px);margin:auto;padding:38px 30px 34px;background:repeating-linear-gradient(0deg,rgba(26,27,30,.028) 0 1px,transparent 1px 3px),var(--pie)}
+.fic>svg{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);overflow:visible;pointer-events:none}.fic>svg .hi{stroke:var(--gra);stroke-width:2.2;stroke-dasharray:9 7;opacity:.72}.fic>svg .rv{stroke:#fff;stroke-width:12;stroke-dasharray:1;stroke-dashoffset:0}
+.fic.pre .rv{stroke-dashoffset:1}.fic.cose .rv{transition:stroke-dashoffset 1.9s cubic-bezier(.45,.05,.3,1)}
+.fic .lg{width:min(46%,210px);margin-bottom:24px}
+.fic dl>div{padding:18px 0 20px;border-top:2px solid var(--gra)}.fic dl>div:last-child{padding-bottom:6px}.fic dt{font:400 clamp(1.7rem,2.9vw,2.2rem)/1.22 Dotbet,"Space Mono",sans-serif;letter-spacing:-.02em;margin-bottom:12px;text-wrap:balance}.fic dd{font-size:clamp(1.16rem,1.75vw,1.45rem);line-height:1.5;text-wrap:pretty}
+.fic ul{display:flex;gap:26px;margin-top:18px}.fic li svg{display:block;width:44px}
+.wsp{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;width:min(400px,100% - 72px);min-height:92px;margin:0 auto;padding:18px 22px;background:repeating-linear-gradient(0deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px),#9C4A28;color:#FBF8F1;font-weight:700;font-size:1.2rem;line-height:1.25;text-align:center;text-decoration:none;transition:background-color .3s}.wsp::before{content:"";position:absolute;inset:9px;border:2px dashed rgba(251,248,241,.6);border-top:0}.wsp:hover{background-color:#853D1F}.wsp:focus-visible{outline-color:var(--pie)}
+@media(min-width:760px){.fic{padding:58px 62px 50px}.fic .lg{margin-bottom:34px}.fic dl>div{display:grid;grid-template-columns:minmax(0,12.5rem) 1fr;gap:30px;padding:26px 0 28px}.fic dt{margin:0}}
+@media(min-width:1000px){.fic dl>div{grid-template-columns:minmax(0,18.5rem) 1fr;gap:30px}}
+@media(max-width:380px){.fic{padding-inline:26px}.wsp{width:calc(100% - 56px);padding-inline:12px;font-size:1.1rem}}
+</style>
+<section id="ficha" aria-label="kælum en pocas palabras"><div class="fic" id="fic"><svg fill="none" aria-hidden="true"><mask id="mh" maskUnits="userSpaceOnUse" x="-10" y="-10" width="3000" height="3000"><rect class="rv" width="100%" height="100%" pathLength="1"/></mask><rect class="hi" width="100%" height="100%" mask="url(#mh)"/></svg>
+ <span class="lg" aria-hidden="true"></span>
+ <dl><div><dt>te presento a kælum</dt><dd>Ropa básica con un detalle street, de la que te ponés sin pensarlo mucho. Es una marca conceptual, la creé yo.</dd></div>
+ <div><dt>lo que hice</dt><dd>El logo, las etiquetas, el packaging y las redes. Pensé hasta la frase que leés cuando abrís la caja.<ul aria-hidden="true"><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 7v34M38 9 12 27M20 22l18 19"/></svg></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5h18l7 8v30H8V13z"/><circle cx="24" cy="15" r="3.4"/><path d="M16 28h16M16 35h10"/></svg></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 17 24 8l18 9v18l-18 8-18-8zM6 17l18 8 18-8M24 25v18"/></svg></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M13 4h22v40H13z"/><path d="M24 31s-6-3.6-6-7.6c0-3.4 4.4-4.2 6-1.3 1.600-2.900 6-2.100 6 1.300 0 4-6 7.600-6 7.600z"/></svg></li></ul></dd></div>
+ <div><dt>lo que quería mostrar</dt><dd>Que una remera básica puede sentirse especial. Si vendés ropa online, el momento de abrir el paquete también habla de tu marca.</dd></div></dl></div>
+ <a class="wsp" href="https://wa.me/5493417836449?text=Hola%20Angi%2C%20vi%20k%C3%A6lum%20y%20tengo%20una%20marca%20de%20ropa." target="_blank" rel="noopener">Escribime por WhatsApp</a>
+</section>
+
+<style>
+#idea{padding-bottom:0}.prb{position:relative;height:clamp(600px,96svh,980px);margin-top:clamp(44px,6vw,90px);background:linear-gradient(105deg,#DDD4C9,#CDC1B4 70%,#C6B9AB);overflow:hidden;--u:calc(clamp(600px,96svh,980px)/2690)}
+.ru{position:absolute;left:0;right:0;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.ru.ag{cursor:grabbing}.ru>*{position:absolute;left:50%;will-change:transform,opacity}.ru img{max-width:none;-webkit-user-drag:none;pointer-events:none}
+.r1{top:calc(var(--u)*200);height:calc(var(--u)*1130);z-index:2}.r1 img{filter:drop-shadow(0 calc(var(--u)*24) calc(var(--u)*22) rgba(40,30,22,.34))}.r2{z-index:1;top:calc(var(--u)*1120);height:calc(var(--u)*1370)}.r2 img{filter:drop-shadow(0 calc(var(--u)*26) calc(var(--u)*30) rgba(40,30,22,.26))}
+.r1 img{transform-origin:50% calc(var(--u)*995)}.r2 img{transform-origin:50% calc(var(--u)*75)}
+.fl{position:absolute;z-index:3;width:52px;height:52px;display:grid;place-items:center;background:var(--pie);color:var(--gra);translate:0 -50%}.fl svg{width:20px}.fl:hover{background:var(--gra);color:var(--pie)}.fl.a{left:0}.fl.b{right:0}
+.nl{display:grid;gap:10px 40px;padding-block:34px 0}.nl .d{font-size:clamp(2.4rem,9vw,5.4rem);line-height:1}.nl p b{font-weight:700}@media(min-width:900px){.nl{grid-template-columns:7fr 5fr;align-items:center;padding-block:50px 0}}
+.dosf{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(56px,7vw,100px)}.dosf .fo{aspect-ratio:3/4}@media(max-width:699px){.dosf{grid-template-columns:1fr 1fr}.dosf .fo:first-child{grid-column:1/3;aspect-ratio:1}}
+</style>
+<section id="idea"><div class="w">
+ <p class="h">09:00</p><div class="cab"><h2>básicos que no decepcionan.</h2><div class="lead"><p>¿Viste esas mañanas en que nada combina con nada? kælum va para el otro lado: pocas prendas, en pocos tonos, para que agarres lo primero del placard y quede bien. En este, todo combina con todo.</p><p style="margin-top:16px">La presenté como un drop, que es un lanzamiento con día y hora. Por eso esta página también va por horas: arrancamos a las 9 y terminamos a las 20.</p></div></div>
+</div>
+ <div class="prb" id="prb"><div class="ru r1" id="r1" tabindex="0" role="group" aria-label="Elegir la prenda de arriba"></div><div class="ru r2" id="r2" tabindex="0" role="group" aria-label="Elegir el pantalón"></div>
+ <button class="fl a" id="a1" style="top:calc(var(--u)*640)" aria-label="Prenda de arriba anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button><button class="fl b" id="b1" style="top:calc(var(--u)*640)" aria-label="Prenda de arriba siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button><button class="fl a" id="a2" style="top:calc(var(--u)*1800)" aria-label="Pantalón anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button><button class="fl b" id="b2" style="top:calc(var(--u)*1800)" aria-label="Pantalón siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button></div>
+ <div class="w nl"><p class="d" id="nn"></p><p aria-live="polite" id="nt" class="lead"></p></div>
+ <div class="dosf"><button class="fo" data-v="tonos"><img src="img/tonos.webp" srcset="img/tonos-s.webp 738w,img/tonos.webp 1303w,img/tonos-2x.webp 2172w" sizes="(min-width:700px) 34vw,100vw" alt="Tres chicos con el mismo conjunto en grafito, piedra y humo" loading="lazy"></button><button class="fo" data-v="look"><img src="img/look.webp" srcset="img/look-s.webp 640w,img/look.webp 1129w,img/look-2x.webp 1882w" sizes="(min-width:700px) 38vw,60vw" alt="Sobrecamisa humo con pantalón piedra" style="object-position:50% 78%" loading="lazy"></button><button class="fo" data-v="conjunto"><img src="img/conjunto.webp" srcset="img/conjunto-s.webp 738w,img/conjunto.webp 1303w,img/conjunto-2x.webp 2172w" sizes="(min-width:700px) 34vw,50vw" alt="Conjunto grafito con remera blanca" loading="lazy"></button></div></section>
+
+<style>
+@media(min-width:900px){.tel.tel{height:clamp(420px,64svh,660px)}}.tel{position:relative;height:clamp(240px,40svh,420px);margin-top:clamp(44px,6vw,80px);touch-action:pan-y;cursor:ew-resize}.tel canvas{position:absolute;inset:0;width:100%;height:100%}.tel input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}.tel:focus-within{outline:3px solid var(--cob)}
+.vs{display:grid;grid-template-columns:1fr 1fr}.vs div{display:grid;place-items:center;aspect-ratio:4/3;padding:15%;background:var(--b);color:var(--i)}.vs .lg{width:100%}@media(min-width:900px){.vs{grid-template-columns:repeat(4,1fr)}}
+.s-logo{padding-bottom:0}
+</style>
+<section class="osc s-logo" id="logo"><div class="w"><p class="h">10:00</p><div class="cab"><h2>dos letras, una sola costura.</h2><p class="lead">Mirá la a y la e: comparten el mismo trazo, como dos telas cosidas. Ahí está la personalidad del nombre. El resto lo dejé grueso y simple a propósito, porque el mismo logo se tiene que leer en una bolsa grande y también tejido en una etiqueta chiquita.</p></div></div>
+ <div class="tel" id="tel" role="img" aria-label="El logo de kælum tejido punto por punto"><canvas id="tc"></canvas><input type="range" min="0" max="100" value="60" aria-label="Tejer el logo"></div>
+ <div class="vs"><div style="--b:var(--pie);--i:var(--gra)"><span class="lg"></span></div><div style="--b:var(--gra);--i:var(--pie)"><span class="lg"></span></div><div style="--b:var(--hum);--i:var(--gra)"><span class="lg"></span></div><div style="--b:var(--cob);--i:var(--pie)"><span class="lg"></span></div></div>
+</section>
+
+<style>
+.eti{display:grid;gap:34px;margin-top:clamp(44px,6vw,90px);justify-items:center}
+.tg{position:relative;width:min(100%,350px);padding:112px 28px 30px;background:var(--pie);clip-path:polygon(44px 0,calc(100% - 44px) 0,100% 44px,100% 100%,0 100%,0 44px)}.tg::before{content:"";position:absolute;left:50%;top:36px;translate:-50% 0;width:42px;height:42px;border:9px solid var(--cob);border-radius:50%;background:var(--hum)}
+.tg dl div{display:grid;grid-template-columns:92px 1fr;padding:12px 0;border-top:2px solid var(--gra);line-height:1.4}.tg dl div:last-child{border-bottom:2px solid var(--gra)}
+.tl{display:flex;justify-content:space-between;margin:22px 0}.tl button{width:60px;height:60px;border-radius:50%;border:2.5px solid var(--gra);transition:background .45s,color .45s,border-color .45s,scale .45s cubic-bezier(.2,1.5,.4,1);font:400 24px/1 Dotbet,sans-serif;text-align:center}.tl button[aria-pressed=true]{background:var(--cob);border-color:var(--cob);color:var(--pie);scale:1.1}
+.bar{height:58px;width:72%;background:var(--bg)}.tg small{font-size:14px}
+.cu{width:100%;background:var(--f);transition:background .7s;padding:0 0 46px;position:relative}.cu::before{content:"";display:block;height:74px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 3px,rgba(255,255,255,.07) 3px 9px);border-bottom:3px dashed rgba(0,0,0,.28);margin-bottom:34px}
+.wo{width:78%;margin:auto;padding:26px 0 18px;background:#101114;color:var(--pie);outline:2px dashed rgba(231,227,218,.5);outline-offset:-10px;text-align:center}.wo .lg{width:62%;margin:auto}.wo p{margin-top:12px;font-size:clamp(11px,3vw,15px)}.pes{display:grid;place-items:center;width:23%;aspect-ratio:.92;margin:auto;background:var(--cob);color:var(--pie);font:400 clamp(2.4rem,9vw,4rem)/1 Dotbet,sans-serif;outline:2px dashed rgba(231,227,218,.6);outline-offset:-9px}
+.tn{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tn button{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px 6px 8px;border:2px solid var(--gra)}.tn i{width:30px;height:30px;background:var(--c);border:1.5px solid currentColor}.tn button[aria-pressed=true]{background:var(--gra);color:var(--pie)}
+.par{display:grid;gap:6px;margin-top:clamp(50px,7vw,100px)}.par .fo{aspect-ratio:4/5}@media(min-width:900px){.eti{grid-template-columns:5fr 7fr;align-items:center;gap:80px}.par{grid-template-columns:5fr 7fr}.par .fo{aspect-ratio:auto;height:640px}}
+</style>
+<section class="hu" id="etiquetas"><div class="w"><p class="h">11:00</p><div class="cab"><h2>todo claro desde la etiqueta.</h2><p class="lead">Cuando agarrás una etiqueta, casi siempre buscás algo puntual. Por eso la armé como una ficha, con todo en orden: qué es, de qué está hecha y cuál es tu talle. El cobre marca lo que buscás primero, así no tenés que dar vuelta la prenda entera.</p></div>
+ <div class="eti" id="eti"><div class="tg"><dl><div><dt>prenda</dt><dd>Remera básica</dd></div><div><dt>fit</dt><dd>Regular</dd></div><div><dt>tela</dt><dd>Algodón peinado</dd></div><div><dt>peso</dt><dd>220 g/m²</dd></div><div><dt>color</dt><dd id="ec"></dd></div></dl><div class="tl" id="tl" role="group" aria-label="Talle"></div><div class="bar" id="bar"></div><small id="cod"></small></div>
+ <div style="width:100%"><div class="cu" id="cu"><div class="wo"><span class="lg"></span><p>100% algodón · lavar al revés</p></div><div class="pes" id="pes">M</div></div><div class="tn" id="tn" role="group" aria-label="Tono"></div></div></div>
+ <div class="par"><button class="fo" data-v="etiquetas"><img src="img/etiquetas.webp" srcset="img/etiquetas-s.webp 738w,img/etiquetas.webp 1303w,img/etiquetas-2x.webp 2172w" sizes="(min-width:900px) 42vw,100vw" alt="Etiquetas colgantes de kælum en grafito y piedra, con soga y ojal cobre" loading="lazy"></button><button class="fo" data-v="cuello"><img src="img/cuello.webp" srcset="img/cuello-s.webp 985w,img/cuello.webp 1738w,img/cuello-2x.webp 2896w" sizes="(min-width:900px) 66vw,166vw" alt="Etiqueta tejida en el cuello, con el talle M en cobre" loading="lazy"></button></div>
+</div></section>
+
+<style>
+.gri{display:grid;grid-template-columns:repeat(var(--n),1fr);margin-top:clamp(44px,6vw,80px);cursor:pointer;touch-action:manipulation}.gri i{aspect-ratio:1;background:var(--c)}.gri{position:relative}.gri b{position:absolute;left:0;top:0;width:calc(100%/var(--n));aspect-ratio:1;background:var(--cob);transform:translate(calc(var(--cx)*100%),calc(var(--cy)*100%));transition:transform .75s cubic-bezier(.3,.9,.25,1)}
+.chi{display:grid;gap:0;margin-top:clamp(40px,5vw,70px)}.chi button{display:grid;grid-template-columns:64px 1fr;gap:4px 20px;padding:18px 0;border-top:2px solid var(--gra);align-items:start;width:100%}.chi i{grid-row:1/3;width:64px;height:64px;background:var(--c);border:2px solid var(--gra)}.chi b{font:400 1.8rem/1 Dotbet,sans-serif}.chi span{grid-column:2}.chi em{font-style:normal;font-weight:700}
+@media(min-width:900px){.chi{grid-template-columns:repeat(4,1fr);gap:30px}.chi button{grid-template-columns:1fr;align-content:start}.chi i{grid-row:auto;width:100%;height:120px;margin-bottom:12px}.chi span{grid-column:1}}
+.s-color{padding-bottom:clamp(88px,9vw,140px)}
+</style>
+<section class="s-color" id="color"><div class="w"><p class="h">12:00</p><div class="cab"><h2>tres neutros y un solo cobre.</h2><p class="lead">Grafito, piedra y humo son los tranquilos del grupo, y por eso se llevan bien entre ellos. El cobre aparece poco, y siempre por algo: el talle, el sello, un botón. Como es el único que levanta la voz, sabés al toque adónde mirar.</p></div></div>
+ <div class="gri" id="gri" aria-hidden="true"></div><div class="w"><div class="chi" id="chi"></div></div></section>
+
+<style>
+.cin{display:grid;margin-top:clamp(44px,6vw,80px);overflow:hidden}.cin div{white-space:nowrap;overflow:hidden;background:var(--b);color:var(--i)}.cin p{display:inline-block;will-change:transform}.cin .c1{font:400 clamp(4.6rem,14vw,12rem)/1.32 Dotbet,"Space Mono",sans-serif;letter-spacing:-.02em}.cin .c2{font-weight:700;font-size:clamp(1.2rem,2.6vw,2.2rem);line-height:2.5}.cin s{text-decoration:none;display:inline-block;width:.32em;height:.32em;margin:0 .42em;background:var(--cob);vertical-align:.14em}.cin .c2 s{background:var(--pie)}.cin u{text-decoration:none;display:inline-block;rotate:180deg}
+.esc{display:grid;gap:34px;margin-top:44px}.esc label{display:block;font-size:15px}.esc input{display:block;width:100%;margin:8px 0 14px;padding:10px 0;border:0;border-bottom:3px solid var(--pie);border-radius:0;background:none;min-height:62px;user-select:text;-webkit-user-select:text}.esc input:focus{outline:0;border-color:var(--cob)}#i1{font:400 clamp(1.9rem,4vw,3rem)/1.2 Dotbet,"Space Mono",sans-serif}#i2{font-size:clamp(1.05rem,2vw,1.4rem);font-weight:700}@media(min-width:900px){.esc{grid-template-columns:1fr 1fr;gap:70px}}
+</style>
+<section class="osc" id="letra"><div class="w"><p class="h">13:00</p><div class="cab"><h2>una para decirlo, otra para explicarlo.</h2><p class="lead">Elegí dos letras que se reparten el trabajo. Dotbet tiene curvas anchas y habla igual que el logo, así que dice las frases cortas. Space Mono parece salida de una impresora de etiquetas, y se ocupa de los datos. Las probé donde más van a viajar: en la cinta de las cajas.</p></div></div>
+ <div class="cin" id="cin" aria-hidden="true"><div style="--b:var(--pie);--i:var(--gra)"><p class="c1"></p></div><div style="--b:var(--cob);--i:var(--pie)"><p class="c2"></p></div><div style="--b:#26272b;--i:var(--pie)"><p class="c1"></p></div></div>
+ <div class="w esc"><div><label for="i1">Dotbet</label><input id="i1" maxlength="30" autocomplete="off" spellcheck="false" value="no decepciona"><p>La uso en títulos y frases cortas, siempre en minúscula, como el logo.</p></div><div><label for="i2">Space Mono</label><input id="i2" maxlength="60" autocomplete="off" spellcheck="false" value="drop 01 · remeras básicas · 220 g/m²"><p>La uso en talles, telas, horarios y todo lo que quieras consultar rápido.</p></div></div>
+</section>
+
+<style>
+.pro{display:grid;gap:30px;margin-top:clamp(44px,6vw,80px)}.mesa{position:relative;width:100%;aspect-ratio:10/11;overflow:hidden;background:#F3F0E9;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;--c:50%}.mesa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none}
+.mesa .pla{clip-path:inset(0 calc(100% - var(--c)) 0 0)}.mesa i{position:absolute;top:0;bottom:0;left:var(--c);width:4px;margin-left:-2px;background:var(--cob)}.mesa i::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:64px;translate:-50% -50%;background:var(--cob)}
+.mesa span{position:absolute;bottom:14px;padding:4px 10px;background:var(--gra);color:var(--pie);font-size:15px}.mesa .e1{left:14px;background:var(--pie);color:var(--gra);border:2px solid var(--gra)}.mesa .e2{right:14px}.mesa input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}.mesa:focus-within{outline:3px solid var(--cob)}
+.pzs{display:flex;flex-wrap:wrap;gap:8px}.pzs button{min-height:48px;padding:6px 16px;border:2px solid var(--gra);transition:background .4s,color .4s}.pzs button[aria-pressed=true]{background:var(--gra);color:var(--pie)}.pzt{min-height:17.5em}@media(min-width:600px){.pzt{min-height:12em}}.pzt h3{margin:26px 0 14px}
+@media(min-width:900px){.pro{grid-template-columns:7fr 5fr;gap:70px;align-items:start}.mesa{aspect-ratio:auto;height:min(80svh,56vw)}.pzs{flex-direction:column;gap:0}.pzs button{border:0;border-top:2px solid var(--gra);padding:14px 10px}.pzs button:last-child{border-bottom:2px solid var(--gra)}}
+</style>
+<section id="proceso"><div class="w"><p class="h">15:00</p><div class="cab"><h2>primero, el plano.</h2><p class="lead">Antes de cada foto hubo un archivo como estos. Diseñé cada pieza plana, a escala y con todos sus textos, y recién después la llevé a una imagen. Te dejo el diseño y la foto juntos, para que veas la parte que casi nunca se muestra.</p></div>
+ <div class="pro" id="pro"><div class="mesa" id="mesa"><img class="fot" alt=""><img class="pla" alt=""><i></i><span class="e1">diseño</span><span class="e2">foto</span><input type="range" min="0" max="100" value="50" aria-label="Pasar del diseño a la foto"></div>
+ <div><div class="pzs" id="pzs" role="group" aria-label="Pieza"></div><div class="pzt" aria-live="polite"><h3 id="pzn"></h3><p class="lead" id="pzx"></p></div></div></div>
+</div></section>
+
+<style>
+.s-pack{padding:0;background:#C8C4BE}.pk{display:grid}.pk .im{position:relative}.pk .im img{width:100%}.pk .mk{position:absolute;border:3px solid var(--cob);left:var(--x);top:var(--y);width:var(--a);aspect-ratio:1;transition:left .8s cubic-bezier(.3,.9,.25,1),top .8s cubic-bezier(.3,.9,.25,1)}
+.pi{padding:56px 20px 88px;display:grid;gap:26px;align-content:center;background:var(--pie)}.lup{width:min(100%,520px);aspect-ratio:1;background-repeat:no-repeat;background-size:var(--z);background-position:var(--p);transition:background-position .9s cubic-bezier(.3,.9,.25,1)}.fil button{display:grid;grid-template-columns:7.6em 1fr;gap:14px;width:100%;padding:14px 8px;min-height:52px;border-top:2px solid var(--gra)}.fil button b::before{content:"";display:inline-block;width:10px;height:10px;margin-right:10px;background:none}.fil button[aria-pressed=true]{background:var(--gra);color:var(--pie)}.fil button[aria-pressed=true] b::before{background:var(--cob)}
+.pi h2{font-size:clamp(1.9rem,9.2vw,3.6rem)}@media(min-width:900px){.pi h2{font-size:clamp(2.4rem,4.1vw,3.7rem)}}.tri{width:100%;aspect-ratio:1086/620}.tri img{object-position:50% 56%}
+@media(min-width:900px){.pk{grid-template-columns:1fr 1fr}.pk .im{overflow:hidden}.pk .im img{height:100%;object-fit:cover}.pi{padding:90px max(32px,calc((100vw - 1280px)/2)) 90px 60px}.lup{width:min(100%,360px)}}
+</style>
+<section class="s-pack" id="pack"><div class="pk" id="pk"><div class="im"><img src="img/pack.webp" srcset="img/pack-s.webp 738w,img/pack.webp 1303w,img/pack-2x.webp 2172w" sizes="(min-width:900px) 60vw,100vw" alt="Pack de tres remeras básicas con la faja de kælum" width="1086" height="1448" loading="lazy"><i class="mk" id="mk"></i></div><div class="pi"><p class="h" style="margin:0">16:00</p><h2>3 remeras.<br>0&nbsp;decepciones.</h2><p class="lead">La faja sostiene las tres remeras y, de paso, ayuda a venderlas. De lejos ya entendés cuántas son. De cerca encontrás los tonos y el talle, sin abrir nada. Y la frase del título está impresa ahí mismo, así la promesa viaja con el pack.</p><div class="lup" id="lup" role="img" aria-label="Detalle de la faja"></div><div class="fil" id="fil"></div></div></div>
+ <button class="fo tri" data-v="packs"><img src="img/packs.webp" srcset="img/packs-s.webp 738w,img/packs.webp 1303w,img/packs-2x.webp 2172w" sizes="100vw" alt="Tres packs de remeras, con piedra, grafito y humo arriba" loading="lazy"></button></section>
+
+<style>
+.pl{position:relative;height:clamp(440px,64svh,720px);margin-top:20px;touch-action:pan-y;cursor:ew-resize;perspective:1500px;overflow-x:clip;overflow-y:visible}.pl .cam,.pl .pn{position:absolute;transform-style:preserve-3d}.pl .cam{left:50%;top:50%;width:0;height:0}.pn>b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background-repeat:no-repeat;background-size:1000px auto}.pn>b.o{transform:rotateY(180deg)}
+.pl input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}.pl:focus-within{outline:3px solid var(--cob)}
+.pas{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--gra)}.pas button{padding:14px 2px;min-height:52px;border-top:6px solid transparent;margin-top:-2px}.pas button.on{border-color:var(--cob);font-weight:700}
+.mos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:clamp(50px,7vw,100px)}.mos .fo{aspect-ratio:4/5}@media(min-width:900px){.pl{height:clamp(480px,76vh,680px)}.mos{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section class="hu" id="caja"><div class="w"><p class="h">18:00</p><div class="cab"><h2>del plano a tu puerta.</h2><p class="lead">Por fuera, la caja es tranquila. La sorpresa está adentro: levantás la tapa y lo primero que leés es «esto no decepciona.». La puse ahí porque es justo el momento en que uno saca el celular, y esa frase ya es media foto para tus historias.</p></div>
+ <div class="pl" id="pl"><div class="cam" id="cam"></div><input type="range" min="0" max="100" value="60" aria-label="Plegar la caja"></div>
+ <div class="pas" id="pas"><button data-p="0">plano</button><button data-p=".56">abierta</button><button data-p="1">cerrada</button></div>
+ <div class="mos"><button class="fo" data-v="manos"><img src="img/manos.webp" srcset="img/manos-s.webp 763w,img/manos.webp 1346w,img/manos-2x.webp 2244w" sizes="(min-width:900px) 25vw,50vw" alt="Caja abierta con la prenda envuelta en papel de seda y sello cobre" loading="lazy"></button><button class="fo" data-v="tarjetas"><img src="img/tarjetas.webp" srcset="img/tarjetas-s.webp 738w,img/tarjetas.webp 1303w,img/tarjetas-2x.webp 2172w" sizes="(min-width:900px) 25vw,50vw" alt="Tarjetas: gracias por elegirnos y no te convence" loading="lazy"></button><button class="fo" data-v="bolsa"><img src="img/bolsa.webp" srcset="img/bolsa-s.webp 763w,img/bolsa.webp 1346w,img/bolsa-2x.webp 2244w" sizes="(min-width:900px) 25vw,50vw" alt="Bolsa grafito con el logo vertical y ojales cobre" loading="lazy"></button><button class="fo" data-v="cajas"><img src="img/cajas.webp" srcset="img/cajas-s.webp 738w,img/cajas.webp 1303w,img/cajas-2x.webp 2172w" sizes="(min-width:900px) 25vw,50vw" alt="Dos cajas cerradas de kælum" loading="lazy"></button></div>
+</div></section>
+
+<style>
+#redes .cab{margin-bottom:clamp(40px,5vw,70px)}.dia{position:relative;overflow:hidden;padding:0;height:clamp(420px,min(66svh,128vw),700px);--a:calc(clamp(420px,min(66svh,128vw),700px)*.74)}
+.dia .ru{inset:0}.dia .ru img{top:4%;outline:1px solid #4a4b51;width:var(--a);aspect-ratio:4/5;object-fit:cover;box-shadow:0 26px 50px rgba(0,0,0,.45)}.dia .fl{top:50%}
+.hrs{position:relative;display:grid;grid-template-columns:repeat(6,1fr);margin-top:34px;border-top:2px solid #55565c}.hrs button{min-height:52px;padding-top:14px;text-align:center;color:#b9bbc0;transition:color .4s}.hrs button.on{color:var(--pie);font-weight:700}.hrs i{position:absolute;top:-6px;left:0;width:calc(100%/6);height:10px;display:grid;justify-items:center;transform:translateX(calc(var(--k)*100%));transition:transform .7s cubic-bezier(.3,.9,.25,1)}.hrs i::before{content:"";width:30px;height:10px;background:var(--cob)}
+.tar{display:grid;gap:14px;margin-top:26px;min-height:12.5em;align-content:start}@media(min-width:900px){.tar{grid-template-columns:7fr 5fr;gap:70px;min-height:7.5em;align-items:start}}
+.ent{display:grid;gap:clamp(50px,7vw,90px);margin-top:clamp(70px,9vw,130px)}.pf{border:2px solid #45464b}.pf header{display:flex;align-items:center;gap:14px;padding:16px}.pf .av{flex:none;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--pie);color:var(--gra);padding:9px}.pf .lg{width:100%}.pf header p{line-height:1.35}
+.fe{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.fe button{aspect-ratio:4/5;overflow:hidden}.fe img{width:100%;height:100%;object-fit:cover;transition:scale .7s cubic-bezier(.3,.9,.25,1)}.fe button:hover img{scale:1.05}
+.his{display:grid;grid-auto-flow:column;grid-auto-columns:min(70vw,320px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px -20px 0;padding:0 20px 16px;scrollbar-color:var(--cob) transparent}.his figure{scroll-snap-align:center}.his .fo{aspect-ratio:9/16}.his figcaption{margin-top:16px}.his figcaption b{display:block;font:400 1.6rem/1.1 Dotbet,sans-serif;margin-bottom:6px}
+@media(min-width:900px){.ent{grid-template-columns:5fr 7fr;align-items:center}.his{grid-auto-flow:initial;grid-template-columns:repeat(3,1fr);margin-inline:0;padding-inline:0}}
+</style>
+<section class="osc" id="redes"><div class="w"><p class="h">19:00</p><div class="cab"><h2>cada posteo tiene una tarea.</h2><p class="lead">Conté el día del drop en seis posteos, y a cada uno le di una sola tarea. Primero despiertan curiosidad, después muestran, explican y tientan, y recién al final venden. La idea es que a las 20 ya sepas cuál querés.</p></div></div>
+ <div class="dia" id="dia"><div class="ru" id="r3" tabindex="0" role="group" aria-label="Los seis posteos del día"></div><button class="fl a" id="a3" aria-label="Posteo anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button><button class="fl b" id="b3" aria-label="Posteo siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button></div>
+ <div class="w"><div class="hrs" id="hrs"></div><div class="tar" aria-live="polite"><h3 id="tt"></h3><p class="lead" id="td"></p></div>
+ <div class="ent"><div class="pf"><header><span class="av"><span class="lg"></span></span><p><b>kaelum</b><br>básicos que no decepcionan</p></header><div class="fe" id="fe"></div></div>
+ <div><h3>y entre posteo y posteo, historias.</h3><p class="lead" style="margin-top:18px">Los posteos quedan en el perfil. Las historias te acompañan durante el día, y cada una te propone algo distinto.</p><div class="his" tabindex="0" role="group" aria-label="Historias"><figure><button class="fo" data-v="story1"><img src="img/story1.webp" alt="Historia: el look del día, prenda por prenda" loading="lazy"></button><figcaption><b>para mirar</b>El look del día, contado prenda por prenda.</figcaption></figure><figure><button class="fo" data-v="story2"><img src="img/story2.webp" alt="Historia: encuesta para elegir entre grafito, piedra y humo" loading="lazy"></button><figcaption><b>para responder</b>Una encuesta para que elijas tu tono. De paso, la marca se entera de cuál va a salir más.</figcaption></figure><figure><button class="fo" data-v="story3"><img src="img/story3.webp" alt="Historia: armá el tuyo, con cuatro básicos" loading="lazy"></button><figcaption><b>para comprar</b>Cuatro básicos para que armes el tuyo, cada uno con su enlace.</figcaption></figure></div></div></div>
+</div></section>
+
+<style>
+.fin{padding:0;background:#D3BFA5;display:grid}.fin img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}.fin div{padding:40px 20px 90px}.fin h2{font-size:clamp(2.8rem,14vw,7rem);line-height:.98}.fin .cr{margin-top:44px;max-width:32em}
+@media(min-width:900px){.fin{grid-template-columns:1fr 1fr}.fin img{height:min(100vh,900px);aspect-ratio:auto}.fin div{padding:60px 30px 60px 50px;align-self:end}.fin h2{font-size:clamp(3rem,6.4vw,6.6rem)}}
+</style>
+<section class="fin" id="fin"><img src="img/sol.webp" srcset="img/sol-s.webp 738w,img/sol.webp 1303w,img/sol-2x.webp 2172w" sizes="(min-width:900px) 52vw,100vw" alt="Un chico con la remera grafito de kælum, apoyado en una pared al sol" loading="lazy"><div><p class="h">20:00</p><h2>ya disponible.</h2><p class="cr">Y ahora sí, a doblar la ropa. Gracias por acompañarme todo el día, de la etiqueta al último posteo. Las fotos las hice con ayuda de IA.</p></div></section>
+
+<div class="reina cierre" data-cierre="kaelum"></div>
+
+
+<script>
+{
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,press=(bs,b)=>bs.forEach(x=>x.setAttribute('aria-pressed',x===b)),lim=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));
+/* demo: corre mientras el bloque está a la vista y nadie lo tocó */
+const watch=(el,go,stop)=>{if(quieto)return;let on=0,done=0;const io=new IntersectionObserver(es=>{const v=es[es.length-1].isIntersecting;if(done)return;if(v&&!on){on=1;go()}else if(!v&&on){on=0;stop()}},{threshold:.3});io.observe(el);const end=e=>{if(e.isTrusted&&!done){done=1;if(on)stop();on=0;io.disconnect()}};el.addEventListener('pointerdown',end);el.addEventListener('keydown',e=>{if(e.key!=='Tab')end(e)})};
+const cada=(el,ms,f)=>{let iv;watch(el,()=>{iv=setInterval(f,ms)},()=>clearInterval(iv))};
+/* arrastre horizontal: devuelve posición 0 a 1 */
+const desliza=(el,f)=>{let s=0;el.addEventListener('pointerdown',e=>{if(e.target.closest('a,.hp'))return;s=1;el.setPointerCapture(e.pointerId);p(e)});const p=e=>{const r=el.getBoundingClientRect();f(lim((e.clientX-r.left-20)/(r.width-40)))};el.addEventListener('pointermove',e=>{if(s)p(e)});for(const k of['pointerup','pointercancel'])el.addEventListener(k,()=>s=0)};
+const T=[['grafito','#1A1B1E'],['piedra','#E7E3DA'],['humo','#C9CCD1']];
+
+/* portada: perchero con prendas que cuelgan y se balancean */
+{const box=$('#rie'),P=[['sobrecamisa','grafito'],['remera','piedra'],['pantalon','humo'],['remera','grafito'],['sobrecamisa','humo'],['pantalon','grafito'],['remera','humo'],['sobrecamisa','piedra']],G={remera:[993,1071,1,58],sobrecamisa:[991,1262,.92,96],pantalon:[674,1444,.93,0]};let I=[],W,H,u,gap,raf=0,ant=0,ag=null,vis=0,t0=0,sop=0;
+const arma=()=>{W=box.clientWidth;H=box.clientHeight;const gr=W>=900,L=gr?P:P.filter(p=>p[0]!=='pantalon');u=gr?Math.min(H*.5/1071,W*.29/993):H*(H<=760?.35:.41)/1262/.92;const hk=44;gap=gr?W*.072:W*.19;const x0=gr?W*.655:W*.15;
+if(I.length!==L.length){box.innerHTML='';I=L.map(p=>{const e=document.createElement('div');e.className='pr';box.append(e);return{e,p,x:0,v:0,th:0,w:0}})}
+I.forEach((o,i)=>{const[w,h,k,cu]=G[o.p[0]],a=w*k*u,b=h*k*u,pa=o.p[0]==='pantalon',y=hk+cu*k*u*.62;o.home=x0+i*gap;o.a=a;o.b=b+hk;o.e.style.zIndex=i;
+const ruta=`img/${o.p[0]}-${o.p[1]}`;
+o.e.innerHTML=`<img src="${ruta}.webp" srcset="${ruta}-340.webp 340w, ${ruta}-620.webp 620w, ${ruta}.webp ${w}w" sizes="${Math.ceil(a)}px" width="${w}" height="${h}" ${i===0?'fetchpriority="high"':''} alt="" style="width:${a}px;left:${-a/2}px;top:${hk}px" draggable="false"><svg width="1" height="1"><path d="M-9 6C-10 -8 10 -9 10 3 10 14 0 14 0 24V${pa?hk-8:y}"/>${pa?`<path d="M${-a*.27} ${hk-8}H${a*.27}M${-a*.27} ${hk-11}v17M${a*.27} ${hk-11}v17" stroke-width="5"/>`:`<path d="M${-a*.085} ${y+a*.022}L0 ${y}L${a*.085} ${y+a*.022}"/>`}</svg>`;if(!vis||quieto)o.x=quieto?o.home:o.home+(gr?-W*.52:W*1.1)});pin()};
+const pin=()=>I.forEach(o=>o.e.style.transform=`translate3d(${o.x.toFixed(2)}px,0,0) rotate(${o.th.toFixed(4)}rad)`);
+const paso=n=>{if(!vis){raf=0;return}const dt=Math.min(.032,(n-ant)/1000||.016);ant=n;const T=(n-t0)/1000,m=gap*.34;
+I.forEach((o,i)=>{const v0=o.v;if(ag&&ag.o===o){const nx=o.x+(ag.x-o.x)*Math.min(1,dt*20);o.v=(nx-o.x)/dt;o.x=nx}else if(T>.35+i*.07){o.v+=((o.home-o.x)*15-o.v*6.4)*dt;o.x+=o.v*dt}
+const ax=(o.v-v0)/dt;o.w+=(-34*o.th-1.5*o.w-Math.max(-9000,Math.min(9000,ax))/560)*dt;o.w+=Math.sin(n/1400-i*.55)*.012;o.th=Math.max(-.42,Math.min(.42,o.th+o.w*dt))});
+if(ag){const k=I.indexOf(ag.o);for(let i=k+1;i<I.length;i++){const f=I[i-1].x+m;if(I[i].x<f){I[i].v=Math.max(I[i].v,(f-I[i].x)/dt*.25);I[i].x=f}}for(let i=k-1;i>=0;i--){const f=I[i+1].x-m;if(I[i].x>f){I[i].v=Math.min(I[i].v,(f-I[i].x)/dt*.25);I[i].x=f}}}
+if(!ag&&n-sop>4600&&T>3){sop=n;I.forEach((o,i)=>setTimeout(()=>o.w+=.75,i*110))}pin();raf=requestAnimationFrame(paso)};
+const cual=e=>{const q=box.getBoundingClientRect(),x=e.clientX-q.left,y=e.clientY-q.top-104;return[...I].reverse().find(o=>Math.abs(x-o.x)<o.a*(o.p[0]==='remera'?.36:.4)&&y>-14&&y<o.b)};
+box.addEventListener('pointerdown',e=>{const o=cual(e);if(!o||quieto)return;box.setPointerCapture(e.pointerId);box.classList.add('ag');const q=box.getBoundingClientRect(),d=o.x-(e.clientX-q.left);ag={o,x:o.x,d,l:q.left}});
+box.addEventListener('pointermove',e=>{if(ag)ag.x=e.clientX-ag.l+ag.d;else if(e.pointerType==='mouse'&&!quieto){const o=cual(e);if(o)o.w-=Math.max(-40,Math.min(40,e.movementX))*.006}});for(const k of['pointerup','pointercancel'])box.addEventListener(k,()=>{ag=null;box.classList.remove('ag')});
+arma();let rz;addEventListener('resize',()=>{if(box.clientWidth!==W){clearTimeout(rz);rz=setTimeout(arma,120)}});if(!quieto)new IntersectionObserver(e=>{vis=e[e.length-1].isIntersecting;if(vis&&!raf){ant=performance.now();t0=t0||ant;raf=requestAnimationFrame(paso)}}).observe(box)}
+
+/* ficha: la costura se cose una vez, al entrar; los textos están siempre a la vista */
+{const f=$('#fic');if(!quieto){f.classList.add('pre');const io6=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io6.disconnect();f.classList.add('cose');f.classList.remove('pre')}},{threshold:.25});io6.observe(f)}}
+
+/* rueda: carrusel con inercia; d es la distancia de cada pieza al centro */
+const rueda=(el,n,o)=>{let p=o.ini||0,t=p,raf=0,s=null,u=-1;const E=[...el.children],mod=(a,b)=>(a%b+b)%b,pin=()=>{const g=o.paso();E.forEach((e,i)=>{let d=mod(i-p+n/2,n)-n/2;const a=Math.abs(d);e.style.transform=`translate3d(calc(-50% + ${(d*g).toFixed(2)}px),0,0) scale(${(1-Math.min(a,2)*(o.enc||.1)).toFixed(4)})`;const lm=n/2,op=Math.min(1,Math.max(0,(lm-a)/.45))*(1-Math.min(1,a)*o.des);e.style.opacity=op.toFixed(3);e.style.zIndex=10-Math.round(a*2)});const k=mod(Math.round(t),n);if(k!==u){u=k;o.on(k)}};
+const f=()=>{p+=(t-p)*(s?.45:.105);pin();if(s||Math.abs(t-p)>.0008)raf=requestAnimationFrame(f);else{p=t;pin();raf=0}},va=x=>{t=x;if(quieto){p=t;return pin()}if(!raf)raf=requestAnimationFrame(f)};
+el.addEventListener('pointerdown',e=>{s={x:e.clientX,p:t,l:e.clientX,h:performance.now(),v:0,m:0};el.setPointerCapture(e.pointerId);el.classList.add('ag')});el.addEventListener('pointermove',e=>{if(!s)return;const n2=performance.now(),d=e.clientX-s.l;s.v=.6*s.v+.4*d/Math.max(8,n2-s.h);s.l=e.clientX;s.h=n2;s.m=Math.max(s.m,Math.abs(e.clientX-s.x));va(s.p-(e.clientX-s.x)/o.paso())});
+const fin=e=>{if(!s)return;const q=s;s=null;el.classList.remove('ag');if(q.m<7&&e.type==='pointerup'){const r=el.getBoundingClientRect(),k=(e.clientX-r.left-r.width/2)/o.paso();if(Math.abs(k)<.5&&o.toque)return o.toque(u);return va(Math.round(q.p+Math.round(k)))}const x=q.p-(q.l-q.x)/o.paso()-Math.max(-.8,Math.min(.8,q.v*.55));va(Math.max(Math.round(q.p)-2,Math.min(Math.round(q.p)+2,Math.round(x))))};el.addEventListener('pointerup',fin);el.addEventListener('pointercancel',fin);
+el.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();va(Math.round(t)+k)}else if(e.key==='Enter'&&o.toque)o.toque(u)});new ResizeObserver(pin).observe(el);pin();return{mas:k=>va(Math.round(t)+k),a:k=>{let d=mod(k-Math.round(t)+n/2,n)-n/2;va(Math.round(t)+d)}}};
+
+/* probador */
+{const N=['grafito','piedra','humo'],A=['remera','sobrecamisa'].flatMap(q=>N.map(t=>[q,t])),a=$('#r1'),b=$('#r2'),S={remera:[993,1,0],sobrecamisa:[991,.92,-20],pantalon:[674,.93,0]},im=([q,t])=>`<img loading="lazy" decoding="async" src="img/${q}-${t}.webp" srcset="img/${q}-${t}-340.webp 340w, img/${q}-${t}-620.webp 620w, img/${q}-${t}.webp ${S[q][0]}w" sizes="calc(clamp(600px,96svh,980px) * ${S[q][0]*S[q][1]/2690})" width="${S[q][0]}" height="${q==='remera'?1071:q==='pantalon'?1444:1262}" alt="" draggable="false" style="width:calc(var(--u)*${S[q][0]*S[q][1]});top:calc(var(--u)*${S[q][2]})">`;let i=0,j=1;
+a.innerHTML=A.map(im).join('');b.innerHTML=N.map(t=>im(['pantalon',t])).join('');const U=()=>$('#prb').clientHeight/2690,di=()=>{$('#nn').textContent=`look ${i*3+j+1} de 18`;$('#nt').innerHTML=`<b>${A[i].join(' ')} con pantalón ${N[j]}.</b> Con nueve prendas salen dieciocho looks, y no hay que pensar mucho. Los tres tonos se llevan bien entre sí: esa es la promesa de la marca.`};
+const r1=rueda(a,6,{ini:0,enc:.15,des:0,paso:()=>U()*1060,on:k=>{i=k;di()}}),r2=rueda(b,3,{ini:1,enc:.15,des:0,paso:()=>U()*1060,on:k=>{j=k;di()}});$('#a1').onclick=()=>r1.mas(-1);$('#b1').onclick=()=>r1.mas(1);$('#a2').onclick=()=>r2.mas(-1);$('#b2').onclick=()=>r2.mas(1);let n=0;cada($('#prb'),2700,()=>++n%2?r2.mas(1):r1.mas(1))}
+
+/* telar: el logo punto por punto */
+{const box=$('#tel'),cv=$('#tc'),x=cv.getContext('2d'),r=$('input',box),im=new Image();let W,H,D,p=.62,A,B,raf;
+const arma=()=>{W=box.clientWidth;H=box.clientHeight;if(!W)return;D=Math.min(2,devicePixelRatio||1);cv.width=W*D;cv.height=H*D;const cw=W<700?4.4:6.4,ch=W<700?3.5:5,nx=Math.ceil(W/cw),ny=Math.ceil(H/ch),lw=W*(W<700?.9:.8),lh=lw*311/1200,m=document.createElement('canvas');m.width=nx;m.height=ny;const c=m.getContext('2d',{willReadFrequently:true});c.drawImage(im,(W-lw)/2/cw,(H-lh)/2/ch,lw/cw,lh/ch);const q=c.getImageData(0,0,nx,ny).data;
+[A,B]=[0,1].map(k=>{const o=document.createElement('canvas');o.width=cv.width;o.height=cv.height;const g=o.getContext('2d');g.scale(D,D);g.fillStyle='#141518';g.fillRect(0,0,W,H);if(!k){g.fillStyle='#303137';for(let i=0;i<nx;i++)g.fillRect(i*cw+cw*.35,0,1.2,H);return o}
+g.lineCap='round';g.lineWidth=ch*.62;for(const on of[0,1]){g.strokeStyle=on?'#E7E3DA':'#292A2F';g.beginPath();for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)if((q[(j*nx+i)*4+3]>120)==!!on){const X=i*cw,Y=j*ch,s=(i+j)%2?1:-1;g.moveTo(X+1.6,Y+ch/2+s*.7);g.lineTo(X+cw-1.6,Y+ch/2-s*.7)}g.stroke()}return o});pinta()};
+const pinta=()=>{if(!A)return;const X=Math.round(p*W*D);x.drawImage(A,0,0);if(X>0)x.drawImage(B,0,0,X,cv.height,0,0,X,cv.height);x.fillStyle='#A8532F';x.fillRect(X-2*D,0,4*D,cv.height);const y=(Math.sin(p*70)*.42+.5)*H*D;x.fillRect(X-7*D,y-26*D,14*D,52*D);r.value=p*100};
+// Preparar el telar antes de que entre en pantalla. No repetir el dibujo
+// al recibir juntos la carga del SVG y el primer aviso de tamaño.
+let cerca=false,logoListo=false;
+function prepararTelar(){
+  if(!cerca||!logoListo)return;
+  if(A&&W===box.clientWidth&&H===box.clientHeight&&D===Math.min(2,devicePixelRatio||1))return;
+  arma();
+}
+im.onload=()=>{logoListo=true;prepararTelar()};
+im.src='img/logo.svg';
+new IntersectionObserver(([entrada])=>{
+  cerca=entrada.isIntersecting;
+  prepararTelar();
+},{rootMargin:'800px 0px'}).observe(box);
+new ResizeObserver(prepararTelar).observe(box);
+let q=p,rq=0;const sig=()=>{p+=(q-p)*.14;pinta();rq=Math.abs(q-p)>.0006?requestAnimationFrame(sig):0};desliza(box,t=>{q=t;if(!rq)rq=requestAnimationFrame(sig)});r.addEventListener('input',()=>{p=r.value/100;pinta()});if(quieto)p=1;
+watch(box,()=>{const s=performance.now();const f=n=>{const u=((n-s)/1000)%12,e=t=>t*t*(3-2*t);p=u<6?e(u/6):u<9.5?1:1-e((u-9.5)/2.5);pinta();raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)},()=>{cancelAnimationFrame(raf)})}
+
+/* etiqueta: talle y tono */
+{const Z=['S','M','L','XL'],tl=$('#tl'),tn=$('#tn'),TC=[['#2A2B2F'],['#DCD3C2'],['#BFC3CB']];let z=1,t=1;tl.innerHTML=Z.map(s=>`<button>${s}</button>`).join('');tn.innerHTML=T.map(x=>`<button><i style="--c:${x[1]}"></i>${x[0]}</button>`).join('');const zb=$$('button',tl),tb=$$('button',tn);
+const pon=()=>{press(zb,zb[z]);press(tb,tb[t]);$('#ec').textContent=T[t][0][0].toUpperCase()+T[t][0].slice(1);if($('#pes').textContent!==Z[z]){$('#pes').textContent=Z[z];if(!quieto)$('#pes').animate([{transform:'translateY(-14%)',opacity:.2},{transform:'none',opacity:1}],{duration:480,easing:'cubic-bezier(.2,.8,.2,1)'})}$('#pes').style.fontSize=z===3?'clamp(1.7rem,6vw,2.9rem)':'';$('#cu').style.setProperty('--f',TC[t][0]);const n=t*4+z+1;$('#cod').textContent='7 791234 '+String(n).padStart(3,'0');let s=n*7919,X=0,g=[];while(X<100){s=(s*1103515245+12345)%2147483648;const a=.8+s%3*.8,b=.8+(s>>8)%3*.7;g.push(`#1A1B1E ${X}% ${X+a}%`,`transparent ${X+a}% ${X+a+b}%`);X+=a+b}$('#bar').style.setProperty('--bg',`linear-gradient(90deg,${g.join(',')})`)};
+zb.forEach((b,i)=>b.onclick=()=>{z=i;pon()});tb.forEach((b,i)=>b.onclick=()=>{t=i;pon()});pon();let n=0;cada($('#eti'),2300,()=>{z=(z+1)%4;if(++n%4===0)t=(t+1)%3;pon()})}
+
+/* un solo cobre */
+{const g=$('#gri'),C=T.map(t=>t[1]);let N=0,o=0;const arma=()=>{const w=innerWidth,n=w<700?6:w<1100?10:14;if(n===N)return;N=n;const f=w<700?6:5;g.style.setProperty('--n',n);g.innerHTML=Array.from({length:n*f},(_,k)=>`<i style="--c:${C[Math.floor(Math.abs(Math.sin(k*127.1+9)*4375.5)%1*3)]}"></i>`).join('')+'<b></b>';mv(n*2+(n*.6|0))},mv=k=>{o=k;const b=$('b',g);b.style.setProperty('--cx',k%N);b.style.setProperty('--cy',k/N|0)};arma();addEventListener('resize',arma);
+const en=e=>{const q=g.getBoundingClientRect(),c=q.width/N,k=Math.floor((e.clientY-q.top)/c)*N+Math.floor((e.clientX-q.left)/c);if(k>=0&&k<g.children.length-1&&k!==o)mv(k)};g.addEventListener('pointerdown',en);g.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||e.buttons)en(e)});let s=7;cada(g,1700,()=>{const n=g.children.length-1;s=(s*17+23)%n;mv(s===o?(s+1)%n:s)});
+const K=[['grafito','#1A1B1E','Lo vas a ver en los textos, en el logo y en casi todo el packaging.'],['piedra','#E7E3DA','Es el fondo de siempre: el del papel, las fichas y las tarjetas.'],['humo','#C9CCD1','Es el del medio, y les da un respiro a los otros dos.'],['cobre','#A8532F','Va solo en los detalles: el talle, el ojal, el sello y los botones.']];$('#chi').innerHTML=K.map(k=>`<button aria-label="Copiar ${k[1]}"><i style="--c:${k[1]}"></i><b>${k[0]}</b><span><em>${k[1]}</em><br>${k[2]}</span></button>`).join('');$$('#chi button').forEach((b,i)=>b.onclick=()=>{const e=$('em',b),v=K[i][1],z=s=>{e.textContent=s;setTimeout(()=>e.textContent=v,1200)};(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(()=>z('copiado'),()=>z(v))})}
+
+/* cinta de embalaje */
+{const ps=$$('#cin p'),a=$('#i1'),b=$('#i2'),sec=$('#letra'),es=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])),dot=s=>es(s.toLowerCase()).replace(/¿/g,'<u>?</u>').replace(/¡/g,'<u>!</u>');let L=[1,1,1],X=[0,0,0];
+const tira=(k,h,n)=>{const u=h+'<s></s>';ps[k].innerHTML=u;L[k]=Math.max(60,ps[k].offsetWidth);const v=Math.ceil(innerWidth/L[k])+2;ps[k].innerHTML=u.repeat(v)},pon=()=>{const t=a.value.trim()||'kaelum',d=b.value.trim()||'drop 01';tira(0,dot(t));tira(1,es(d));tira(2,dot(t))};a.oninput=b.oninput=pon;document.fonts.ready.then(pon);addEventListener('resize',pon);pon();
+if(!quieto){let vis=0,ant=0;const io3=new IntersectionObserver(e=>{vis=e[e.length-1].isIntersecting;if(vis){ant=performance.now();requestAnimationFrame(f)}});io3.observe($('#cin'));const f=n=>{if(!vis)return;const d=Math.min(60,n-ant)/1000;ant=n;[-70,45,-40].forEach((v,k)=>{X[k]=((X[k]+v*d)%L[k]-L[k])%L[k];ps[k].style.transform=`translate3d(${X[k]}px,0,0)`});requestAnimationFrame(f)}}
+const F=['no decepciona','ropa que ya combina','¿no te convence?','drop 01'];let on=0,id=0,tm,k=0;const w=ms=>new Promise(r=>tm=setTimeout(r,ms)),run=async n=>{while(on===n){await w(4200);if(on!==n)return;k=(k+1)%F.length;for(let i=1;i<=F[k].length&&on===n;i++){a.value=F[k].slice(0,i);pon();await w(95)}}};watch(sec,()=>{on=++id;run(on)},()=>{on=0;clearTimeout(tm);a.value=F[k];pon()})}
+
+/* proceso: del plano a la foto */
+{const P=[['etiquetas','etiquetas','Marca adelante, datos atrás.','Adelante hay poco texto y el nombre bien grande, para que reconozcas la marca. Atrás es al revés: está todo lo que querés saber de la prenda, en una lista fácil de seguir.'],['cuello','cuello','Dos telas, dos tareas.','La etiqueta negra lleva la marca. La tira cobre va cosida por detrás y asoma lo justo para que leas el talle. Así cada una dice lo suyo y no se pisan.'],['pack','faja','Una tira que se dobla.','En el plano parece una tira cualquiera. Se entiende cuando envuelve el pack: el x3 queda en una punta y el talle en la otra.'],['tarjetas','tarjetas','Una charla corta.','De un lado, las gracias. Del otro, qué hacer si algo no te convence: lo cambiás en 30 días, sin vueltas. Las dos te hablan con el mismo tono.'],['bolsa','bolsa','El detalle que cambió.','La manija empezó en cobre y terminó en cinta negra. El cobre quedó solo en los ojales, poquito, como en el resto de la marca.']],m=$('#mesa'),z=$('#pzs'),fo=$('.fot',m),pl=$('.pla',m),r=$('input',m);let k=-1,p=.5,q=.5,rq=0,ra;
+z.innerHTML=P.map(x=>`<button>${x[1]}</button>`).join('');const bs=$$('button',z),pin=()=>{m.style.setProperty('--c',(p*100).toFixed(2)+'%');r.value=p*100},sig=()=>{p+=(q-p)*.15;pin();rq=Math.abs(q-p)>.0008?requestAnimationFrame(sig):0},carga=(i,u)=>new Promise(f=>{const n=new Image();n.onload=n.onerror=()=>{f(u)};n.src=u});
+const pon=async i=>{k=i;press(bs,bs[i]);const x=P[i],a=`img/${x[0]}${innerWidth>1700?'-2x':''}.webp`,b=`img/plano-${x[0]}.webp`;await Promise.all([carga(0,a),carga(0,b)]);if(k!==i)return;fo.src=a;pl.src=b;fo.style.objectPosition=pl.style.objectPosition=x[0]==='bolsa'?'50% 88%':'';fo.alt='Foto: '+x[1];pl.alt='Diseño plano: '+x[1];$('#pzn').textContent=x[2].toLowerCase();$('#pzx').textContent=x[3]};
+bs.forEach((b,i)=>b.onclick=()=>pon(i));desliza(m,t=>{q=t;if(!rq)rq=requestAnimationFrame(sig)});r.addEventListener('input',()=>{p=q=r.value/100;pin()});pin();const io5=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io5.disconnect();pon(0)}},{rootMargin:'900px'});io5.observe(m);
+watch($('#pro'),()=>{let s=performance.now(),v=0;const e=t=>t*t*(3-2*t),f=n=>{const u=(n-s)/1000;p=q=u<1.6?.94:u<4.4?.94-.88*e((u-1.6)/2.8):u<6.4?.06:.06+.88*e(Math.min(1,(u-6.4)/1.6));pin();if(u>=8.1){s=n;pon((k+1)%P.length)}ra=requestAnimationFrame(f)};ra=requestAnimationFrame(f)},()=>cancelAnimationFrame(ra))}
+
+/* faja: tres detalles */
+new IntersectionObserver(([entry], observer)=>{
+  if(!entry.isIntersecting)return;
+  entry.target.style.backgroundImage="url(img/pack-2x.webp)";
+  observer.disconnect();
+},{rootMargin:"800px"}).observe(document.querySelector("#lup"));
+{const P=[['x3','se ve desde lejos',[16,49,24]],['tonos','los tres, a la vista',[35,48,24]],['talle','sin abrir el pack',[59,36.5,24]]],f=$('#fil');f.innerHTML=P.map(p=>`<button><b>${p[0]}</b><span>${p[1]}</span></button>`).join('');const bs=$$('button',f),mk=$('#mk'),l=$('#lup');let i=0;
+const pon=k=>{i=k;const[x,y,a]=P[k][2],h=a*1086/1448;press(bs,bs[k]);mk.style.cssText=`--x:${x}%;--y:${y}%;--a:${a}%`;l.style.setProperty('--z',1e4/a+'% auto');l.style.setProperty('--p',`${x/(100-a)*100}% ${y/(100-h)*100}%`);l.setAttribute('aria-label','Detalle de la faja: '+P[k][0])};bs.forEach((b,k)=>b.onclick=()=>pon(k));pon(0);cada($('.pi'),3000,()=>pon((i+1)%3));
+/* en escritorio la foto se recorta: la marca sigue a la imagen */
+const im=$('#pk .im'),ig=$('img',im),aj=()=>{const W=im.clientWidth,H=im.clientHeight,r=1086/1448,w=Math.max(W,H*r),h=w/r;im.style.setProperty('--w',w);for(const m of[mk]){const[x,y,a]=P[i][2];m.style.left=(W-w)/2+w*x/100+'px';m.style.top=(H-h)/2+h*y/100+'px';m.style.width=w*a/100+'px'}};new ResizeObserver(aj).observe(im);new MutationObserver(aj).observe(f,{subtree:true,attributes:true});aj()}
+
+/* caja: se pliega desde el troquel real */
+{const box=$('#pl'),cam=$('#cam'),r=$('input',box),pas=$$('#pas button'),K=.5,CX=1000,CY=1536.5;
+/* x0,y0,x1,y1, padre, bisagra, ángulo final, desde, hasta */
+const Q={base:[537,1197,1463,1876],atras:[537,950,1463,1197,'base','b',-90,0,.3],frente:[537,1876,1463,2123,'base','t',90,.06,.36],izq:[290,1197,537,1876,'base','r',90,.03,.33],der:[1463,1197,1710,1876,'base','l',-90,.03,.33],
+a1:[315,950,537,1197,'atras','r',90,0,.2,'X',1.5],a2:[1463,950,1685,1197,'atras','l',-90,0,.2,'X',-1.5],f1:[315,1876,537,2123,'frente','r',90,.04,.24,'X',1.5],f2:[1463,1876,1685,2123,'frente','l',-90,.04,.24,'X',-1.5],
+i1:[62,1197,290,1876,'izq','r',180,.3,.5,'Z',3],i2:[1710,1197,1938,1876,'der','l',-180,.3,.5,'Z',3],fi:[549,2123,1451,2391,'frente','t',180,.34,.52,'Z',3],
+tapa:[537,272,1463,950,'atras','b',-90,.7,1],t1:[327,272,537,950,'tapa','r',90,.57,.71,'X',6],t2:[1463,272,1673,950,'tapa','l',-90,.57,.71,'X',-6],ti:[555,61,1445,272,'tapa','b',-90,.58,.72,'Y',6]},E={};
+for(const n in Q){const[x0,y0,x1,y1,pa,bi]=Q[n],e=document.createElement('div'),o=pa?Q[pa]:[CX,CY];e.className='pn';e.style.cssText=`left:${(x0-o[0])*K}px;top:${(y0-o[1])*K}px;width:${(x1-x0)*K}px;height:${(y1-y0)*K}px;transform-origin:${{t:'50% 0',b:'50% 100%',l:'0 50%',r:'100% 50%'}[bi]||'50% 50%'}`;
+e.innerHTML=`<b style="background-image:url(img/caja-int.webp);background-position:${-x0*K}px ${-y0*K}px"></b><b class="o" style="background-image:url(img/caja-ext.webp);background-position:${-(2000-x1)*K}px ${-y0*K}px"></b>`;(pa?E[pa]:cam).append(e);E[n]=e}
+const su=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;let p=0,raf;
+const pon=v=>{p=v;r.value=v*100;for(const n in Q){const q=Q[n];if(q[4]){const t=su(lim((v-q[7])/(q[8]-q[7]))),ex=n==='ti'?-Math.min(32,90*(1-su(lim((v-.7)/.3))))*t:0;E[n].style.transform=`${q[9]?`translate${q[9]}(${(q[10]*t).toFixed(2)}px) `:''}rotate${'tb'.includes(q[5])?'X':'Y'}(${(q[6]*t+ex).toFixed(2)}deg)`;if(n==='fi')for(const b of E[n].children)b.style.clipPath=`inset(0 0 ${11*t}% 0)`}}
+const W=box.clientWidth,H=box.clientHeight,c=su(lim(v/.5)),d=su(lim((v-.6)/.4)),pl=Math.min(W/500,H/620)*.98,ab=Math.min(W/400,H/445),ce=Math.min(W/310,H/300);cam.style.transform=`translateX(${W*.075*c*(1-d)}px) translateY(${mix(mix(78*pl,H*.2,c),H*.05,d)}px) scale(${mix(mix(pl,ab,c),ce,d)/2}) rotateX(${mix(0,58,c)}deg) rotateZ(${mix(0,-24,c)}deg)`;
+const k=v<.28?0:v<.85?1:2;pas.forEach((b,i)=>b.classList.toggle('on',i===k))};
+const ir=t=>{cancelAnimationFrame(raf);if(quieto)return pon(t);const a=p,s=performance.now();const f=n=>{const u=lim((n-s)/(900+1700*Math.abs(t-a)));pon(a+(t-a)*su(u));if(u<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+let pare=0;pas.forEach(b=>b.onclick=()=>ir(+b.dataset.p));let q=0,rq=0;const sig=()=>{pon(p+(q-p)*.13);rq=Math.abs(q-p)>.0008?requestAnimationFrame(sig):0};desliza(box,t=>{cancelAnimationFrame(raf);q=t;if(!rq)rq=requestAnimationFrame(sig)});r.addEventListener('input',()=>pon(r.value/100));new ResizeObserver(()=>pon(p)).observe(box);pon(quieto?.56:0);
+const wr={addEventListener:(t,f)=>{box.addEventListener(t,f);$('#pas').addEventListener(t,f)}};
+let ra2,done=0;const io4=new IntersectionObserver(e=>{const v=e[e.length-1].isIntersecting;cancelAnimationFrame(ra2);if(!v||done||quieto)return;const s=performance.now();const f=n=>{const u=((n-s)/1000)%18.2;pon(u<1.5?0:u<5?(u-1.5)/3.5*.56:u<8?.56:u<11.8?.56+(u-8)/3.8*.44:u<14.8?1:1-su((u-14.8)/3.4));ra2=requestAnimationFrame(f)};ra2=requestAnimationFrame(f)},{threshold:.35});io4.observe(box);const alto=()=>{done=1;cancelAnimationFrame(ra2)};wr.addEventListener('pointerdown',alto);wr.addEventListener('keydown',e=>{if(e.key!=='Tab')alto()})}
+
+/* piezas de cerca */
+const ver=$('#ver'),abre=(n,a)=>{const i=$('img',ver);i.src=`img/${n}${/^(post|story)/.test(n)?'':'-2x'}.webp`;i.alt=a||'';ver.showModal()};$$('[data-v]').forEach(b=>{const a=$('img',b).alt;b.setAttribute('aria-label',a+'. Ver de cerca');b.onclick=()=>abre(b.dataset.v,a)});$('.x',ver).onclick=()=>ver.close();ver.addEventListener('click',e=>{if(e.target!==$('.x',ver))ver.close()});
+
+/* redes: seis posteos, seis tareas */
+{const P=[['09:00','avisar.','Una sola frase, nada más. Da curiosidad y deja claro que hoy pasa algo.'],['11:00','mostrar el detalle.','La etiqueta tejida, bien de cerca. Como en una pantalla no podés tocar la tela, la foto tiene que contarte cómo es.'],['13:00','dejar elegir.','Los tres tonos juntos, para que pienses con cuál te quedarías. Es el posteo que te invita a comentar.'],['16:00','explicar.','Qué trae el pack y qué dice la faja. Lo cuenta la foto, así no tenés que leer un texto largo.'],['18:00','dar ganas.','La caja abierta, como si ya te hubiera llegado a casa. Acá ya te la empezás a imaginar en tus manos.'],['20:00','vender.','La prenda puesta y el botón. Ya viste todo lo demás, así que a esta hora no hace falta explicar nada.']],el=$('#r3'),h=$('#hrs');
+el.innerHTML=P.map((p,i)=>`<img loading="lazy" decoding="async" src="img/post${i+1}.webp" alt="" draggable="false">`).join('');h.innerHTML='<i></i>'+P.map(p=>`<button>${p[0]}</button>`).join('');$('#fe').innerHTML=P.map((p,i)=>`<button aria-label="Posteo de las ${p[0]}, ver de cerca"><img src="img/post${i+1}.webp" alt="" loading="lazy"></button>`).join('');const bs=$$('button',h),al=i=>`Posteo de las ${P[i][0]}: ${P[i][1]}`;
+const R=rueda(el,6,{paso:()=>$('#dia').clientHeight*.74*(innerWidth<700?.92:1.02),enc:.12,des:.62,toque:k=>abre('post'+(k+1),al(k)),on:k=>{h.style.setProperty('--k',k);bs.forEach((b,i)=>b.classList.toggle('on',i===k));for(const[q,t]of[['#tt',P[k][1]],['#td',P[k][2]]]){$(q).textContent=t;if(!quieto)$(q).animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'})}}});bs.forEach((b,i)=>b.onclick=()=>R.a(i));$('#a3').onclick=()=>R.mas(-1);$('#b3').onclick=()=>R.mas(1);$$('#fe button').forEach((b,i)=>b.onclick=()=>abre('post'+(i+1),al(i)));cada($('#dia'),4200,()=>R.mas(1))}
+
+/* cinta métrica: el menú por horas */
+{const N=[['idea','09:00','idea'],['logo','10:00','logo'],['etiquetas','11:00','etiquetas'],['color','12:00','color'],['letra','13:00','letra'],['proceso','15:00','proceso'],['pack','16:00','pack'],['caja','18:00','caja'],['redes','19:00','redes'],['fin','20:00','disponible']],c=$('#cm'),u=$('#cmu');u.innerHTML=N.map(n=>`<li><a href="#${n[0]}"><b>${n[1]}</b>${n[2]}</a></li>`).join('');const se=N.map(n=>document.getElementById(n[0])),as=$$('a',u);let man=0;
+const f=()=>{const y=innerHeight*.5;let k=-1,q=0;se.forEach((s,i)=>{const r=s.getBoundingClientRect();if(r.top<=y){k=i;q=lim((y-r.top)/r.height)}});const fin=$('.reina').getBoundingClientRect().top<innerHeight*.8;c.classList.toggle('on',k>=0&&!fin);as.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));if(!man&&k>=0)u.scrollLeft=(k+Math.max(0,q-.7)/.3*.5-(k?Math.max(0,.3-q)/.3*.5:0))*112};
+let rt;const vive=()=>{c.classList.remove('re');clearTimeout(rt);rt=setTimeout(()=>c.classList.add('re'),1800)};addEventListener('scroll',()=>{f();vive()},{passive:true});c.addEventListener('click',e=>{if(c.classList.contains('re'))e.preventDefault();vive()},true);u.addEventListener('scroll',vive,{passive:true});addEventListener('resize',f);u.addEventListener('pointerdown',()=>man=1);u.addEventListener('wheel',()=>man=1,{passive:true});for(const t of['touchstart','wheel'])document.addEventListener(t,e=>{if(!c.contains(e.target))man=0},{passive:true});as.forEach(a=>a.onclick=()=>man=0);f()}
+$('#ham').onclick=()=>$('#mm').showModal();$('#mmx').onclick=()=>$('#mm').close();$$('#mm a').forEach(a=>a.onclick=()=>$('#mm').close());
+}
+</script>
+</body>
+</html>

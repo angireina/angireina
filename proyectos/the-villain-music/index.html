@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Villain Music | Social media, estrategia y contenido con IA · Angi Reina</title>
+<meta name="description" content="Estrategia de redes para The Villain Music, proyecto musical con un cantante creado con IA. Mirá los reels, los videos y los resultados de Instagram en 30 días.">
+  <link rel="icon" href="../../img/reina-icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="The Villain Music | Social media, estrategia y contenido con IA · Angi Reina">
+  <meta property="og:description" content="Estrategia de redes para The Villain Music, proyecto musical con un cantante creado con IA. Mirá los reels, los videos y los resultados de Instagram en 30 días.">
+  <meta property="og:image" content="https://angireina.com/img/reina-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reina, Branding y Social Media">
+  <script>
+    // Continuar el color de la tarjeta desde el primer fotograma.
+    try {
+      const key = "reina:page-transition";
+      const entry = JSON.parse(sessionStorage.getItem(key));
+      sessionStorage.removeItem(key);
+      if (entry?.url === location.href && Date.now() - entry.time < 10000 &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.style.setProperty("--arrive-color", entry.color);
+        document.documentElement.classList.add("is-arriving");
+      }
+    } catch {}
+  </script>
+<style>.cierre {
+--linea: rgba(255, 255, 255, .14);
+--suave: cubic-bezier(.16, 1, .3, 1);position: relative;
+z-index: 10;
+background: #4B2479;
+color: #fff;
+font: 400 16px/1.5 Manrope, system-ui, sans-serif;
+letter-spacing: normal;
+text-transform: none;
+}.cierre *,
+.cierre *::before { box-sizing: border-box; }.cierre h2,
+.cierre h3,
+.cierre p { margin: 0; padding: 0; max-width: none; text-transform: none; }.cierre h2,
+.cierre h3 {
+color: inherit;
+font-family: "Bricolage Grotesque", sans-serif;
+font-weight: 800;
+letter-spacing: -.045em;
+line-height: .95;
+}.cierre a { text-decoration: none; }
+.cierre :focus-visible { outline: 3px solid #CDE343; outline-offset: 4px; }.cierre__ancho {
+max-width: 1200px;
+margin-inline: auto;
+padding-inline: 16px;
+}.cierre__proyectos {
+padding-block: clamp(56px, 11vw, 160px) clamp(80px, 10vw, 140px);
+background: var(--marca);
+}.cierre__proyectos > .cierre__ancho {
+display: grid;
+justify-items: center;
+gap: clamp(32px, 8vw, 72px);
+}.cierre .project-next {
+display: grid;
+grid-template-columns: minmax(0, 1fr) auto;
+align-items: end;
+gap: 10px;
+width: 100%;
+padding: 20px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background-color: var(--next-bg);
+color: var(--next-ink);
+transition: transform 600ms var(--suave);
+}.cierre .project-next[data-theme="light"] { --linea: rgba(26, 23, 48, .18); }
+.cierre__antetitulo { font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.cierre .cierre__antetitulo { text-transform: uppercase; }
+.cierre .cierre__nombre { margin-block: 9px; font-size: 3.2rem; overflow-wrap: anywhere; }
+.cierre .cierre__rubro { margin-bottom: 6px; }
+.cierre__chips { display: flex; flex-wrap: wrap; gap: 6px; }.cierre__chips span {
+padding: 4px 10px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+font-size: 13px;
+line-height: 1.3;
+}.cierre__flecha {
+display: grid;
+place-items: center;
+width: 44px;
+height: 44px;
+border-radius: 50%;
+background: var(--next-ink);
+color: var(--next-bg);
+}.cierre svg { flex: none; width: 14px; height: 14px; transition: transform 360ms var(--suave); }.cierre__contacto { padding-block: 80px 24px; background: #4B2479; scroll-margin-top: 0; }
+.cierre__contacto > .cierre__ancho { display: grid; gap: 12px; }.cierre .cierre__firma {
+justify-self: start;
+margin-bottom: 4px;
+color: #CDE343;
+font: 400 2.6rem/1.1 Sacramento, cursive;
+transform: rotate(-4deg);
+}.cierre__tarjeta {
+padding: 16px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background: rgba(255, 255, 255, .05);
+box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}.cierre__tarjeta h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.cierre__tarjeta h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.cierre .cierre__mensaje { margin-top: 10px; }
+.cierre__acciones { display: grid; gap: 8px; margin-top: 18px; }
+.cierre__redes { display: grid; gap: 12px; }.cierre__boton {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+min-height: 46px;
+padding: 12px 20px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+color: #fff;
+font-size: 13px;
+font-weight: 700;
+transition: transform 360ms var(--suave);
+}.cierre__boton--lima { border-color: transparent; background: #CDE343; color: #1A1730; }
+.cierre__boton--volver { border-color: transparent; background: var(--volver-bg); color: var(--volver-ink); }
+.cierre .cierre__pie { padding: 40px 16px 0; color: rgba(255, 255, 255, .6); font-size: 12px; text-align: center; }@media (min-width: 641px) {
+.cierre__ancho { padding-inline: 24px; }
+.cierre .project-next { align-items: center; padding: 34px 40px; border-radius: 28px; }
+.cierre .cierre__nombre { font-size: clamp(4rem, 7.6vw, 7.4rem); }
+.cierre__flecha { width: 64px; height: 64px; }
+.cierre .cierre__firma { margin-bottom: 0; font-size: clamp(3.4rem, 5.4vw, 5.2rem); }
+.cierre__contacto > .cierre__ancho { gap: 14px; }
+.cierre__tarjeta { padding: 34px; border-radius: 30px; }
+.cierre__tarjeta h2 { font-size: clamp(2.8rem, 4vw, 3.9rem); }
+.cierre__tarjeta h3 { font-size: clamp(2rem, 2.8vw, 2.6rem); }
+.cierre__acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.cierre__redes { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; }
+.cierre__boton { font-size: 14px; }
+.cierre .cierre__pie { padding-top: 24px; }
+}@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+.cierre .project-next:hover { transform: scale(1.01); }
+.cierre .project-next:hover svg { transform: translateX(3px); }
+.cierre__boton:hover { transform: translateY(-1px); }
+}@media (prefers-reduced-motion: reduce) {
+.cierre .project-next, .cierre__boton, .cierre svg { transition: none; }
+}.cierre__pie img { display: inline-block; width: 56px; height: auto; margin-left: 2px; vertical-align: -2px; }@media (prefers-reduced-motion: no-preference) {
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: 300ms; }
+}html:has(dialog:modal) { overflow: hidden; }
+@media (pointer: coarse) {
+#ham, #mmx { min-width: 44px; min-height: 44px; }
+}.page-transition, html.is-arriving::after {
+position: fixed;
+inset: 0;
+z-index: 10000;
+pointer-events: none;
+transform-origin: top left;
+background: var(--page-transition-color, var(--arrive-color));
+}
+@media (prefers-reduced-motion: no-preference) {
+html.is-arriving::after {
+content: "";
+animation: reina-arrival 560ms cubic-bezier(.35,0,.2,1) forwards;
+}
+}
+@keyframes reina-arrival {
+0%, 8% { opacity: 1; }
+100% { opacity: 0; }
+}</style>
+<script defer src="../../js/rutas.js"></script>
+<script defer src="../../js/data.js"></script>
+<script defer src="../../js/cierre.js"></script>
+<script defer src="../../js/animations.js"></script>
+
+<style>@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwDVXplDs.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwA1Xp.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJnecmNE.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJfecg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/1Ptgg87LROyAm3K9-C8QSw.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/1Ptgg87LROyAm3Kz-C8.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:italic;font-weight:300;font-display:swap;src:url("../../fuentes/internas/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0poK5.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:italic;font-weight:300;font-display:swap;src:url("../../fuentes/internas/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXh0pg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:900;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:900;font-display:swap;src:url("../../fuentes/internas/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<style>
+:root{--s:min(13vw,125px);--negro:#070404;--demon:#242020;--wine:#841100;--luz:#ff5a3c;--g:max(20px,calc((100vw - 1240px)/2));
+--violeta:#3D2178;--lavanda:#BFA8F7;--pear:#D6E84F;--dark:#1C1230;--ivory:#FBF8F1;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}main{overflow-x:clip}
+body{margin:0;background:var(--negro);color:#fff;font:400 17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,blockquote{margin:0;padding:0}ul{list-style:none}img,video{display:block;max-width:100%}
+h2,.t{font:400 clamp(2.700rem,8.400vw,6.600rem)/1.1 Anton,Impact,sans-serif;text-transform:uppercase;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.b{position:relative;padding:clamp(68px,8.500vw,118px) var(--g)}
+.lead{margin-top:16px;max-width:34em;font-size:clamp(1.125rem,1.500vw,1.350rem)}
+/* títulos: sin mayúsculas sostenidas; negrita para lo importante y una sola caja de color */
+.kt{font:800 clamp(2.250rem,8.600vw,5.200rem)/1.120 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:none;text-wrap:wrap;display:flex;flex-wrap:wrap;align-items:baseline;gap:.06em .24em;--cb:var(--wine);--ct:#fff}
+.kt span{display:inline-block}.kt .bx{background:var(--cb);color:var(--ct);padding:.02em .16em .08em;rotate:-1deg}.kt .it{font-weight:500}.kt .br{flex-basis:100%;height:0}
+.js .kt>span{opacity:0}.js .kt.v>span{animation:pum .5s calc(var(--n)*110ms) cubic-bezier(.2,1.500,.4,1) both}.js .kt.v .bx{animation-name:caja;animation-duration:.45s;animation-timing-function:cubic-bezier(.7,0,.1,1)}
+@keyframes pum{from{opacity:0;transform:scale(1.700) rotate(4deg)}to{opacity:1}}@keyframes caja{from{opacity:1;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0)}}
+.ic{width:1em;height:1em;overflow:visible}.ic [pathLength]{stroke-dasharray:1;stroke-dashoffset:0}.js .dib .ic [pathLength]{stroke-dashoffset:1}.js .dib.v .ic [pathLength]{stroke-dashoffset:0;transition:stroke-dashoffset 1.500s .2s ease-in-out}
+/* corte en diagonal: cada sección entra cortando a la anterior mientras se baja */
+.cor{padding-top:clamp(50px,6vw,90px)}.fi{position:absolute;left:-4%;right:-4%;top:0;height:min(26vw,300px);background:inherit;transform:skewY(4deg);transform-origin:100% 0;will-change:transform;pointer-events:none}.o>.fi{transform:skewY(-4deg);transform-origin:0 0}.fi.ab{top:auto;bottom:0;transform-origin:0 100%}.cor>*:not(.fi):not(.flo){position:relative}
+.pre{padding-bottom:calc(clamp(48px,4.500vw,70px) + 8vw)!important}
+/* entra al acercarse; sin JS o con movimiento reducido ya está en su lugar */
+.js .r{opacity:0;transform:translateY(46px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*70ms)}.js .r.v{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .r,.js .kt>span{opacity:1;transform:none}.js .dib .ic [pathLength]{stroke-dashoffset:0!important}.js #rol .ln,.js #rol .pa{opacity:1}}
+</style>
+  <link rel="canonical" href="https://angireina.com/proyectos/the-villain-music/">
+  <meta property="og:url" content="https://angireina.com/proyectos/the-villain-music/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Angi Reina">
+  <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://angireina.com/#sitio","url":"https://angireina.com/","name":"Angi Reina","publisher":{"@id":"https://angireina.com/#angi"}},{"@type":"Person","@id":"https://angireina.com/#angi","name":"Angi Reina","alternateName":["reinabyangi","Reina by Angi"],"url":"https://angireina.com/sobre-mi/","image":"https://angireina.com/img/cv/angi.webp","jobTitle":"Diseñadora gráfica y community manager","description":"Diseñadora gráfica y community manager venezolana que vive en Villa Gobernador Gálvez, Argentina.","address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","nationality":{"@type":"Country","name":"Venezuela"},"knowsLanguage":["es","en"],"sameAs":["https://www.instagram.com/reinabyangi/"],"knowsAbout":["Diseño gráfico","Branding","Identidad visual","Rediseño de logo","Packaging","Gestión de redes sociales","Community management","Edición de videos","Contenido con inteligencia artificial","Tiendanube"]},{"@type":"ProfessionalService","@id":"https://angireina.com/#reina","name":"Reina · Angi Reina","url":"https://angireina.com/","description":"Servicio freelance de Angi Reina: branding, identidad visual y contenido para redes para PyMEs locales e internacionales.","image":"https://angireina.com/img/reina-compartir.png","logo":"https://angireina.com/img/logos/reina.svg","founder":{"@id":"https://angireina.com/#angi"},"address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","sameAs":["https://www.instagram.com/reinabyangi/"],"areaServed":["Villa Gobernador Gálvez","Rosario","Santa Fe","Argentina","Chile","Italia","Estados Unidos"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding e identidad visual","description":"Logo, colores, tipografías y aplicaciones para tu marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social media y community management","description":"Contenido para redes y community management, alineado a la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Edición de videos","description":"Edición de videos para redes, con la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tiendas online en Tiendanube","description":"Armado de tienda online en Tiendanube con la imagen de la marca.","provider":{"@id":"https://angireina.com/#reina"}}}]}},{"@type":"WebPage","url":"https://angireina.com/proyectos/the-villain-music/","name":"The Villain Music | Social media, estrategia y contenido con IA · Angi Reina","description":"Estrategia de redes para The Villain Music, proyecto musical con un cantante creado con IA. Mirá los reels, los videos y los resultados de Instagram en 30 días.","inLanguage":"es-AR","isPartOf":{"@id":"https://angireina.com/#sitio"},"mainEntity":{"@type":"CreativeWork","name":"The Villain Music","description":"Creación de contenido para The Villain Music (TVM), el proyecto musical de una clienta de Italia: reels y carruseles para sus redes. El artista, Jacob Demoke, está creado con inteligencia artificial: generé las imágenes y los videos, y también hice la edición.","creator":{"@id":"https://angireina.com/#angi"},"genre":"Proyecto para cliente","about":"Social media, estrategia y contenido con IA","image":"https://angireina.com/img/inicio/the-villain-music-800.webp"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://angireina.com/"},{"@type":"ListItem","position":2,"name":"Proyectos","item":"https://angireina.com/proyectos/"},{"@type":"ListItem","position":3,"name":"The Villain Music","item":"https://angireina.com/proyectos/the-villain-music/"}]}]}</script>
+</head>
+<body>
+<style>
+.nav{position:fixed;z-index:30;top:14px;left:50%;translate:-50% 0;width:min(1200px,100% - 32px);height:64px;padding:0 10px 0 22px;display:flex;align-items:center;justify-content:space-between;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(28,18,48,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ivory);font:600 16px Poppins,sans-serif}
+.nav img{width:96px}.nav ul{display:none;gap:4px}.nav ul a,.mm a{color:inherit;text-decoration:none}.nav ul a{display:block;padding:11px 17px;border-radius:99px}.nav ul a:hover,.nav ul a[aria-current]{background:rgba(255,255,255,.16)}
+.ham{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--pear);color:var(--dark)}.ham svg{width:20px}
+@media(min-width:700px){.nav ul{display:flex}.nav .ham{display:none}}
+.mm{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:14px 16px;border:0;background:rgba(28,18,48,.96);color:var(--ivory);font-family:Poppins,sans-serif}.mm header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px 9px 22px}.mm img{width:96px}.mm ul{display:grid;gap:10px;margin-top:20px}.mm li a{display:block;padding:18px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);font:800 26px "Bricolage Grotesque",sans-serif}
+</style>
+<nav class="nav" aria-label="Navegación principal"><a href="../../" aria-label="Reina, inicio"><img src="../../img/logos/reina.svg" alt="" width="96" height="31"></a><ul><li><a href="../../proyectos/" aria-current="page">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul><button class="ham" id="ham" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></nav>
+<dialog class="mm" id="mm" aria-label="Menú"><header><img src="../../img/logos/reina.svg" alt="Reina" width="96" height="31"><button class="ham" id="mmx" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><ul><li><a href="../../proyectos/">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul></dialog>
+
+<main>
+<style>
+#inicio{position:relative;height:100svh;min-height:600px;max-height:1100px;overflow:clip}
+#inicio .im{position:absolute;inset:0 0 -12%;will-change:transform}#inicio .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+#inicio .n{filter:grayscale(1) brightness(.3)}#inicio .c{filter:brightness(1.140) saturate(1.120)}
+#nie{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sob{position:absolute;inset:0;background:linear-gradient(transparent 34%,rgba(7,4,4,.78) 68%,var(--negro) 97%)}
+.pie{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:30px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-family:Poppins,sans-serif}
+.pie>div{will-change:transform}.pie .lo{width:min(40vw,19svh);height:auto;margin-bottom:20px}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;font:600 14px/1.300 Poppins,sans-serif;background:var(--lavanda);color:var(--dark)}
+.pie h1{margin:9px 0 0;font:800 clamp(2rem,9vw,3.400rem)/1.020 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}.pie p{margin-top:7px;font-size:16px;font-weight:500;line-height:1.400}
+.ir{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(28,18,48,.35);color:var(--ivory)}.ir svg{width:20px;animation:go 1.600s ease-in-out infinite}@keyframes go{50%{transform:translateY(5px)}}
+#inicio .c{opacity:calc(.08 + var(--l,.1)*.92);animation:none}.luz{position:absolute;inset:0;background:radial-gradient(60% 45% at 80% 30%,rgba(255,53,22,.8),transparent);mix-blend-mode:screen;opacity:calc(var(--l,.1)*(.12 + var(--b,0)*.8))}
+.fad{position:relative;width:min(300px,62vw);height:48px;margin-top:14px;touch-action:pan-y;cursor:grab}.fad:active{cursor:grabbing}.fad::before{content:"";position:absolute;top:20px;left:0;right:0;height:8px;background:linear-gradient(90deg,#ff3516 calc(var(--l,.1)*100%),rgba(255,255,255,.22) 0);box-shadow:0 0 calc(var(--l,.1)*30px) rgba(255,53,22,.7)}.fad::after{content:"";position:absolute;inset:4px 0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 1px,transparent 1px 10%);-webkit-mask:linear-gradient(#000 0 7px,transparent 0 33px,#000 0);mask:linear-gradient(#000 0 7px,transparent 0 33px,#000 0)}.fad i{position:absolute;z-index:2;top:3px;bottom:3px;width:32px;left:calc(var(--l,.1)*(100% - 32px));background:linear-gradient(90deg,#5a5252,#241f1f 44%,#ff3516 44% 56%,#241f1f 56%,#0d0909);box-shadow:0 6px 16px rgba(0,0,0,.7),inset 1px 0 rgba(255,255,255,.35)}
+.cu{font-weight:600!important}.cu b{display:block;font:900 1.700em/1 Montserrat,sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--luz)}
+@media(min-width:900px){#inicio .im{left:34%}#inicio .im img{object-position:50% 10%}#inicio .im::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--negro),transparent 38%)}.pie{bottom:48px}.pie .lo{width:min(22vw,33svh);margin-bottom:26px}.pie h1{font-size:clamp(3.400rem,5.400vw,5.200rem)}.pie p{font-size:18px}}
+</style>
+<section data-transition-cover="the-villain-music" id="inicio"><div class="im" data-p=".22"><img class="n" width="1122" height="1402" src="img/portada.webp" alt="Retrato de Jacob Demoke, el cantante de The Villain Music" fetchpriority="high"><img class="c" width="1122" height="1402" src="img/portada.webp" alt=""></div><div class="luz"></div><div class="sob"></div><canvas id="nie" aria-hidden="true"></canvas>
+<div class="pie"><div data-p="-.12"><img class="lo" src="img/logo.webp" srcset="img/logo-300.webp 300w, img/logo-550.webp 550w, img/logo.webp 875w" sizes="(min-width:900px) 320px, min(40vw,19svh)" fetchpriority="high" alt="The Villain Music" width="900" height="925"><span class="tag">Cliente real</span><h1>The Villain Music</h1><p>Social media, estrategia y contenido con IA</p><div class="fad" id="fad" role="slider" tabindex="0" aria-label="Luz y volumen" aria-valuemin="0" aria-valuemax="100"><i></i></div><p class="cu"><b id="cv">0</b> visualizaciones en 30 días</p></div><a class="ir" href="#rol" aria-label="Bajar al proyecto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg></a></div></section>
+
+<style>
+#rol{background:var(--demon);z-index:1}#rol dl{margin:0;display:grid;gap:clamp(24px,3.400vw,44px)}#rol .ln dt{font:600 17px/1.300 Montserrat,sans-serif;color:var(--luz);margin-bottom:8px}#rol .ln dd.ft{font:500 16px/1.500 Montserrat,sans-serif;letter-spacing:0}#rol .ln dd:not(.ft){margin:0;font:600 clamp(1.380rem,5.700vw,2.300rem)/1.340 Montserrat,sans-serif;letter-spacing:-.025em;text-wrap:pretty}
+#rol{padding-top:max(108px,clamp(68px,8.500vw,118px))}
+#rol .ln mark{color:#fff;font-weight:800;padding:.02em .16em .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(var(--wine),var(--wine)) 0 0/100% 100% no-repeat}#rol .ln .an{display:block}#rol .ln .nu{display:block;font:900 clamp(3.300rem,16vw,7.600rem)/1 Montserrat,sans-serif;letter-spacing:-.06em;font-variant-numeric:tabular-nums;margin-bottom:.06em}
+#rol .ft{margin:12px 0 0;color:rgba(255,255,255,.8)}
+#rol .pa{margin-top:clamp(30px,4vw,54px);padding-top:clamp(24px,3vw,36px);border-top:1px solid rgba(255,255,255,.24);display:grid;gap:20px;justify-items:start}#rol .pa p{font-size:clamp(1.150rem,1.700vw,1.450rem);line-height:1.500;max-width:28em}
+#rol .wa{display:inline-flex;align-items:center;gap:11px;min-height:56px;padding:14px clamp(16px,5vw,26px);background:#fff;color:var(--wine);font:700 clamp(16px,4.400vw,17px)/1.250 Montserrat,sans-serif;text-decoration:none;transition:background .2s,color .2s}#rol .wa svg{width:24px;flex:none}@media(hover:hover){#rol .wa:hover{background:var(--wine);color:#fff}}
+@media(min-width:900px){#rol .ln{display:grid;grid-template-columns:230px minmax(0,1fr)}#rol .ln dt{padding:.55em 40px 0 0}#rol .ln dd{grid-column:2}#rol .ln .nw{display:flex;flex-wrap:wrap;align-items:center;gap:0 .8em}#rol .ln .an{flex:0 0 100%}#rol .ln .nu{font-size:clamp(5.400rem,8vw,6.400rem);margin:0;flex:none}#rol .ln .de{flex:1 1 0;min-width:0;max-width:15em}#rol .pa{padding-left:230px;grid-template-columns:1fr auto;align-items:center}}
+/* tres líneas, una por una, por tiempo y no por scroll; quedan fijas */
+.js #rol .ln,.js #rol .pa{opacity:0}.js #rol.v .ln{animation:lin .55s calc(var(--i)*850ms) cubic-bezier(.2,1.300,.4,1) both}.js #rol.v .pa{animation:lin .55s 2.500s cubic-bezier(.2,1.300,.4,1) both}.js #rol.v .ln mark{animation:mar .45s calc(var(--i)*850ms + 350ms) cubic-bezier(.7,0,.1,1) both}
+@keyframes lin{from{opacity:0;transform:translateY(38px) scale(1.060)}to{opacity:1;transform:none}}@keyframes mar{from{background-size:0 100%}to{background-size:100% 100%}}
+.flo{position:absolute;inset:0;pointer-events:none;color:rgba(255,255,255,.34);overflow:hidden}.flo i{position:absolute;font-size:clamp(110px,20vw,280px);will-change:transform}
+.ci{position:relative;z-index:1;background:var(--demon);overflow:hidden;padding:0 0 calc(30px + 9vw)}.ci div{display:flex;gap:12px;width:max-content;will-change:transform}.ci div+div{margin-top:12px}.ci img{width:clamp(180px,24vw,340px);aspect-ratio:4/5;object-fit:cover;flex:none}
+</style>
+<section class="b" id="rol" aria-label="Te presento el proyecto"><dl><div class="ln" style="--i:0"><dt>Te presento a The Villain Music</dt><dd>Es el proyecto de Jacob Demoke, un <mark>cantante creado con IA.</mark> Él no existe, pero la clienta que me confió sus&nbsp;redes&nbsp;sí.</dd></div><div class="ln" style="--i:1"><dt>Lo que hice</dt><dd><mark>Me ocupo de todo:</mark> pienso la estrategia, escribo los guiones, creo las imágenes y los videos, y diseño cada publicación.</dd></div><div class="ln" style="--i:2"><dt>Cómo quedó</dt><dd class="nw"><span class="an">En 30 días sumó</span> <span class="nu">146.383</span> <span class="de">visualizaciones, un <mark style="white-space:nowrap">167% más</mark> que en los 30 anteriores.</span></dd><dd class="ft">Datos de toda la cuenta de Instagram, del 26/11 al 25/12/2026.</dd></div></dl>
+<div class="pa"><p>Acá es música, pero podría ser tu negocio. Si no llegás a ocuparte de tus redes, contame.</p><a class="wa" href="https://wa.me/5493417836449?text=Hola%20Angi%2C%20vi%20The%20Villain%20Music%20y%20necesito%20ayuda%20con%20mis%20redes."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.500 12a8.500 8.500 0 0 1-12.700 7.400L3.500 20.500l1.200-4.200A8.500 8.500 0 1 1 20.500 12Z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l.5-1.800-2-.9-.9 1c-1.200-.5-2-1.300-2.500-2.500l1-.9-.9-2z"/></svg>Quiero ayuda con mis redes</a></div></section>
+<div class="ci" id="ci" aria-hidden="true"></div>
+
+<style>
+#logros{background:var(--wine);z-index:2}#logros .kt{--cb:#fff;--ct:var(--wine)}#logros .flo{color:rgba(255,255,255,.22)}#logros>*{position:relative}#logros .flo{position:absolute}
+.gr{margin-top:clamp(20px,4vw,50px)}.gr b{display:block;font:900 clamp(3.900rem,20.500vw,17rem)/1 Montserrat,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.06em;margin-left:-.04em}.gr span{font-size:clamp(1.100rem,2vw,1.700rem);font-weight:600}
+.gr em,.do em{font-style:normal;font-weight:700;background:#fff;color:var(--wine);padding:.05em .45em;margin-left:.3em;white-space:nowrap}.ba{margin:clamp(30px,5vw,64px) 0 0}.ba div{display:flex;align-items:flex-end;gap:clamp(2px,.5vw,7px);height:clamp(130px,20vw,260px);border-bottom:2px solid rgba(255,255,255,.5)}.ba i{flex:1;height:calc(var(--h)*100%);background:rgba(255,255,255,.62);transform-origin:50% 100%}.ba i.t{background:#fff}.js .ba:not(.v) i{transform:scaleY(0)}.js .ba.v i{animation:sube .7s calc(var(--n)*35ms) cubic-bezier(.2,1.300,.4,1) both}@keyframes sube{from{transform:scaleY(0)}}.ba figcaption{position:relative;height:54px;font-size:15px;line-height:1.350;font-weight:600}.ba figcaption span{position:absolute;top:8px}
+.do{display:grid;gap:26px 32px;margin-top:clamp(24px,4vw,56px)}.do b,.nm b{display:block;font:900 clamp(2.900rem,5.600vw,5.400rem)/1.050 Montserrat,sans-serif;letter-spacing:-.06em;font-variant-numeric:tabular-nums}.do span{font-size:clamp(1.125rem,1.300vw,1.250rem);font-weight:600;line-height:1.500;display:block}@media(min-width:700px){.do{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.me{display:grid;gap:26px;margin-top:clamp(70px,10vw,140px);align-items:center}.me .vv{position:relative;aspect-ratio:108/130;overflow:hidden;margin-inline:calc(var(--g)*-1)}.me video{width:100%;height:100%;object-fit:cover}
+.nm{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-top:24px}.nm b{font-size:clamp(2.500rem,9.800vw,5rem)}.nm span{font-size:17px;font-weight:500}
+.nt{margin-top:28px;font-size:16px;line-height:1.500;max-width:40em}
+.ci2{margin-top:clamp(70px,10vw,130px);font-size:clamp(1.500rem,3.900vw,3.100rem);line-height:1.350;font-weight:500;max-width:22em}.ci2 mark{background:#fff;color:var(--wine);font-weight:600;padding:0 .2em}.ci2 cite{display:block;margin-top:18px;font-style:normal;font-size:17px;font-weight:600}
+@media(min-width:900px){.me{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}.me .vv{margin:0}}
+</style>
+<section class="b cor pre" id="logros"><h2 class="kt "><span class="it">En 30 días,</span> <span class="k">la cuenta</span> <span class="bx">creció.</span> </h2><p class="lead r">Cada barra es un día. Venía tranquila, y con el primer reel empezó a moverse. Desde ahí, los días buenos se hicieron mucho más seguidos.</p>
+<div class="gr r"><b data-n="146383">146.383</b><span>visualizaciones en Instagram <em>+167%</em></span></div>
+<figure class="ba r" role="img" aria-label="Visualizaciones por día, del 26 de noviembre al 25 de diciembre. Suben desde el primer reel, el 2 de diciembre, y llegan a 11.857 el 11 de diciembre."><div><i style="--h:0.058;--n:0"></i><i style="--h:0.058;--n:1"></i><i style="--h:0.100;--n:2"></i><i style="--h:0.071;--n:3"></i><i style="--h:0.312;--n:4"></i><i style="--h:0.231;--n:5"></i><i style="--h:0.712;--n:6"></i><i style="--h:0.433;--n:7"></i><i style="--h:0.473;--n:8"></i><i style="--h:0.104;--n:9"></i><i style="--h:0.115;--n:10"></i><i style="--h:0.892;--n:11"></i><i style="--h:0.120;--n:12"></i><i style="--h:0.462;--n:13"></i><i style="--h:0.285;--n:14"></i><i style="--h:1.000;--n:15" class=t></i><i style="--h:0.980;--n:16"></i><i style="--h:0.360;--n:17"></i><i style="--h:0.512;--n:18"></i><i style="--h:0.393;--n:19"></i><i style="--h:0.336;--n:20"></i><i style="--h:0.462;--n:21"></i><i style="--h:0.555;--n:22"></i><i style="--h:0.232;--n:23"></i><i style="--h:0.254;--n:24"></i><i style="--h:0.873;--n:25"></i><i style="--h:0.540;--n:26"></i><i style="--h:0.417;--n:27"></i><i style="--h:0.581;--n:28"></i><i style="--h:0.424;--n:29"></i></div><figcaption><span style="left:20%">2 dic<br>Primer reel</span><span style="left:50%">11 dic<br>11.857 en un día</span></figcaption></figure>
+<div class="do"><div class="r"><b data-n="16195">16.195</b><span>interacciones <em>+288%</em></span></div><div class="r" style="--i:1"><b>34,7 mil</b><span>cuentas alcanzadas <em>+233%</em></span></div></div>
+<p class="nt r">Son datos de toda la cuenta de Instagram, del 26 de noviembre al 25 de diciembre de 2026. Los porcentajes comparan con los 30 días anteriores.</p>
+<div class="me"><div class="vv r"><video src="v/mejor.mp4" poster="img/v-mejor.webp" muted loop playsinline preload="none" aria-label="Fragmento del reel Bad Girls Don't Get Gifts"></video></div><div><h2 class="kt" style="font-size:clamp(1.900rem,4.200vw,3.400rem)"><span class="it">Un reel que se</span> <span class="k">guarda</span> <span class="it">y se</span> <span class="bx">comparte.</span> </h2><div class="nm"><div class="r"><b data-m="DgzXa4bz6Wn.vistas" data-n="20043">20.043</b><span>visualizaciones</span></div><div class="r" style="--i:1"><b data-m="DgzXa4bz6Wn.likes" data-n="1836">1.836</b><span>me gusta</span></div><div class="r"><b data-m="DgzXa4bz6Wn.guardados" data-n="440">440</b><span>guardados</span></div><div class="r" style="--i:1"><b data-m="DgzXa4bz6Wn.compartidos" data-n="572">572</b><span>compartidos</span></div></div><p class="nt r">Se llama Bad Girls Don't Get Gifts y salió el 11 de diciembre. Cuando alguien guarda o comparte un reel, suele ser porque quiere volver a verlo o mostrárselo a otra persona.</p></div></div>
+<blockquote class="ci2 r">“…a la primera semana de comenzar a publicar en mi proyecto he visto su <mark>resultado inmediato.</mark>”<cite>Numa, creadora de The Villain Music</cite></blockquote></section>
+
+<style>
+#yt{background:#0c0808;z-index:3;padding-inline:0;transition:background .6s}#yt .tit{padding-inline:var(--g)}
+.cine{position:relative;margin:clamp(26px,4vw,50px) auto 0;width:min(1240px,100%);will-change:transform}
+.cine canvas{position:absolute;left:50%;top:50%;width:64px;height:36px;margin:-18px 0 0 -32px;filter:blur(2.500px) saturate(1.600);transform:scale(calc(min(1240px,100vw)/64px*1.120));opacity:.85;will-change:transform}
+.pan{position:relative;aspect-ratio:16/9;background:var(--demon);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}.pan video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:pointer}.pan .gol{position:absolute;inset:0;background:var(--wine);pointer-events:none;clip-path:inset(0 100% 0 0)}.pan.go .gol{animation:barre .7s cubic-bezier(.7,0,.2,1)}@keyframes barre{0%{clip-path:inset(0 100% 0 0)}45%,55%{clip-path:inset(0)}100%{clip-path:inset(0 0 0 100%)}}
+.mdo{position:relative;display:flex;align-items:center;gap:8px;padding:12px var(--g) 0;width:min(1240px,100%)}@media(min-width:1280px){.mdo{padding-inline:0}}.mdo button{width:52px;height:52px;display:grid;place-items:center;background:rgba(255,255,255,.12);flex:none;transition:background .2s}.mdo button:hover{background:var(--wine)}.mdo svg{width:22px;height:22px;fill:#fff}.mdo #yson{background:var(--wine);width:auto;padding:0 18px;display:flex;align-items:center;gap:10px;font-weight:600}.mdo #yson[aria-pressed=true]{background:#fff;color:var(--wine)}.mdo #yson[aria-pressed=true] svg{fill:var(--wine)}.mdo a{margin-left:auto;font-weight:600;font-size:15px;color:#fff;text-underline-offset:4px;padding:14px 0;white-space:nowrap}@media(max-width:400px){.mdo button{width:46px}.mdo #yson{padding:0 12px;gap:7px;font-size:15px}}
+#yb{height:4px;background:rgba(255,255,255,.18);position:relative}#yb i{position:absolute;inset:0;background:var(--luz);transform-origin:0 50%;transform:scaleX(0)}
+#yl{display:flex;gap:10px;overflow-x:auto;padding:22px var(--g) 10px;scrollbar-width:none;overscroll-behavior-x:contain}#yl::-webkit-scrollbar{display:none}#yl button{flex:1 0 clamp(180px,46vw,232px);position:relative;transition:transform .35s cubic-bezier(.2,1.400,.4,1),opacity .3s;opacity:.62;overflow:hidden}#yl button[aria-pressed=true]{opacity:1;outline:3px solid var(--luz);outline-offset:-3px}#yl button:hover{transform:translateY(-6px) rotate(-1deg);opacity:1}#yl img{width:100%;aspect-ratio:16/9}
+@media(min-width:1280px){#yl{width:1240px;margin:auto;padding-inline:0}#yl button{flex-basis:0}}
+#yt .lead{padding-inline:var(--g);max-width:none}#yt .lead span{display:block;max-width:36em}
+</style>
+<section class="b cor o pre" id="yt"><div class="tit"><h2 class="kt "><span class="it">Para YouTube,</span> <span class="k">cinco</span> <span class="bx">lyric videos</span> </h2></div>
+<div class="cine" id="cine"><canvas width="32" height="18" id="amb" aria-hidden="true"></canvas><div class="pan" id="pan"><video id="yv" muted playsinline preload="none"></video><div class="gol"></div></div><div id="yb"><i></i></div></div>
+<div class="mdo cine" style="margin-top:0"><button id="yan" aria-label="Video anterior"><svg viewBox="0 0 24 24"><path d="M6 5h3v14H6zM20 5v14L9.500 12z"/></svg></button><button id="ysi" aria-label="Video siguiente"><svg viewBox="0 0 24 24"><path d="M15 5h3v14h-3zM4 5v14l10.500-7z"/></svg></button><button id="yson" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9z"/><path d="M15 8.500a5 5 0 0 1 0 7M17.500 5.500a9 9 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Con sonido</span></button><a id="yu" href="#yt" target="_blank" rel="noopener">En YouTube</a></div>
+<div id="yl"></div><p class="lead r"><span>El EP es un disco cortito, de cinco canciones, y cada una tiene su video. Las palabras se mueven con la música y los dibujos se van trazando con ellas. Las portadas comparten estilo, para que de un vistazo sepas que son del mismo disco. Los ven en un canal de 18,4 mil suscriptores.</span></p></section>
+
+<style>
+#plan{background:#fff;color:var(--demon);z-index:4}#ca2{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:26px}
+#ca2>*{position:relative;aspect-ratio:4/5;overflow:hidden;background:#f1ecec;font:500 13px/1 Montserrat,sans-serif;color:#6b6262;padding:5px;text-align:left}
+.js #ca2 button{opacity:0}.js #ca2.v button{animation:pum .45s calc(var(--n)*55ms) cubic-bezier(.2,1.500,.4,1) both}#ca2 button{color:#fff;transition:transform .35s cubic-bezier(.2,1.300,.4,1)}#ca2 button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#ca2 button b{position:absolute;left:0;top:0;padding:4px 5px;background:rgba(7,4,4,.72);font-weight:600}#ca2 .est b{background:var(--wine)}#ca2 button[aria-pressed=true]{outline:4px solid var(--wine);outline-offset:-1px;transform:scale(1.160) rotate(-2deg);z-index:3}@media(hover:hover){#ca2 button:hover{transform:scale(1.140);z-index:4}}
+#ca2 button em{position:absolute;left:0;right:0;bottom:0;padding:16px 3px 5px;font:600 clamp(10px,1vw,13px)/1 Montserrat,sans-serif;text-align:center;background:linear-gradient(transparent,rgba(7,4,4,.85));white-space:nowrap}#ca2 button s{text-decoration:none}.ig .ot button:disabled{opacity:.35}#ca2 button em svg{width:1em;height:1em;display:inline-block;vertical-align:-.12em;fill:#ff5a3c;stroke:#ff5a3c;margin-right:3px}
+.lat{animation:lat 2.200s infinite}@keyframes lat{0%,30%,100%{transform:none}10%{transform:scale(1.250)}20%{transform:scale(.95)}}
+.ig{width:min(440px,100%);max-width:none;max-height:100dvh;margin:auto;padding:0;border:0;background:#fff;color:#17110f;overflow:auto;overscroll-behavior:contain;font:400 16px/1.500 Montserrat,sans-serif;border-radius:14px}.ig::backdrop{background:rgba(7,4,4,.86)}.ig[open]{animation:igin .45s cubic-bezier(.2,1.200,.4,1)}@keyframes igin{from{opacity:0;transform:translateY(40px) scale(.94)}}
+.ig .cab{display:flex;align-items:center;gap:11px;padding:11px 8px 11px 14px}.ig .cab img{width:42px;height:42px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--wine)}.ig .cab b,.ig .cab span{display:block;line-height:1.300}.ig .cab b{font-weight:700}.ig .cab span{font-size:14px;color:#5f5553}.ig .cab button{margin-left:auto;width:46px;height:46px;display:grid;place-items:center}.ig .cab button svg{width:24px}
+.ig .med{position:relative;background:#0c0808;aspect-ratio:4/5;max-height:58dvh;width:100%;overflow:hidden}.ig .med video{width:100%;height:100%;object-fit:contain;cursor:pointer}.ig .car{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.ig .car::-webkit-scrollbar{display:none}.ig .car img{flex:none;width:100%;height:100%;object-fit:contain;scroll-snap-align:center;scroll-snap-stop:always}
+.ig .med .fx,.ig .med .so{position:absolute;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(7,4,4,.62);color:#fff}.ig .med .so{right:12px;bottom:12px}.ig .med .so svg{width:21px;fill:#fff}.ig .med .fx{top:50%;margin-top:-22px}.ig .med .fx svg{width:20px}.ig .fx.a{left:10px}.ig .fx.b{right:10px}.ig .fx[hidden]{display:none}
+.ig .pts{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:5px;pointer-events:none}.ig .pts i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.5)}.ig .pts i.v{background:#fff}
+.ig .hh{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0}.ig .hh svg{width:120px;fill:#fff;stroke:#fff}.ig .hh.v{animation:hh .9s}@keyframes hh{0%{opacity:0;transform:scale(.3)}25%{opacity:1;transform:scale(1.150)}40%{transform:scale(1)}75%{opacity:1}100%{opacity:0;transform:scale(1.100)}}
+.ig .met{display:flex;gap:16px;padding:14px 14px 4px;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums}.ig .met span{display:flex;align-items:center;gap:6px}.ig .met svg{width:26px;height:26px}.ig .met span:last-child{margin-left:auto}.ig .met .l svg{fill:#e0301a;stroke:#e0301a}
+.ig .tx{padding:4px 14px 0}.ig .vi{font-weight:700}.ig .tx p{margin-top:6px}.ig .tx p b{font-weight:700}.ig .pi{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px 14px;font-size:14px;color:#5f5553}.ig .pi a{color:var(--wine);font-weight:700;text-underline-offset:3px;padding:10px 0;white-space:nowrap}
+.ig .ot{display:flex;border-top:1px solid #e6dedd}.ig .ot button{flex:1;min-height:50px;font-weight:600;font-size:15px}.ig .ot button+button{border-left:1px solid #e6dedd}.ig .ot button:hover{background:#f6f1f0}.ig :focus-visible{outline-color:var(--wine)}
+@media(min-width:900px){.ig{width:min(980px,94vw);height:min(720px,92dvh);overflow:hidden}.ig[open]{display:grid;grid-template-columns:minmax(0,1.300fr) minmax(330px,1fr);grid-template-rows:auto 1fr auto auto auto}.ig .med{grid-row:1/-1;aspect-ratio:auto;max-height:none;height:100%;min-height:0}.ig .cab,.ig .tx,.ig .met,.ig .pi,.ig .ot{grid-column:2}.ig .cab{grid-row:1;border-bottom:1px solid #e6dedd}.ig .tx{grid-row:2;overflow:auto;padding-top:14px;display:flex;flex-direction:column}.ig .tx p{order:-1;margin:0 0 14px;font-size:17px}.ig .vi{margin-top:auto;padding-bottom:12px;font-weight:600;font-size:17px}.ig .vi b{display:block;font:800 clamp(2.600rem,4.600vw,4rem)/1.050 Montserrat,sans-serif;letter-spacing:-.05em;font-variant-numeric:tabular-nums}.ig .met{grid-row:3;border-top:1px solid #e6dedd}.ig .pi{grid-row:4}.ig .ot{grid-row:5}}
+@media(max-width:899px){.ig[open]{display:flex;flex-direction:column}.ig>*{flex:none}.ig .cab{order:-1;position:sticky;top:0;z-index:3;background:#fff}}@media(max-width:480px){.ig{border-radius:0}}
+#pd{width:100%;text-align:left;cursor:pointer}#pd .mi{display:flex;gap:14px;margin-top:9px;font-weight:600;font-size:15px}#pd .mi i{font-style:normal;display:flex;gap:5px;align-items:center}#pd .mi svg{width:19px}#pd .mi i:first-child svg{fill:var(--wine);stroke:var(--wine)}
+#pd{display:flex;gap:16px;align-items:center;margin-top:20px;min-height:130px}#pd img{width:104px;aspect-ratio:4/5;object-fit:cover;flex:none}#pd b{display:block;font:700 clamp(1.300rem,4vw,1.900rem)/1.200 Montserrat,sans-serif;letter-spacing:-.03em}#pd span{display:block;margin-top:4px;line-height:1.450}
+@media(min-width:900px){#plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.350fr);gap:0 64px}#plan>div:first-child{align-self:center}#plan h2{font-size:clamp(2.300rem,3.600vw,3.400rem)}#ca2{margin:0;gap:7px}#pd{margin-top:34px;align-items:flex-end}#pd img{width:190px}}
+</style>
+<section class="b cor pre" id="plan"><div><h2 class="kt "><span class="k">Un mes</span> <span class="it">pensado</span> <span class="bx">día por día</span> </h2><p class="lead r">Fueron 10 reels, 4 carruseles y 5 videos de YouTube, todos alrededor del estreno del 18. Hasta ese día, cada publicación adelantaba un poco del EP. Después, invitaban a escucharlo.</p><button id="pd"></button></div><div id="ca2"></div></section>
+<dialog class="ig" id="ig" aria-label="Publicación de Instagram"><div class="med" id="igm"></div><div class="cab"><img src="img/av.webp" alt="" width="42" height="42"><div><b>the.villainmusic</b><span id="igf"></span></div><button id="igx" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="met"><span class="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.500S3.500 15.300 3.500 9.300A4.700 4.700 0 0 1 12 6.600a4.700 4.700 0 0 1 8.500 2.700c0 6-8.500 11.200-8.500 11.200Z"/></svg><b data-k="likes" aria-label="me gusta"></b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.500 12a8.500 8.500 0 1 0-3.300 6.700l3 .8-.9-2.900a8.400 8.400 0 0 0 1.200-4.600Z"/></svg><b data-k="comentarios"></b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3.500 10 14.500M21 3.500l-6.800 17.200L10 14.500 3.300 10.300 21 3.500Z"/></svg><b data-k="compartidos"></b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 3.500h13v17L12 14.800 5.500 20.500Z"/></svg><b data-k="guardados"></b></span></div><div class="tx"><div class="vi"><b data-k="vistas"></b> visualizaciones</div><p lang="en"><b>the.villainmusic</b> <span id="igt"></span></p></div><div class="pi"><span id="igu"></span><a id="iga" target="_blank" rel="noopener">Ver en Instagram</a></div><div class="ot"><button id="ig0">Anterior</button><button id="ig1">Siguiente</button></div></dialog>
+
+<style>
+#rostro{z-index:3;position:relative;background:var(--negro);height:clamp(700px,132svh,1320px);overflow:clip}#rostro .f{position:absolute;inset:-8% 0;will-change:transform}#rostro .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;opacity:0;transition:opacity .22s}#rostro .f img.v{opacity:1}
+#rostro::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 52%,rgba(7,4,4,.86) 78%,var(--negro))}#rostro .x{position:absolute;z-index:2;left:var(--g);right:var(--g);bottom:calc(40px + 9vw)}
+@media(min-width:900px){#rostro .f{left:36%}#rostro::after{background:linear-gradient(90deg,var(--negro) 34%,transparent 60%)}#rostro .x{bottom:auto;top:50%;translate:0 -50%;width:min(50vw,640px)}#rostro .kt{font-size:clamp(2.800rem,4.600vw,4.400rem)}}
+</style>
+<section id="rostro" class="cx"><div class="f" data-p=".1" id="ros"></div><div class="x"><h2 class="kt "><span class="k">Once</span> <span class="it">escenas,</span> <span class="bx">siempre él.</span> </h2><p class="lead r">Cuando trabajás con IA, lo difícil es que una persona siga siendo la misma en cada imagen. Yo le cambio la ropa, la luz y el lugar, y Jacob sigue siendo Jacob. Por eso se siente real, aunque no exista.</p></div></section>
+
+<style>
+#hago{background:var(--wine);z-index:6}#hago .kt{--cb:#fff;--ct:var(--wine)}#hago ul{margin-top:clamp(24px,4vw,50px)}#hago li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(96px,26vw,130px);gap:4px 18px;align-items:center;padding:20px 0;border-top:1px solid rgba(255,255,255,.22)}#hago li:last-child{border-bottom:1px solid rgba(255,255,255,.22)}
+#hago h3{font:700 clamp(1.600rem,6.600vw,3rem)/1.150 Montserrat,sans-serif;letter-spacing:-.03em;transition:transform .5s cubic-bezier(.2,.9,.2,1),color .3s}#hago li p{font-size:17px;line-height:1.500;margin-top:6px}#hago li>span{overflow:hidden;aspect-ratio:4/5;display:block}#hago li img{width:100%;height:118%;object-fit:cover;object-position:50% 20%;will-change:transform}
+@media(min-width:900px){#hago li{grid-template-columns:minmax(0,1.100fr) minmax(0,1fr) 170px;gap:40px;padding:22px 0}#hago li>div{display:contents}#hago li p{font-size:19px;margin:0}#hago li>span{aspect-ratio:1}#hago li:hover h3{transform:translateX(18px);background:#fff;color:var(--wine)}#hago h3{justify-self:start;padding:.04em .12em}}
+</style>
+<section class="b cor pre" id="hago"><h2 class="kt "><span class="it">De la</span> <span class="k">idea</span> <span class="it">al</span> <span class="bx">resultado.</span> </h2><ul id="hl"></ul></section>
+
+<style>
+#reels{background:var(--demon);z-index:7;padding-inline:0;}#reels>h2,#reels>.lead{margin-inline:var(--g)}
+#ree{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--g);padding:30px var(--g) 18px;scrollbar-width:none;overscroll-behavior-x:contain}#ree::-webkit-scrollbar{display:none}
+.ta{flex:none;width:min(70vw,330px);scroll-snap-align:center;will-change:transform}.ta button{position:relative;display:block;width:100%;aspect-ratio:9/16;overflow:hidden;background:#000}.ta video{width:100%;height:100%;object-fit:cover}
+.ta i{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(7,4,4,.66);transition:background .2s}.ta i svg{width:22px;fill:#fff}.ta .o1{display:none}.ta.son i{background:#c21a05}.ta.son .o1{display:block}.ta.son .o0{display:none}
+.ta h3{font:700 1.250rem/1.250 Montserrat,sans-serif;letter-spacing:-.015em;margin-top:14px}.ta p{font-size:16px;line-height:1.450;margin-top:2px}
+.fl{display:none;gap:10px;margin:6px var(--g) 0}.fl button{width:54px;height:54px;border-radius:50%;border:1.500px solid #fff;display:grid;place-items:center}.fl svg{width:22px}.fl button:hover{background:var(--wine)}@media(hover:hover){.fl{display:flex}}
+</style>
+<section class="b cor o pre" id="reels"><h2 class="kt "><span class="it">Ahora sí:</span> <span class="k">dale</span> <span class="bx">play.</span> </h2><p class="lead r">Cada uno empezó como una idea escrita y terminó con Jacob en pantalla. Las tomas las creo con IA, hago que los labios sigan la canción y edito al ritmo de la música.</p><div id="ree" tabindex="0" role="region" aria-label="Reels"></div><div class="fl"><button id="ant" aria-label="Reels anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button><button id="sig" aria-label="Más reels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div></section>
+
+<style>
+#cual{background:var(--negro);z-index:8}#cual .z{display:grid;gap:26px;margin-top:30px}.pz{position:relative;height:clamp(400px,112vw,640px)}.pz img{position:absolute;left:50%;height:100%;aspect-ratio:4/5;object-fit:cover;translate:-50% 0;transition:transform .7s cubic-bezier(.2,.9,.2,1),filter .5s;box-shadow:0 20px 50px rgba(0,0,0,.6);transform:translateX(calc(var(--d)*15%)) rotate(calc(var(--d)*4deg)) scale(calc(1 - var(--a)*.1));z-index:calc(9 - var(--a));filter:brightness(calc(1 - var(--a)*.3));cursor:pointer}
+#cq{display:flex;flex-wrap:wrap;gap:4px 18px}#cq button{min-height:46px;font:700 clamp(1.400rem,5.800vw,2.800rem)/1.200 Montserrat,sans-serif;letter-spacing:-.03em;color:rgba(255,255,255,.75);transition:background .2s,color .2s,transform .35s cubic-bezier(.2,1.500,.4,1);padding:0 .12em}#cq button[aria-pressed=true]{color:#fff;background:var(--wine);transform:rotate(-1.500deg)}#ver{display:inline-flex;align-items:center;min-height:50px;padding:10px 20px;background:#fff;color:var(--demon);font-weight:600;margin-top:20px;text-align:left}
+@media(min-width:900px){#cual .z{grid-template-columns:minmax(0,1fr) minmax(0,1.100fr);align-items:center;gap:60px}.pz{order:2;height:640px}#cq{flex-direction:column;align-items:flex-start}}
+</style>
+<section class="b cor pre" id="cual"><h2 class="kt "><span class="it">Cinco canciones,</span> <span class="k">¿cuál</span> <span class="bx">sos vos?</span> </h2><p class="lead r">Con este carrusel presenté el EP. Cada canción es un tipo de persona, así que mientras lo deslizás te vas buscando. Es como un juego, y dan ganas de contar cuál te tocó.</p><div class="z"><div class="pz" id="pz"></div><div><div id="cq" lang="en"></div><button id="ver"></button></div></div></section>
+
+<style>
+#creditos{background:#fff;color:var(--demon);z-index:9}#creditos .q{text-wrap:wrap}#creditos .q{font-size:clamp(1.600rem,4vw,3.200rem);line-height:1.260;font-weight:600;letter-spacing:-.02em}#creditos .q mark{background:var(--wine);color:#fff;padding:0 .12em}#creditos .w{display:grid;gap:1.300em;margin-top:clamp(34px,5vw,64px);font-size:clamp(1.125rem,1.500vw,1.300rem);line-height:1.700;max-width:40em}#creditos footer{margin-top:34px;display:flex;align-items:center;gap:20px;font-weight:600;line-height:1.400}#creditos footer b{display:block;font:700 2rem/1.100 Montserrat,sans-serif;letter-spacing:-.04em}
+</style>
+<section class="b cor o" id="creditos"><blockquote><p class="kt q" style="display:block"><mark>La recomiendo con los ojos cerrados,</mark> mi proyecto no solo ha despegado sino que he podido dejar el contenido mensual en manos de alguien y poder centrarme en otras áreas también importantes.</p><div class="w"><p class="r">Tuve el placer de trabajar con Ángeles, y digo placer como algo real. Ángeles es ordenada al pensar y crear, tiene una capacidad de deducir y revisar el contenido de manera rápida, tiene una mirada inteligente y perspicaz para el objetivo que se quiera alcanzar. No genera contenido al azar, cada pieza tiene un "por qué" y un "para que", doy fe de que a la primera semana de comenzar a publicar en mi proyecto he visto su resultado inmediato. Además es eficiente y sabe organizar su tiempo, hemos aprovechado cada momento y hemos sabido disfrutar y descansar.</p><p class="r">Tiene un ojo crítico y sabe cuando decir que una idea no es buena o es mejor actualizarla, lo cual a mi parecer, es excelente para el beneficio de la marca.</p></div></blockquote><footer class="r"><span><b>Numa</b>Creadora de The Villain Music</span></footer></section>
+</main>
+
+<style>
+
+@media(max-width:380px){.kt{font-size:1.900rem!important}#creditos .q{font-size:1.450rem!important}}
+</style>
+<div class="reina cierre" data-cierre="the-villain-music"></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),press=(l,e)=>l.forEach(b=>b.setAttribute('aria-pressed',b===e)),fmt=n=>Math.round(n).toLocaleString('es-AR');
+{const m=$('#mm');$('#ham').onclick=()=>m.showModal();$('#mmx').onclick=()=>m.close();$$('a',m).forEach(a=>a.addEventListener('click',()=>m.close()))}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]'),t=a&&$(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:calm?'auto':'smooth'})}});
+
+/* un solo sonido por vez */
+const callar=[],callar2=f=>callar.push(f),solo=f=>callar.forEach(x=>x!==f&&x());
+/* tira de fotos */
+{const A=['mesa','lino','bola','cafe','lapiz','puerta'],B=['sueter','hoja','chaleco','sillon','vino','cocina'],f=l=>`<div>${[...l,...l].map(n=>`<img src="img/g-${n}.webp" srcset="img/g-${n}-360.webp 360w, img/g-${n}.webp 560w" sizes="clamp(180px,24vw,340px)" width="560" height="700" alt="" loading="lazy">`).join('')}</div>`;$('#ci').innerHTML=f(A)+f(B)}
+/* qué hago */
+$('#hl').innerHTML=[['Estrategia','Primero averiguo a quién le hablamos y qué le interesa. Con eso armo el plan del mes, para que cada publicación tenga un motivo.','tipo-tapa'],['Guiones y textos','Escribo cómo empieza el video, qué se ve en cada toma y el texto que lo acompaña. Así, cuando me pongo a crear, ya sé qué quiero contar.','rol-guion'],['Imágenes con IA','Dirijo a Jacob como en una sesión de fotos: la pose, la ropa, la luz y hasta el lente. La ventaja es que nunca se cansa.','g-lino'],['Video','Creo las tomas, hago que los labios sigan la letra y edito para que todo caiga justo con la canción. Más abajo hay ocho para ver.','v-kinetic'],['Diseño','Armo los carruseles, las placas del lanzamiento y todo lo que lleve su marca. Cada pieza es distinta, pero se nota que es de él.','tipo-romantic'],['Métricas','Miro qué funcionó y qué no, y con eso decido lo que sigue. Los números también cuentan qué le gusta a la gente.','g-bola']].map(q=>`<li class="r" data-x><div><h3>${q[0]}</h3><p>${q[1]}</p></div><span><img src="img/${q[2]}.webp" alt="" loading="lazy" data-q></span></li>`).join('');
+
+/* calendario: diciembre de 2026 empieza un martes */
+/* métricas: FUENTE es lo único que se cambia al conectar Instagram (ver LEEME). Se vuelve a leer cada 5 minutos y al abrir una publicación */
+const FUENTE='metricas.json',M={cuando:'',posts:{'Dgc8HcspeN8':{vistas:4718,likes:323,comentarios:39,compartidos:10,guardados:51},'Dgexc8IjYSr':{vistas:4046,likes:221,comentarios:40,compartidos:11,guardados:29},'DghWSeIzhsU':{vistas:4274,likes:326,comentarios:26,compartidos:12,guardados:57},'DguNvZtBShf':{vistas:5292,likes:450,comentarios:26,compartidos:18,guardados:52},'DgwytQZDclY':{vistas:2926,likes:183,comentarios:32,compartidos:3,guardados:11},'DgzXa4bz6Wn':{vistas:20043,likes:1836,comentarios:113,compartidos:572,guardados:440},'Dg2lg51hheY':{vistas:8105,likes:734,comentarios:87,compartidos:57,guardados:161},'Dg9qYw4OJhC':{vistas:3310,likes:305,comentarios:31,compartidos:38,guardados:40},'DhAPYzqF5CA':{vistas:3231,likes:180,comentarios:40,compartidos:12,guardados:19},'DhCz_5Ahg7h':{vistas:3949,likes:362,comentarios:30,compartidos:20,guardados:47},'DhFtqVloRM_':{vistas:3942,likes:350,comentarios:62,compartidos:23,guardados:54},'DhPr8osB_tw':{vistas:2750,likes:193,comentarios:14,compartidos:27,guardados:28},'DhSROB2jUqQ':{vistas:2359,likes:200,comentarios:45,compartidos:3,guardados:20},'DhWXb1UxLFq':{vistas:3691,likes:379,comentarios:24,compartidos:21,guardados:54}},oyen:[]};
+const leer=async()=>{try{const q=await fetch(FUENTE,{cache:'no-store'});if(!q.ok)return;const d=await q.json();for(const k in d.posts)if(M.posts[k])for(const n in d.posts[k])if(Number.isFinite(d.posts[k][n]))M.posts[k][n]=d.posts[k][n];M.cuando=d.actualizado||M.cuando;$$('[data-m]').forEach(b=>{const [a,n]=b.dataset.m.split('.'),v=M.posts[a][n];if(+b.dataset.n!==v){b.dataset.n=v;b.textContent=fmt(v)}});M.oyen.forEach(f=>f())}catch{}};
+leer();setInterval(()=>{if(!document.hidden)leer()},3e5);
+
+/* calendario: diciembre de 2026 empieza un martes. día: título, qué es, código de Instagram, r=reel c=carrusel, archivo, cantidad de placas, texto */
+{const E={
+2:["La carta", "El primer aviso de que algo venía", "Dgc8HcspeN8", "r", "teaser", 0, "I'm holding a blank page and I'm giving you the pen, so if you could ask me for one thing this Christmas… tell me, what would you write on it"],
+3:["¿Qué canción sos?", "Un carrusel para presentar las cinco canciones", "Dgexc8IjYSr", "c", "c3", 7, "You won't fit in just one, and we both know it. Pick the one you'd never say out loud, this Christmas or on New Year's Eve."],
+4:["Naughty List", "El primer adelanto con música", "DghWSeIzhsU", "r", "primer", 0, "Somebody put my name on the naughty list and circled it in red, I'm not going to ask who, I already know… the only thing I'm wondering is how long you thought I wouldn't read it"],
+9:["Bebiendo lento", "Jacob te habla a vos, mirando a cámara", "DguNvZtBShf", "r", "santa-carta", 0, "Every letter addressed to Santa ends up in my chair, I pour a whiskey and read them slowly, and yours was my favorite one… want to know why"],
+10:["La casa sola", "Siete fotos que lo cuentan sin una palabra", "DgwytQZDclY", "c", "c10", 7, "I left my gloves on the sofa and I'm at the window, love, I can see you from here and I'm not looking away… would you come in if I opened the door?"],
+11:["Bad Girls Don't Get Gifts", "Jacob canta a cámara. Fue el más visto", "DgzXa4bz6Wn", "r", "badgirls", 0, "Some girls spend the whole year trying to be good and the whole time they were hoping to get caught… ladies, which one are you, the one who waits for a gift or the one who comes to find me"],
+12:["Santa Isn't Your Daddy", "Otro adelanto, esta vez con corona", "Dg2lg51hheY", "r", "santa", 0, "It's Saturday and you could be out with your friends, instead you're watching me on a throne with mistletoe over my head, and I'm not complaining… finish the sentence, the reason I'm still watching is"],
+15:["Last Christmas", "Lo ves como si estuvieras ahí con él", "Dg9qYw4OJhC", "r", "last", 0, "I wrote this one about a night you thought was over, it wasn't, and in three days you'll hear how it really went…"],
+16:["Tu tipo de romance", "Un carrusel para mandarle a esa amiga", "DhAPYzqF5CA", "c", "c16", 6, "You're going through these one by one and I already know which one made you stop, you can pretend it wasn't that obvious… tell me, which slide are you still looking at"],
+17:["La víspera", "Jacob en el estudio, la noche antes del estreno", "DhCz_5Ahg7h", "r", "vispera", 0, "Tomorrow, it's a date. Save it."],
+18:["Sale el EP", "Llegó el día: un reel con la letra en movimiento", "DhFtqVloRM_", "r", "kinetic", 0, "The EP finally dropped today and I already know you put your headphones on, turned the volume all the way up and locked your door so nobody hears you smiling, darling… which track caught you first?"],
+22:["Naughty List", "La letra se mueve y los dibujos se trazan solos", "DhPr8osB_tw", "r", "coro", 0, "Every December you tell your friends you only want a quiet holiday by the fire, while your late night playlist gives away the exact kind of trouble you're craving… are you finally ready to admit it?"],
+23:["Preparando la Nochebuena", "Ocho fotos de Jacob, listo para recibir visitas", "DhSROB2jUqQ", "c", "c23", 8, "Only two days left until Christmas and I cooked dinner, poured the wine and left the door open for the one girl who was never going to behave this year, and yes, I mean you… tell me, what are you wearing when you walk in?"],
+24:["All I Want for Christmas Is You", "La única luz cálida de todo el mes", "DhWXb1UxLFq", "r", "alliwant", 0, "All I want for Christmas is you... And I got it."]};
+const HE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.500S3.500 15.300 3.500 9.300A4.700 4.700 0 0 1 12 6.600a4.700 4.700 0 0 1 8.500 2.700c0 6-8.500 11.200-8.500 11.200Z"/></svg>',CO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.500 12a8.500 8.500 0 1 0-3.300 6.700l3 .8-.9-2.900a8.400 8.400 0 0 0 1.200-4.600Z"/></svg>';
+const ca=$('#ca2');let h='<span></span>';for(let d=1;d<=31;d++)h+=E[d]?`<button data-d="${d}" style="--n:${d-2}" class="${d===18?'est':''}" aria-haspopup="dialog" aria-label="${d} de diciembre: ${E[d][0]}"><img src="img/d-${d}.webp" alt="" loading="lazy"><b>${d}</b><em>${HE}<s></s></em></button>`:`<span>${d}</span>`;ca.innerHTML=h+'<span></span><span></span><span></span>';
+const bs=$$('button',ca),pd=$('#pd'),de=b=>+b.dataset.d,mt=d=>M.posts[E[d][2]];let sel=11,mine=false,abierto=0;
+const day=b=>{const d=sel=de(b),m=mt(d);press(bs,b);pd.setAttribute('aria-label',`Abrir la publicación del ${d} de diciembre: ${E[d][0]}`);pd.innerHTML=`<img src="img/d-${d}.webp" alt=""><div><b>${d} de diciembre. ${E[d][0]}</b><span>${E[d][1]}</span><div class="mi"><i>${HE.replace('<svg','<svg class="lat"')}${fmt(m.likes)}</i><i>${CO}${fmt(m.comentarios)}</i></div></div>`};
+const corto=n=>n<1000?n:(Math.floor(n/100)/10).toLocaleString('es-AR')+' mil',chips=()=>bs.forEach(b=>$('s',b).textContent=corto(mt(de(b)).likes));chips();
+const ig=$('#ig'),igm=$('#igm'),dias=Object.keys(E).map(Number);let vid=null;
+const VO='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9z"/>',o0=VO+'<path d="m15 9 6 6m0-6-6 6" stroke="#fff" stroke-width="2.200"/></svg>',o1=VO+'<path d="M15 8.500a5 5 0 0 1 0 7M17.500 5.500a9 9 0 0 1 0 13" fill="none" stroke="#fff" stroke-width="2"/></svg>';
+const callo=()=>{if(vid){vid.muted=true;const s=$('.so',igm);s.innerHTML=o0;s.setAttribute('aria-label','Activar el sonido')}};callar.push(callo);
+const nums=anim=>{const m=mt(abierto);$$('[data-k]',ig).forEach(b=>{const n=m[b.dataset.k];if(!anim||calm){b.textContent=fmt(n);return}const t0=performance.now(),d=abierto,f=t=>{if(d!==abierto)return;const u=cl((t-t0)/900,0,1);b.textContent=fmt(n*(1-(1-u)**3));if(u<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+const c=M.cuando&&new Date(M.cuando);$('#igu').textContent=c?'Actualizado el '+c.toLocaleString('es-AR',{day:'numeric',month:'numeric',year:'2-digit'})+', '+c.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}):''};
+const poner=d=>{abierto=d;const [tt,,cod,tipo,arch,n,tx]=E[d];if(vid){vid.pause();vid=null}igm.innerHTML=tipo==='r'?`<video src="v/${arch}.mp4" poster="img/v-${arch}.webp" muted loop playsinline aria-label="Reel ${tt}"></video><button class="so" aria-label="Activar el sonido">${o0}</button>`:`<div class="car" tabindex="0" role="region" aria-label="Carrusel ${tt}">${Array.from({length:n},(_,i)=>`<img src="img/${arch}-${i+1}.webp" alt="Placa ${i+1} de ${n}" ${i>1?'loading="lazy"':''}>`).join('')}</div><button class="fx a" aria-label="Placa anterior" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button><button class="fx b" aria-label="Placa siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button><div class="pts">${'<i></i>'.repeat(n)}</div>`;igm.insertAdjacentHTML('beforeend',`<div class="hh">${HE}</div>`);
+if(tipo==='r'){vid=$('video',igm);const s=$('.so',igm);s.onclick=()=>{if(!vid.muted)return callo();solo(callo);vid.muted=false;vid.play().catch(()=>{});s.innerHTML=o1;s.setAttribute('aria-label','Silenciar')};vid.onclick=()=>vid.paused?vid.play().catch(()=>{}):vid.pause();if(!calm)vid.play().catch(()=>{})}
+else{const c=$('.car',igm),a=$('.a',igm),b=$('.b',igm),ps=$$('.pts i',igm),ver=()=>{const i=Math.round(c.scrollLeft/c.clientWidth);ps.forEach((p,j)=>p.classList.toggle('v',i===j));a.hidden=!i;b.hidden=i>n-2};ver();c.onscroll=ver;const go=k=>c.scrollBy({left:k*c.clientWidth,behavior:calm?'auto':'smooth'});a.onclick=()=>go(-1);b.onclick=()=>go(1)}
+igm.ondblclick=()=>{const q=$('.hh',igm);q.classList.remove('v');void q.offsetWidth;q.classList.add('v')};
+$('#igf').textContent=`${tipo==='r'?'Reel':'Carrusel'}, ${d} de diciembre`;$('#igt').textContent=tx;$('#iga').href=`https://www.instagram.com/${tipo==='r'?'reel':'p'}/${cod}/`;ig.scrollTop=0;const i=dias.indexOf(d);$('#ig0').disabled=!i;$('#ig1').disabled=i===dias.length-1;nums(true)};
+const abrir=d=>{mine=true;solo();day(bs[dias.indexOf(d)]);if(!ig.open){ig.showModal();document.documentElement.style.overflow='hidden'}poner(d);leer()},mover=k=>{const d=dias[dias.indexOf(abierto)+k];if(d)abrir(d)};
+$('#ig0').onclick=()=>mover(-1);$('#ig1').onclick=()=>mover(1);$('#igx').onclick=()=>ig.close();ig.onclick=e=>{if(e.target!==ig)return;const q=ig.getBoundingClientRect();if(e.clientX<q.left||e.clientX>q.right||e.clientY<q.top||e.clientY>q.bottom)ig.close()};ig.onclose=()=>{abierto=0;if(vid){vid.pause();vid=null}igm.innerHTML='';document.documentElement.style.overflow=''};
+M.oyen.push(()=>{chips();day(bs[dias.indexOf(sel)]);if(abierto)nums(false)});
+bs.forEach(b=>{b.onclick=()=>abrir(de(b));b.onpointerenter=e=>{if(e.pointerType==='mouse'){mine=true;day(b)}}});pd.onclick=()=>abrir(sel);let k=dias.indexOf(11);day(bs[k]);let t;new IntersectionObserver(e=>{clearInterval(t);if(e[0].isIntersecting&&!calm)t=setInterval(()=>{if(mine)return clearInterval(t);day(bs[k=(k+1)%bs.length])},1900)},{threshold:.5}).observe(ca)}
+
+/* rostro */
+const ros=['jd','letra','luto','vino','lapiz','ambar','muerdago','sueter','cafe','gorro','abrigo'].map((n,i)=>{const m=new Image;m.loading="lazy";m.decoding="async";m.src=`img/cara-${n}.webp`;m.alt=i?'':'Jacob Demoke en once escenas distintas';$('#ros').append(m);return m});ros[1].className='v';
+
+/* reels: se reproduce el que está en el centro; tocar prende el sonido */
+{const R=[['alliwant','All I Want for Christmas Is You','Es la canción romántica, así que le di una luz más cálida.'],['last','Last Christmas','Acá la protagonista sos vos, que estás mirando.'],['teaser','La carta','Con este reel anunciamos que venía el EP.'],['kinetic',"Bad Girls Don't Get Gifts",'La misma canción, contada con palabras en movimiento.'],['santa-carta','Bebiendo lento','Jacob les responde a sus fans, whisky en mano.'],['vispera','La víspera','Jacob en el estudio, la noche antes del estreno.'],['badgirls',"Bad Girls Don't Get Gifts",'El más visto de todos. Canta mirándote a vos.'],['santa',"Santa Isn't Your Daddy",'Corona, trono y mucho rojo. Bien de villano.']],w=$('#ree');
+w.innerHTML=R.map(q=>`<div class="ta"><button aria-label="Activar el sonido de ${q[1]}"><video data-src="v/${q[0]}.mp4" poster="img/v-${q[0]}.webp" muted loop playsinline preload="none"></video><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9z"/><path class="o1" d="M15 8.500a5 5 0 0 1 0 7M17.500 5.500a9 9 0 0 1 0 13" fill="none" stroke="#fff" stroke-width="2"/><path class="o0" d="m15 9 6 6m0-6-6 6" stroke="#fff" stroke-width="2.200"/></svg></i></button><h3>${q[1]}</h3><p>${q[2]}</p></div>`).join('');
+const ts=$$('.ta',w),vs=ts.map(t=>$('video',t));let on=false,son=-1,cu=-1;
+const go=()=>{if(!on)return;const c=innerWidth/2,x=w.scrollLeft<8?0:w.scrollLeft>w.scrollWidth-w.clientWidth-8?ts.length-1:ts.reduce((b,t,i)=>{const r=t.getBoundingClientRect(),d=Math.abs(r.left+r.width/2-c);return d<b[1]?[i,d]:b},[0,1e9])[0];if(x!==cu){cu=x;if(son>=0&&son!==x)mute()}const wide=innerWidth>=900;vs.forEach((v,i)=>{const r=ts[i].getBoundingClientRect(),see=r.right>40&&r.left<innerWidth-40;if((wide?see:i===cu)&&!calm||i===son){if(!v.src)v.src=v.dataset.src;if(v.paused)v.play().catch(()=>{})}else v.pause()})};
+const mute=()=>{if(son<0)return;vs[son].muted=true;ts[son].classList.remove('son');son=-1};
+callar2(mute);ts.forEach((t,i)=>$('button',t).onclick=()=>{const was=son;solo(mute);mute();if(was===i)return;const v=vs[i];if(!v.src)v.src=v.dataset.src;v.muted=false;v.currentTime=0;son=i;t.classList.add('son');v.play().catch(()=>{});if(innerWidth<900)w.scrollTo({left:t.offsetLeft-(w.clientWidth-t.offsetWidth)/2,behavior:'smooth'})});
+let q;w.addEventListener('scroll',()=>{clearTimeout(q);q=setTimeout(go,90)},{passive:true});new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on)go();else{mute();vs.forEach(v=>v.pause())}},{threshold:.15}).observe(w);
+const mv=d=>w.scrollBy({left:d*(ts[0].offsetWidth+14)*2,behavior:calm?'auto':'smooth'});$('#ant').onclick=()=>mv(-1);$('#sig').onclick=()=>mv(1)}
+
+/* pantalla de YouTube: para sumar un video, agregar una línea */
+const ytVer={};
+{const Y=[['naughty','Naughty List','0KCcyNT-M-I'],['aiw','All I Want for Christmas Is You','RNKImEhvJP0'],['santa',"Santa Isn't Your Daddy",'k2xxYxM6IpM'],['bad',"Bad Girls Don't Get Gifts",'xxHPMjiTaZU'],['last','Last Christmas','zsOdfhGSX2A']],v=$('#yv'),pan=$('#pan'),yl=$('#yl'),so=$('#yson'),amb=$('#amb').getContext('2d');yl.innerHTML=Y.map(q=>`<button aria-label="Ver ${q[1]}"><img src="img/yt-${q[0]}.webp" srcset="img/yt-${q[0]}-280.webp 280w, img/yt-${q[0]}-512.webp 512w, img/yt-${q[0]}.webp 1280w" sizes="(min-width:1280px) 240px, clamp(180px,46vw,248px)" width="1280" height="720" alt="Portada de ${q[1]}" loading="lazy"></button>`).join('');const bs=$$('button',yl);let k=-1,on=false,snd=false,tm;
+const mute=()=>{snd=false;v.muted=true;so.setAttribute('aria-pressed',false);$('span',so).textContent='Con sonido'};callar.push(mute);
+const play=()=>{if(calm&&!snd)return;v.play().catch(()=>{if(!v.muted){mute();v.play().catch(()=>{})}})};
+const set=(i,cort)=>{i=(i+Y.length)%Y.length;if(i===k)return;k=i;press(bs,bs[i]);const u=$('#yu');u.href='https://www.youtube.com/watch?v='+Y[i][2];u.setAttribute('aria-label','Ver '+Y[i][1]+' en YouTube');if(cort)yl.scrollTo({left:bs[i].offsetLeft-yl.clientWidth/2+bs[i].offsetWidth/2,behavior:calm?'auto':'smooth'});const sw=()=>{v.poster=`img/yt-${Y[i][0]}.webp`;v.src=`v/yt-${Y[i][0]}.mp4`;if(on)play()};clearTimeout(tm);if(cort&&!calm){pan.classList.remove('go');void pan.offsetWidth;pan.classList.add('go');tm=setTimeout(sw,310)}else sw()};
+const sonar=()=>{if(snd)return mute();solo(mute);snd=true;v.muted=false;so.setAttribute('aria-pressed',true);$('span',so).textContent='Silenciar';play()};
+so.onclick=sonar;v.onclick=sonar;bs.forEach((b,i)=>b.onclick=()=>set(i,true));$('#yan').onclick=()=>set(k-1,true);$('#ysi').onclick=()=>set(k+1,true);v.onended=()=>set(k+1,true);v.ontimeupdate=()=>{if(v.duration)$('#yb i').style.transform=`scaleX(${v.currentTime/v.duration})`};
+setInterval(()=>{if(on&&!v.paused&&v.readyState>1)amb.drawImage(v,0,0,32,18)},140);set(0);
+new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on)play();else{mute();v.pause()}},{threshold:.25}).observe(pan);
+ytVer.go=n=>{const i=Y.findIndex(q=>q[1]===n);set(i,true);$('#cine').scrollIntoView({behavior:calm?'auto':'smooth',block:'center'});if(!snd)sonar()}}
+
+/* portada: el fader sube luz, música y vistas */
+{const sec=$('#inicio'),f=$('#fad');let l=.1,to=.1,vm=0,raf=0,ac,ga,an,mine=false,snd=false,see=true;const D=new Uint8Array(64);
+const tick=()=>{raf=0;l+=(to-l)*(calm?1:.09);sec.style.setProperty('--l',l.toFixed(3));const q=cl((l-.1)/.8,0,1);vm=mine?q:Math.max(vm,q);$('#cv').textContent=fmt(146383*vm);let live=false;if(an&&snd&&see){an.getByteFrequencyData(D);sec.style.setProperty('--b',((D[1]+D[2]+D[3])/765).toFixed(2));ga.gain.value=l*l;live=true}if(see&&(live||Math.abs(to-l)>.001))kick()};const kick=()=>raf||=requestAnimationFrame(tick);
+const set=v=>{to=cl(v,0,1);f.setAttribute('aria-valuenow',Math.round(to*100));kick()};
+const off=()=>{snd=false;if(ac){ga.gain.value=0;ac.suspend()}sec.style.setProperty('--b',0)};callar.push(off);
+const wake=async()=>{try{solo(off);snd=true;if(!ac){ac=new(window.AudioContext||webkitAudioContext)();ga=ac.createGain();ga.gain.value=0;an=ac.createAnalyser();an.fftSize=128;an.connect(ga);ga.connect(ac.destination);const b=await ac.decodeAudioData(await(await fetch('a/base.mp3')).arrayBuffer()),n=ac.createBufferSource();n.buffer=b;n.loop=true;n.connect(an);n.start()}if(snd&&see)await ac.resume();kick()}catch{}};
+const user=()=>{mine=true;to>.05?wake():off()};let dr=false;const at=e=>{const b=f.getBoundingClientRect();set((e.clientX-b.left-16)/(b.width-32))};
+f.addEventListener('pointerdown',e=>{dr=true;f.setPointerCapture(e.pointerId);at(e);if(e.pointerType==='mouse')user()});f.addEventListener('pointermove',e=>{if(dr)at(e)});f.addEventListener('pointerup',()=>{if(dr){dr=false;user()}});f.addEventListener('pointercancel',()=>dr=false);
+f.addEventListener('keydown',e=>{const d={ArrowUp:.1,ArrowRight:.1,ArrowDown:-.1,ArrowLeft:-.1,Home:-1,End:1}[e.key];if(d){e.preventDefault();set(to+d);user()}});
+new IntersectionObserver(e=>{see=e[0].isIntersecting;see?kick():off()},{threshold:.12}).observe(sec);document.addEventListener('visibilitychange',()=>{if(document.hidden)off()});
+if(calm)set(.9);else{let i=0;const s=[.55,.28,.92];const g=()=>{if(mine)return;set(s[i++]);if(i<s.length)setTimeout(g,850)};setTimeout(g,500)}}
+
+/* cuál sos vos */
+{const T=[['The Brat','brat','Naughty List'],['The Romantic','romantic','All I Want for Christmas Is You'],['The Rebel','rebel',"Bad Girls Don't Get Gifts"],['The Provocative','provocative',"Santa Isn't Your Daddy"],['The Sentimental','sentimental','Last Christmas']],pz=$('#pz');pz.innerHTML=T.map(t=>`<img src="img/tipo-${t[1]}.webp" alt="${t[0]}: ${t[2]}" loading="lazy">`).join('');$('#cq').innerHTML=T.map(t=>`<button>${t[0]}</button>`).join('');const im=$$('img',pz),bs=$$('#cq button');let k=0,mine=false,t;const set=i=>{k=i;im.forEach((m,j)=>{m.style.setProperty('--d',j-i);m.style.setProperty('--a',Math.abs(j-i))});press(bs,bs[i]);$('#ver').textContent='Ver el video de '+T[i][2]};$('#ver').onclick=()=>{mine=true;ytVer.go(T[k][2])};set(1);bs.forEach((b,i)=>b.onclick=()=>{mine=true;set(i)});im.forEach((m,i)=>m.onclick=()=>{mine=true;set(i===k?(i+1)%5:i)});new IntersectionObserver(e=>{clearInterval(t);if(e[0].isIntersecting&&!calm)t=setInterval(()=>mine?clearInterval(t):set((k+1)%5),2400)},{threshold:.4}).observe(pz)}
+
+/* la frase salta palabra por palabra al bajar */
+$$('.kt').forEach(k=>$$(':scope>span',k).forEach((s,i)=>s.style.setProperty('--n',i)));
+
+/* aparecer, contar y reproducir */
+document.documentElement.classList.add('js');
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();$('#rol').classList.add('v')}},{rootMargin:'0px 0px -22% 0px'}).observe($('#rol'));
+const see=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;see.unobserve(e.target);e.target.classList.add('v')}),{rootMargin:'0px 0px -8% 0px'});$$('.r,.kt:not(.q),.dib,#ca2').forEach(e=>see.observe(e));
+const num=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;num.unobserve(e.target);if(calm)return;const b=e.target,n=+b.dataset.n,s=b.dataset.s||'',t0=performance.now(),f=t=>{const u=cl((t-t0)/1700,0,1);b.textContent=s+fmt(n*(1-(1-u)**4));if(u<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.3});$$('[data-n]').forEach(b=>num.observe(b));
+{const v=$('.me video');new IntersectionObserver(e=>e[0].isIntersecting&&!calm?v.play().catch(()=>{}):v.pause(),{threshold:.2}).observe(v)}
+
+/* movimiento suave que acompaña el scroll, sin frenarlo nunca */
+{const ps=$$('[data-p]'),qs=$$('[data-q]'),ci=$$('#ci div'),ro=$('#rostro'),cs=[...$$('.cor').map(e=>{const i=document.createElement('i');i.className='fi';e.prepend(i);return[e,0,i]}),(()=>{const e=$('#plan'),i=document.createElement('i');i.className='fi ab';e.prepend(i);return[e,1,i]})()],xs=$$('[data-x]'),ree=$('#ree'),tas=$$('.ta'),cin=$('#cine');let y=scrollY,raf=0,face=1;
+const paint=()=>{const H=innerHeight;ps.forEach(e=>{const r=e.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>H+200)return;const base=e.closest('#inicio')?scrollY:(H/2-(r.top+r.height/2));e.style.transform=`translate3d(0,${base*e.dataset.p}px,0)`});
+qs.forEach(e=>{const r=e.parentElement.getBoundingClientRect();if(r.bottom>-50&&r.top<H+50)e.style.transform=`translate3d(0,${-15*cl(1-r.top/H,0,1)}%,0)`});
+cs.forEach(([e,b,o])=>{const r=e.getBoundingClientRect(),y=b?r.bottom:r.top;if(y>-160&&y<H+160)o.style.transform=`skewY(${((1.200+cl(y/H,0,1)*4)*(e.classList.contains('o')&&!b?-1:1)).toFixed(2)}deg)`});xs.forEach((e,i)=>{const r=e.parentElement.getBoundingClientRect(),q=e.getBoundingClientRect();if(q.top<H+99&&q.bottom>-99){const p=cl((H-q.top)/(H*.38),0,1);e.firstElementChild.firstElementChild.style.translate=`${(p-1)*(i%2?14:24)}vw 0`}});{const r=ree.getBoundingClientRect();if(r.top<H&&r.bottom>0){const p=1-cl((H-r.top)/(H*.9),0,1);tas.forEach((e,i)=>e.style.transform=p?`translate3d(0,${p*(60+i%3*70)}px,0) rotate(${p*(i%2?5:-5)}deg)`:'')}}{const r=cin.parentElement.getBoundingClientRect();if(r.top<H&&r.bottom>0){const q=cl((H-cin.offsetTop-r.top)/(H*.75),0,1);cin.style.transform=`scale(${.72+q*.28}) rotate(${(1-q)*-4}deg)`}}const c=$('#ci').getBoundingClientRect();if(c.bottom>-200&&c.top<H+200){const p=(H-c.top)/(H+c.height);ci[0].style.transform=`translate3d(${-p*30}%,0,0)`;ci[1].style.transform=`translate3d(${-46+p*30}%,0,0)`}
+const g=ro.getBoundingClientRect();if(g.bottom>0&&g.top<H){const p=cl((H*.75-g.top)/(g.height+H*.25),0,.999),i=Math.floor(p*ros.length);if(i!==face){ros[face].className='';ros[i].className='v';face=i}}};
+const tick=()=>{raf=0;paint()};const kick=()=>raf||=requestAnimationFrame(tick);
+addEventListener('scroll',()=>{if(!calm)kick()},{passive:true});addEventListener('resize',()=>{if(!calm)kick()});if(!calm)paint()}
+
+/* nieve roja en la portada */
+if(!calm){const c=$('#nie'),x=c.getContext('2d');let W,H,on=true,raf=0;const d=Math.min(1.500,devicePixelRatio||1),P=Array.from({length:46},()=>({x:Math.random(),y:Math.random(),r:.6+Math.random()*2.200,v:.0004+Math.random()*.001,f:Math.random()*7}));const fit=()=>{W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.scale(d,d)};fit();addEventListener('resize',fit);
+const f=t=>{raf=0;x.clearRect(0,0,W,H);P.forEach(p=>{p.y=(p.y+p.v)%1.020;x.globalAlpha=.25+p.r*.22;x.fillStyle=p.r>1.700?'#ff5a3c':'#fff';x.beginPath();x.arc((p.x+Math.sin(t/2600+p.f)*.018)*W,p.y*H,p.r,0,7);x.fill()});if(on)raf=requestAnimationFrame(f)};new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on&&!raf)raf=requestAnimationFrame(f)}).observe(c)}
+}
+</script>
+</body>
+</html>

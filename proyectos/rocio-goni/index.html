@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rocío Goñi | Identidad y papelería · Angi Reina</title>
+<meta name="description" content="Marca personal de Rocío Goñi, licenciada en Biotecnología. Explorá el monograma, las tarjetas y la papelería en su manual interactivo.">
+  <link rel="icon" href="../../img/reina-icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Rocío Goñi | Identidad y papelería · Angi Reina">
+  <meta property="og:description" content="Marca personal de Rocío Goñi, licenciada en Biotecnología. Explorá el monograma, las tarjetas y la papelería en su manual interactivo.">
+  <meta property="og:image" content="https://angireina.com/img/reina-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reina, Branding y Social Media">
+  <script>
+    // Continuar el color de la tarjeta desde el primer fotograma.
+    try {
+      const key = "reina:page-transition";
+      const entry = JSON.parse(sessionStorage.getItem(key));
+      sessionStorage.removeItem(key);
+      if (entry?.url === location.href && Date.now() - entry.time < 10000 &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.style.setProperty("--arrive-color", entry.color);
+        document.documentElement.classList.add("is-arriving");
+      }
+    } catch {}
+  </script>
+<style>.cierre {
+--linea: rgba(255, 255, 255, .14);
+--suave: cubic-bezier(.16, 1, .3, 1);position: relative;
+z-index: 10;
+background: #4B2479;
+color: #fff;
+font: 400 16px/1.5 Manrope, system-ui, sans-serif;
+letter-spacing: normal;
+text-transform: none;
+}.cierre *,
+.cierre *::before { box-sizing: border-box; }.cierre h2,
+.cierre h3,
+.cierre p { margin: 0; padding: 0; max-width: none; text-transform: none; }.cierre h2,
+.cierre h3 {
+color: inherit;
+font-family: "Bricolage Grotesque", sans-serif;
+font-weight: 800;
+letter-spacing: -.045em;
+line-height: .95;
+}.cierre a { text-decoration: none; }
+.cierre :focus-visible { outline: 3px solid #CDE343; outline-offset: 4px; }.cierre__ancho {
+max-width: 1200px;
+margin-inline: auto;
+padding-inline: 16px;
+}.cierre__proyectos {
+padding-block: clamp(56px, 11vw, 160px) clamp(80px, 10vw, 140px);
+background: var(--marca);
+}.cierre__proyectos > .cierre__ancho {
+display: grid;
+justify-items: center;
+gap: clamp(32px, 8vw, 72px);
+}.cierre .project-next {
+display: grid;
+grid-template-columns: minmax(0, 1fr) auto;
+align-items: end;
+gap: 10px;
+width: 100%;
+padding: 20px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background-color: var(--next-bg);
+color: var(--next-ink);
+transition: transform 600ms var(--suave);
+}.cierre .project-next[data-theme="light"] { --linea: rgba(26, 23, 48, .18); }
+.cierre__antetitulo { font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.cierre .cierre__antetitulo { text-transform: uppercase; }
+.cierre .cierre__nombre { margin-block: 9px; font-size: 3.2rem; overflow-wrap: anywhere; }
+.cierre .cierre__rubro { margin-bottom: 6px; }
+.cierre__chips { display: flex; flex-wrap: wrap; gap: 6px; }.cierre__chips span {
+padding: 4px 10px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+font-size: 13px;
+line-height: 1.3;
+}.cierre__flecha {
+display: grid;
+place-items: center;
+width: 44px;
+height: 44px;
+border-radius: 50%;
+background: var(--next-ink);
+color: var(--next-bg);
+}.cierre svg { flex: none; width: 14px; height: 14px; transition: transform 360ms var(--suave); }.cierre__contacto { padding-block: 80px 24px; background: #4B2479; scroll-margin-top: 0; }
+.cierre__contacto > .cierre__ancho { display: grid; gap: 12px; }.cierre .cierre__firma {
+justify-self: start;
+margin-bottom: 4px;
+color: #CDE343;
+font: 400 2.6rem/1.1 Sacramento, cursive;
+transform: rotate(-4deg);
+}.cierre__tarjeta {
+padding: 16px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background: rgba(255, 255, 255, .05);
+box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}.cierre__tarjeta h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.cierre__tarjeta h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.cierre .cierre__mensaje { margin-top: 10px; }
+.cierre__acciones { display: grid; gap: 8px; margin-top: 18px; }
+.cierre__redes { display: grid; gap: 12px; }.cierre__boton {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+min-height: 46px;
+padding: 12px 20px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+color: #fff;
+font-size: 13px;
+font-weight: 700;
+transition: transform 360ms var(--suave);
+}.cierre__boton--lima { border-color: transparent; background: #CDE343; color: #1A1730; }
+.cierre__boton--volver { border-color: transparent; background: var(--volver-bg); color: var(--volver-ink); }
+.cierre .cierre__pie { padding: 40px 16px 0; color: rgba(255, 255, 255, .6); font-size: 12px; text-align: center; }@media (min-width: 641px) {
+.cierre__ancho { padding-inline: 24px; }
+.cierre .project-next { align-items: center; padding: 34px 40px; border-radius: 28px; }
+.cierre .cierre__nombre { font-size: clamp(4rem, 7.6vw, 7.4rem); }
+.cierre__flecha { width: 64px; height: 64px; }
+.cierre .cierre__firma { margin-bottom: 0; font-size: clamp(3.4rem, 5.4vw, 5.2rem); }
+.cierre__contacto > .cierre__ancho { gap: 14px; }
+.cierre__tarjeta { padding: 34px; border-radius: 30px; }
+.cierre__tarjeta h2 { font-size: clamp(2.8rem, 4vw, 3.9rem); }
+.cierre__tarjeta h3 { font-size: clamp(2rem, 2.8vw, 2.6rem); }
+.cierre__acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.cierre__redes { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; }
+.cierre__boton { font-size: 14px; }
+.cierre .cierre__pie { padding-top: 24px; }
+}@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+.cierre .project-next:hover { transform: scale(1.01); }
+.cierre .project-next:hover svg { transform: translateX(3px); }
+.cierre__boton:hover { transform: translateY(-1px); }
+}@media (prefers-reduced-motion: reduce) {
+.cierre .project-next, .cierre__boton, .cierre svg { transition: none; }
+}.cierre__pie img { display: inline-block; width: 56px; height: auto; margin-left: 2px; vertical-align: -2px; }@media (prefers-reduced-motion: no-preference) {
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: 300ms; }
+}html:has(dialog:modal) { overflow: hidden; }
+@media (pointer: coarse) {
+#ham, #mmx { min-width: 44px; min-height: 44px; }
+}.page-transition, html.is-arriving::after {
+position: fixed;
+inset: 0;
+z-index: 10000;
+pointer-events: none;
+transform-origin: top left;
+background: var(--page-transition-color, var(--arrive-color));
+}
+@media (prefers-reduced-motion: no-preference) {
+html.is-arriving::after {
+content: "";
+animation: reina-arrival 560ms cubic-bezier(.35,0,.2,1) forwards;
+}
+}
+@keyframes reina-arrival {
+0%, 8% { opacity: 1; }
+100% { opacity: 0; }
+}</style>
+<script defer src="../../js/rutas.js"></script>
+<script defer src="../../js/data.js"></script>
+<script defer src="../../js/cierre.js"></script>
+<script defer src="../../js/animations.js"></script>
+
+<style>@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwDVXplDs.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwA1Xp.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJnecmNE.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJfecg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url("../../fuentes/internas/SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7e8QL9zU6ingQ.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url("../../fuentes/internas/SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7e8QL99U6g.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/SlGUmQSNjdsmc35JDF1K5GR7SDktYw.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/SlGUmQSNjdsmc35JDF1K5GR1SDk.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/SlGUmQSNjdsmc35JDF1K5GR7SDktYw.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/SlGUmQSNjdsmc35JDF1K5GR1SDk.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:300;font-display:swap;src:url("../../fuentes/internas/nwpDtKy2OAdR1K-IwhWudF-R3woAa8opPOrG97lwqOdOxCcSmrfB.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:300;font-display:swap;src:url("../../fuentes/internas/nwpDtKy2OAdR1K-IwhWudF-R3woAa8opPOrG97lwqOdOxCkSmg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:300;font-display:swap;src:url("../../fuentes/internas/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:300;font-display:swap;src:url("../../fuentes/internas/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<style>
+:root{--tinta:#0A1F1A;--bosque:#0D6653;--hoja:#63B76C;--brote:#CADFA7;--claro:#DDECD8;--violeta:#3D2178;--lavanda:#BFA8F7;--pear:#D6E84F;--dark:#1C1230;--ivory:#FBF8F1;--g:"EB Garamond",Garamond,serif;--m:"Source Sans 3","Myriad Pro",sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--tinta);color:var(--tinta);font:400 18px/1.6 var(--m);overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}img{display:block;max-width:100%;height:auto}
+h2,h3{font-family:var(--g);font-weight:400;letter-spacing:-.018em;text-wrap:balance}h2{font-size:clamp(2.7rem,7.4vw,5.6rem);line-height:1}h3{font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.1}
+button,input,textarea{font:inherit;color:inherit;margin:0}button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--hoja);outline-offset:3px}
+.s{position:relative;background:var(--b);color:var(--c);padding:clamp(96px,11vw,170px) 0 calc(clamp(96px,11vw,170px) + 5vw)}
+/* menisco: cada bloque apoya sobre el anterior con la curva de un líquido */
+.s:not(.hero),.reina{margin-top:-5vw;-webkit-mask:radial-gradient(ellipse 50.2% 5vw at 50% 0,transparent 98%,#000 100%);mask:radial-gradient(ellipse 50.2% 5vw at 50% 0,transparent 98%,#000 100%)}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+.lead{max-width:33em;font-size:clamp(1.12rem,1.5vw,1.3rem);line-height:1.55;text-wrap:pretty}.lead+.lead{margin-top:.9em}
+.cab{display:grid;gap:26px}@media(min-width:900px){.cab{grid-template-columns:7fr 5fr;gap:30px 80px;align-items:end}}
+.skip{position:fixed;left:16px;top:-80px;z-index:60;padding:12px 20px;background:var(--claro);color:var(--tinta)}.skip:focus{top:16px}
+.fo{display:block;width:100%;overflow:hidden}.fo img{width:100%;height:100%;object-fit:cover;transition:scale 1.1s cubic-bezier(.2,.7,.2,1)}.fo:hover img{scale:1.025}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script defer src="agua.js"></script>
+  <link rel="canonical" href="https://angireina.com/proyectos/rocio-goni/">
+  <meta property="og:url" content="https://angireina.com/proyectos/rocio-goni/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Angi Reina">
+  <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://angireina.com/#sitio","url":"https://angireina.com/","name":"Angi Reina","publisher":{"@id":"https://angireina.com/#angi"}},{"@type":"Person","@id":"https://angireina.com/#angi","name":"Angi Reina","alternateName":["reinabyangi","Reina by Angi"],"url":"https://angireina.com/sobre-mi/","image":"https://angireina.com/img/cv/angi.webp","jobTitle":"Diseñadora gráfica y community manager","description":"Diseñadora gráfica y community manager venezolana que vive en Villa Gobernador Gálvez, Argentina.","address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","nationality":{"@type":"Country","name":"Venezuela"},"knowsLanguage":["es","en"],"sameAs":["https://www.instagram.com/reinabyangi/"],"knowsAbout":["Diseño gráfico","Branding","Identidad visual","Rediseño de logo","Packaging","Gestión de redes sociales","Community management","Edición de videos","Contenido con inteligencia artificial","Tiendanube"]},{"@type":"ProfessionalService","@id":"https://angireina.com/#reina","name":"Reina · Angi Reina","url":"https://angireina.com/","description":"Servicio freelance de Angi Reina: branding, identidad visual y contenido para redes para PyMEs locales e internacionales.","image":"https://angireina.com/img/reina-compartir.png","logo":"https://angireina.com/img/logos/reina.svg","founder":{"@id":"https://angireina.com/#angi"},"address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","sameAs":["https://www.instagram.com/reinabyangi/"],"areaServed":["Villa Gobernador Gálvez","Rosario","Santa Fe","Argentina","Chile","Italia","Estados Unidos"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding e identidad visual","description":"Logo, colores, tipografías y aplicaciones para tu marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social media y community management","description":"Contenido para redes y community management, alineado a la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Edición de videos","description":"Edición de videos para redes, con la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tiendas online en Tiendanube","description":"Armado de tienda online en Tiendanube con la imagen de la marca.","provider":{"@id":"https://angireina.com/#reina"}}}]}},{"@type":"WebPage","url":"https://angireina.com/proyectos/rocio-goni/","name":"Rocío Goñi | Identidad y papelería · Angi Reina","description":"Marca personal de Rocío Goñi, licenciada en Biotecnología. Explorá el monograma, las tarjetas y la papelería en su manual interactivo.","inLanguage":"es-AR","isPartOf":{"@id":"https://angireina.com/#sitio"},"mainEntity":{"@type":"CreativeWork","name":"Rocío Goñi","description":"Rocío Goñi es licenciada en Biotecnología, asesora y profesora universitaria. Diseñé su monograma, sus tarjetas y su papelería.","creator":{"@id":"https://angireina.com/#angi"},"genre":"Proyecto para cliente","about":"Identidad y papelería","image":"https://angireina.com/img/inicio/rocio-goni-800.webp"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://angireina.com/"},{"@type":"ListItem","position":2,"name":"Proyectos","item":"https://angireina.com/proyectos/"},{"@type":"ListItem","position":3,"name":"Rocío Goñi","item":"https://angireina.com/proyectos/rocio-goni/"}]}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="rgp" d="M 161.93 54.96 C 161.93 85.04 136.77 109.92 95.31 109.92 L 74.92 109.92 C 105.23 109.92 129.80 85.31 129.80 54.96 C 129.80 48.50 128.69 42.31 126.64 36.55 C 126.59 36.39 126.54 36.23 126.47 36.06 C 123.41 26.93 117.99 19.00 110.54 13.14 C 100.96 4.95 88.53 0.00 74.92 0.00 L 97.17 0.00 C 138.30 0.00 161.93 24.55 161.93 54.96  M 22.11 168.56 L 22.11 37.45 C 22.11 21.79 13.50 7.37 0.00 0.00 L 52.82 0.00 L 52.82 168.56 C 52.82 183.91 61.09 198.33 74.92 206.01 L 0.00 206.01 C 13.50 198.33 22.11 183.91 22.11 168.56  M 194.96 250.73 L 194.82 250.73 C 194.82 250.73 194.80 250.75 194.79 250.73 C 194.02 250.67 193.26 250.58 192.50 250.48 L 192.49 250.48 C 159.26 246.03 136.69 214.84 123.07 186.71 C 118.18 176.62 113.45 166.43 108.48 156.38 C 107.29 153.97 106.11 151.69 104.94 149.54 C 104.91 149.48 104.90 149.43 104.88 149.39 C 100.82 140.84 96.25 132.59 90.10 125.38 C 86.74 121.44 79.67 114.50 74.92 112.13 C 75.54 112.44 77.43 111.98 78.10 111.98 C 97.91 111.98 115.66 120.83 128.82 134.64 C 134.06 140.13 138.56 146.41 142.18 153.23 C 143.71 156.58 145.08 159.98 146.38 163.39 C 150.82 175.05 154.29 186.98 159.35 198.50 C 162.87 206.52 166.60 214.89 171.08 222.81 L 171.08 222.82 C 177.20 233.70 184.72 243.70 194.96 250.73  M 244.42 149.63 C 246.90 142.88 248.02 136.59 248.02 130.52 C 248.02 120.39 245.11 111.62 239.26 104.65 C 233.19 97.68 225.09 93.86 214.54 93.20 L 211.84 92.95 C 201.05 92.95 191.82 96.32 184.18 103.08 C 176.31 109.84 170.48 118.82 166.43 130.05 C 162.57 140.21 160.55 151.26 160.20 163.39 C 158.90 159.98 157.53 156.58 156.00 153.23 C 152.38 146.41 147.88 140.13 142.64 134.64 C 143.51 132.63 144.46 130.65 145.52 128.70 C 151.59 117.25 160.36 108.03 171.82 101.06 C 183.07 94.08 196.31 90.72 211.84 90.72 C 228.47 90.72 242.18 94.32 252.97 101.73 C 253.19 101.96 253.64 102.18 254.09 102.40 C 255.66 103.52 257.69 104.88 260.16 106.00 C 262.63 107.12 265.79 107.80 269.60 107.80 L 270.95 107.80 Z M 244.42 149.63  M 285.79 162.41 C 281.30 164.45 278.37 168.05 277.24 172.77 C 274.10 185.93 275.44 199.77 271.35 212.74 C 271.46 212.52 271.56 212.35 271.61 212.27 C 271.30 214.11 261.96 248.35 208.78 250.73 C 198.54 243.70 191.02 233.70 184.90 222.82 C 188.88 225.84 193.24 228.29 197.98 230.14 L 198.01 230.14 C 202.32 231.81 206.92 232.99 211.84 233.69 C 215.65 234.13 219.48 234.37 222.85 234.37 C 228.92 234.37 234.54 233.69 239.48 232.57 C 244.42 231.45 248.92 230.10 252.73 228.52 L 252.73 197.04 C 252.73 187.38 251.18 180.41 247.79 175.70 C 244.42 170.96 240.39 167.82 235.90 166.02 C 231.16 164.21 226.90 163.11 222.85 162.41 Z M 285.79 162.41 "/></defs><symbol id="rg" viewBox="0 0 285.79 250.75"><use href="#rgp"/></symbol><symbol id="no" viewBox="0 -18 388 62"><path transform="translate(0.00 40)" d="M 8.03125 -9.421875 C 8.03125 -2.828125 7.90625 -2.015625 4.265625 -1.5625 L 2.703125 -1.375 C 2.328125 -0.9375 2.453125 0 2.828125 0.1875 C 5.78125 0.0625 8.03125 0 10.671875 0 C 13.1875 0 15.3125 0.0625 18.140625 0.1875 C 18.515625 0 18.640625 -1.0625 18.265625 -1.375 L 16.953125 -1.5625 C 13.3125 -2.078125 13.1875 -2.828125 13.1875 -9.421875 L 13.1875 -17.328125 C 13.1875 -18.640625 13.3125 -18.703125 16.125 -18.703125 C 18.640625 -18.703125 19.640625 -18.078125 20.59375 -16.703125 C 22.53125 -13.875 25.109375 -9.546875 26.734375 -7.21875 C 31.1875 -0.875 34.390625 0.6875 39.734375 0.6875 C 40.921875 0.6875 41.921875 0.5625 42.5 0.375 C 42.8125 0.125 42.75 -0.375 42.421875 -0.5 C 40.734375 -0.625 39.171875 -1.3125 38.09375 -2.265625 C 33.828125 -5.84375 30.5 -10.859375 25.484375 -18.953125 C 25.171875 -19.453125 24.859375 -20.078125 25.171875 -20.46875 C 28.3125 -21.71875 33.015625 -24.984375 33.015625 -30.9375 C 33.015625 -35.34375 30.8125 -38.15625 27.8125 -39.734375 C 24.921875 -41.296875 21.21875 -41.609375 17.328125 -41.609375 C 11.171875 -41.609375 6.84375 -41.421875 3.328125 -41.109375 C 2.828125 -40.859375 2.828125 -39.859375 3.265625 -39.546875 L 5.265625 -39.296875 C 7.84375 -38.984375 8.03125 -37.90625 8.03125 -31.953125 Z M 13.1875 -37.65625 C 13.1875 -39.421875 13.375 -39.671875 17.265625 -39.671875 C 24.234375 -39.671875 27.296875 -34.953125 27.296875 -30 C 27.296875 -25.734375 25.859375 -23.53125 24.171875 -22.21875 C 22.34375 -20.84375 19.953125 -20.59375 17.703125 -20.59375 C 14.5 -20.59375 13.5625 -20.71875 13.375 -20.90625 C 13.1875 -21.15625 13.1875 -21.84375 13.1875 -22.96875 Z M 13.1875 -37.65625 "/><path transform="translate(38.23 40)" d="M 25.234375 1 C 37.34375 1 47.015625 -8.21875 47.015625 -20.90625 C 47.015625 -31.953125 39.734375 -42.421875 25.234375 -42.421875 C 12.296875 -42.421875 2.890625 -32.828125 2.890625 -20.265625 C 2.890625 -8.96875 11.296875 1 25.234375 1 Z M 26.046875 -0.9375 C 13.6875 -0.9375 9.15625 -13 9.15625 -22.28125 C 9.15625 -36.03125 17.640625 -40.484375 24.171875 -40.484375 C 36.15625 -40.484375 40.734375 -29.3125 40.734375 -18.953125 C 40.734375 -6.59375 33.578125 -0.9375 26.046875 -0.9375 Z M 26.046875 -0.9375 "/><path transform="translate(88.13 40)" d="M 2.765625 -20.46875 C 2.765625 -12.359375 6.65625 -6.65625 11.671875 -3.203125 C 16.25 -0.125 21.65625 1 27.296875 1 C 31.3125 1 35.84375 0.0625 37.21875 -0.4375 C 37.90625 -0.6875 38.65625 -0.9375 39.421875 -1.0625 C 40.359375 -2.265625 41.984375 -6.40625 42.421875 -9.671875 C 42.171875 -10.109375 41.234375 -10.234375 40.796875 -9.921875 C 39.359375 -6.21875 35.78125 -0.9375 27.671875 -0.9375 C 17.390625 -0.9375 9.03125 -8.21875 9.03125 -21.40625 C 9.03125 -34.390625 17.203125 -40.484375 26.796875 -40.484375 C 35.90625 -40.484375 38.71875 -35.59375 39.671875 -31.3125 C 40.109375 -30.9375 41.046875 -31 41.359375 -31.453125 C 40.859375 -35.28125 40.546875 -39.234375 40.484375 -40.671875 C 39.921875 -40.609375 39.484375 -40.734375 38.71875 -40.921875 C 35.78125 -41.734375 31 -42.421875 27.609375 -42.421875 C 21.09375 -42.421875 15.25 -40.671875 10.671875 -37.09375 C 5.90625 -33.390625 2.765625 -27.421875 2.765625 -20.46875 Z M 2.765625 -20.46875 "/><path transform="translate(131.82 40)" d="M 8.03125 -9.546875 C 8.03125 -2.890625 7.90625 -2.015625 4.203125 -1.5625 L 2.640625 -1.375 C 2.265625 -1 2.390625 0 2.765625 0.1875 C 5.90625 0.0625 8.03125 0 10.671875 0 C 13.1875 0 15.3125 0.0625 18.453125 0.1875 C 18.828125 0 18.953125 -1.125 18.578125 -1.375 L 17.015625 -1.5625 C 13.3125 -2.015625 13.1875 -2.890625 13.1875 -9.546875 L 13.1875 -31.890625 C 13.1875 -38.53125 13.3125 -39.609375 17.015625 -39.921875 L 18.578125 -40.046875 C 18.953125 -40.296875 18.828125 -41.421875 18.453125 -41.609375 C 15.3125 -41.484375 13.1875 -41.421875 10.671875 -41.421875 C 8.03125 -41.421875 5.90625 -41.484375 2.765625 -41.609375 C 2.390625 -41.421875 2.265625 -40.296875 2.640625 -40.046875 L 4.203125 -39.921875 C 7.90625 -39.609375 8.03125 -38.53125 8.03125 -31.890625 Z M 18.828125 -48.828125 C 19.765625 -49.203125 20.203125 -49.515625 20.46875 -49.828125 C 20.65625 -50.34375 20.65625 -51.21875 20.015625 -52.40625 C 19.515625 -53.40625 18.703125 -53.859375 18.265625 -53.859375 C 17.890625 -53.859375 17.328125 -53.53125 16.5625 -52.96875 L 7.71875 -45.8125 C 7.53125 -45.125 7.90625 -44.4375 8.34375 -44.3125 Z M 18.828125 -48.828125 "/><path transform="translate(153.04 40)" d="M 25.234375 1 C 37.34375 1 47.015625 -8.21875 47.015625 -20.90625 C 47.015625 -31.953125 39.734375 -42.421875 25.234375 -42.421875 C 12.296875 -42.421875 2.890625 -32.828125 2.890625 -20.265625 C 2.890625 -8.96875 11.296875 1 25.234375 1 Z M 26.046875 -0.9375 C 13.6875 -0.9375 9.15625 -13 9.15625 -22.28125 C 9.15625 -36.03125 17.640625 -40.484375 24.171875 -40.484375 C 36.15625 -40.484375 40.734375 -29.3125 40.734375 -18.953125 C 40.734375 -6.59375 33.578125 -0.9375 26.046875 -0.9375 Z M 26.046875 -0.9375 "/><path transform="translate(218.64 40)" d="M 40.671875 -9.921875 C 40.671875 -13.125 40.734375 -14.875 43.375 -15.1875 L 44.375 -15.3125 C 44.8125 -15.6875 44.75 -16.640625 44.3125 -16.890625 C 42.234375 -16.765625 40.109375 -16.703125 37.65625 -16.703125 C 33.953125 -16.703125 30.5 -16.765625 28.6875 -16.890625 C 28.25 -16.703125 28.1875 -15.5625 28.6875 -15.3125 L 31.453125 -15 C 35.34375 -14.5625 35.53125 -14.1875 35.53125 -8.90625 L 35.53125 -6.40625 C 35.53125 -4.390625 35.21875 -3.265625 34.890625 -2.828125 C 34.203125 -1.75 31.890625 -0.9375 28 -0.9375 C 15.375 -0.9375 9.15625 -10.421875 9.15625 -22.46875 C 9.15625 -31.890625 14.5 -40.546875 26.671875 -40.546875 C 33.078125 -40.546875 37.78125 -38.40625 39.546875 -31.640625 C 39.921875 -31.25 41.046875 -31.3125 41.234375 -31.828125 C 40.671875 -35.59375 40.296875 -38.859375 40.296875 -40.921875 C 39.546875 -40.796875 37.59375 -41.234375 36.40625 -41.484375 C 35.34375 -41.734375 32.015625 -42.421875 28.4375 -42.421875 C 18.953125 -42.421875 12.734375 -39.484375 8.53125 -35.09375 C 4.640625 -30.9375 2.890625 -25.546875 2.890625 -20.203125 C 2.890625 -14.6875 4.890625 -9.734375 8.65625 -5.96875 C 13.5 -1.0625 20.34375 1 27.8125 1 C 31.1875 1 35.71875 0.25 39.046875 -0.625 C 40.234375 -0.9375 41.359375 -1.1875 42.109375 -1.1875 C 42.359375 -1.375 42.359375 -1.75 42.171875 -1.953125 C 41.046875 -2.390625 40.671875 -3.890625 40.671875 -6.40625 Z M 40.671875 -9.921875 "/><path transform="translate(265.53 40)" d="M 25.234375 1 C 37.34375 1 47.015625 -8.21875 47.015625 -20.90625 C 47.015625 -31.953125 39.734375 -42.421875 25.234375 -42.421875 C 12.296875 -42.421875 2.890625 -32.828125 2.890625 -20.265625 C 2.890625 -8.96875 11.296875 1 25.234375 1 Z M 26.046875 -0.9375 C 13.6875 -0.9375 9.15625 -13 9.15625 -22.28125 C 9.15625 -36.03125 17.640625 -40.484375 24.171875 -40.484375 C 36.15625 -40.484375 40.734375 -29.3125 40.734375 -18.953125 C 40.734375 -6.59375 33.578125 -0.9375 26.046875 -0.9375 Z M 26.046875 -0.9375 "/><path transform="translate(315.43 40)" d="M 41.796875 -25.671875 C 41.796875 -28.5625 41.671875 -36.34375 42.75 -38.59375 C 43 -39.109375 44.25 -39.609375 46.265625 -39.921875 L 47.140625 -40.046875 C 47.515625 -40.421875 47.515625 -41.296875 47.015625 -41.609375 C 44.875 -41.484375 43.25 -41.421875 40.546875 -41.421875 C 38.15625 -41.421875 36.03125 -41.484375 33.140625 -41.609375 C 32.640625 -41.421875 32.578125 -40.421875 33.015625 -40.046875 L 34.078125 -39.921875 C 36.59375 -39.609375 37.59375 -39.234375 37.96875 -38.65625 C 39.171875 -36.78125 39.234375 -28.625 39.234375 -25.671875 L 39.234375 -12.234375 C 39.234375 -10.921875 39.234375 -9.921875 38.984375 -9.609375 L 38.859375 -9.609375 C 35.90625 -12.609375 32.828125 -16.125 28.5 -20.96875 L 22.40625 -27.8125 C 20.34375 -30.125 12.9375 -38.40625 11.671875 -41.609375 C 10.859375 -41.484375 9.796875 -41.421875 8.78125 -41.421875 C 7.65625 -41.421875 4.328125 -41.421875 1.6875 -41.609375 C 1.1875 -41.359375 1.1875 -40.421875 1.5625 -40.046875 L 2.640625 -39.921875 C 4.140625 -39.734375 5.65625 -39.296875 6.53125 -38.40625 C 7.84375 -36.96875 7.90625 -35.65625 7.90625 -33.890625 L 7.90625 -15.75 C 7.90625 -12.734375 7.96875 -5.078125 7.09375 -2.828125 C 6.78125 -2.140625 5.78125 -1.75 4.328125 -1.5625 L 2.640625 -1.375 C 2.265625 -1 2.328125 -0.125 2.765625 0.1875 C 4.953125 0.0625 6.65625 0 9.296875 0 C 11.609375 0 13.8125 0.0625 16.640625 0.1875 C 17.078125 -0.125 17.140625 -0.875 16.765625 -1.375 L 14.8125 -1.5625 C 13.25 -1.6875 11.984375 -2.078125 11.609375 -2.765625 C 10.546875 -4.640625 10.484375 -12.796875 10.484375 -15.75 L 10.484375 -29.4375 C 10.484375 -31.3125 10.546875 -32.765625 10.796875 -33.515625 L 10.921875 -33.515625 C 12.234375 -32.140625 16.5 -26.984375 18.203125 -25.046875 L 32.765625 -8.46875 C 38.21875 -2.265625 40.046875 -0.0625 40.796875 1 C 41.484375 1 41.859375 0.6875 41.984375 0.3125 C 41.796875 -1.3125 41.796875 -8.78125 41.796875 -10.671875 Z M 23.46875 -50.09375 C 21.96875 -50.09375 21.03125 -49.765625 20.015625 -48.640625 C 18.890625 -47.703125 17.703125 -44.5 17.453125 -43.4375 C 17.703125 -42.9375 18.390625 -42.875 18.765625 -43.1875 C 20.078125 -45.4375 21.21875 -46.453125 24.234375 -46.453125 L 27.875 -46.453125 C 29.3125 -46.453125 30.25 -46.578125 31.1875 -47.453125 C 32.078125 -48.328125 33.328125 -50.59375 33.765625 -52.28125 C 33.578125 -52.78125 33.015625 -52.84375 32.640625 -52.59375 C 31 -50.40625 30.25 -50.09375 27.421875 -50.09375 Z M 23.46875 -50.09375 "/><path transform="translate(364.58 40)" d="M 8.03125 -9.546875 C 8.03125 -2.890625 7.90625 -2.015625 4.203125 -1.5625 L 2.640625 -1.375 C 2.265625 -1 2.390625 0 2.765625 0.1875 C 5.90625 0.0625 8.03125 0 10.671875 0 C 13.1875 0 15.3125 0.0625 18.453125 0.1875 C 18.828125 0 18.953125 -1.125 18.578125 -1.375 L 17.015625 -1.5625 C 13.3125 -2.015625 13.1875 -2.890625 13.1875 -9.546875 L 13.1875 -31.890625 C 13.1875 -38.53125 13.3125 -39.609375 17.015625 -39.921875 L 18.578125 -40.046875 C 18.953125 -40.296875 18.828125 -41.421875 18.453125 -41.609375 C 15.3125 -41.484375 13.1875 -41.421875 10.671875 -41.421875 C 8.03125 -41.421875 5.90625 -41.484375 2.765625 -41.609375 C 2.390625 -41.421875 2.265625 -40.296875 2.640625 -40.046875 L 4.203125 -39.921875 C 7.90625 -39.609375 8.03125 -38.53125 8.03125 -31.890625 Z M 8.03125 -9.546875 "/></symbol></svg>
+
+<style>
+.nav{position:fixed;z-index:30;top:14px;left:50%;translate:-50% 0;width:min(1200px,100% - 32px);height:64px;padding:0 10px 0 22px;display:flex;align-items:center;justify-content:space-between;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(28,18,48,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ivory);font:600 16px Poppins,sans-serif}
+.nav img{width:96px}.nav ul{display:none;gap:4px}.nav ul a,.mm a{color:inherit;text-decoration:none}.nav ul a{display:block;padding:11px 17px;border-radius:99px}.nav ul a:hover,.nav ul a[aria-current]{background:rgba(255,255,255,.16)}
+.ham{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--pear);color:var(--dark)}.ham svg{width:20px}
+@media(min-width:700px){.nav ul{display:flex}.nav .ham{display:none}}
+.mm{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:14px 16px;border:0;background:rgba(28,18,48,.96);color:var(--ivory)}.mm header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px 9px 22px}.mm header img{width:96px}.mm ul{display:grid;gap:10px;margin-top:20px}.mm li a{display:block;padding:18px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);font:800 26px "Bricolage Grotesque",sans-serif}
+/* tubo de ensayo: índice y avance */
+.tubo{position:fixed;z-index:28;right:8px;bottom:max(14px,env(safe-area-inset-bottom));width:44px;height:96px;border-radius:9px 9px 22px 22px;background:rgba(251,255,250,.9);border:2.5px solid var(--tinta);box-shadow:0 0 0 2px rgba(221,236,216,.75);overflow:hidden;visibility:hidden;transition:height .5s cubic-bezier(.2,.8,.2,1)}
+.tubo.on{visibility:visible}.tubo canvas{position:absolute;inset:0;width:100%;height:100%}
+.tubo::after{content:"";position:absolute;inset:14px auto 22px 0;width:12px;background:repeating-linear-gradient(var(--tinta) 0 2px,transparent 2px 12px);opacity:.55}
+.idx{position:fixed;z-index:29;margin:0;inset:auto 62px max(18px,env(safe-area-inset-bottom)) auto;padding:10px;border:0;border-radius:20px;background:var(--tinta);color:var(--claro);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.idx a{display:flex;align-items:center;gap:12px;min-height:46px;padding:6px 20px 6px 14px;border-radius:12px;color:inherit;text-decoration:none;font:400 21px/1.2 var(--g)}.idx a:hover,.idx a[aria-current]{background:rgba(221,236,216,.18)}.idx a::before{content:"";width:12px;height:16px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:var(--k)}
+@media(min-width:900px){.tubo{width:48px;height:176px;right:26px;bottom:24px;border-radius:9px 9px 24px 24px}.idx{right:88px}}
+.ver{margin:auto;padding:0;border:0;background:none;max-width:calc(100% - 24px);max-height:calc(100% - 24px);overflow:visible}.ver::backdrop{background:rgba(6,20,17,.93)}.ver img{max-width:100%;max-height:calc(100dvh - 40px)}.ver .x{position:absolute;right:8px;top:8px;width:48px;height:48px;border-radius:50%;background:var(--claro);color:var(--tinta);display:grid;place-items:center}.x svg{width:20px}
+</style>
+<a class="skip" href="#idea">Ir al manual</a>
+<nav class="nav" aria-label="Navegación principal"><a href="../../" aria-label="Reina, inicio"><img src="../../img/logos/reina.svg" alt="" width="96" height="31"></a><ul><li><a href="../../proyectos/" aria-current="page">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul><button class="ham" id="ham" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></nav>
+<dialog class="mm" id="mm" aria-label="Menú"><header><img src="../../img/logos/reina.svg" alt="Reina" width="96" height="31"><button class="ham" id="mmx" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><ul><li><a href="../../proyectos/">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul></dialog>
+<button class="tubo" id="tubo" aria-label="Índice del manual" aria-expanded="false" aria-controls="idx"><canvas></canvas></button>
+<nav class="idx" id="idx" aria-label="Manual de Rocío Goñi" hidden></nav>
+<dialog class="ver" id="ver" aria-label="Imagen de cerca"><img alt=""><button class="x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></dialog>
+
+<main>
+<style>
+.hero{padding:0;height:100svh;min-height:600px;max-height:1200px;overflow:hidden;isolation:isolate;--b:var(--tinta);--c:var(--claro);cursor:pointer}
+.agua{position:absolute;inset:0;z-index:-1;background:var(--tinta) url(img/fondo.webp) center/cover;touch-action:pan-y}@media(orientation:portrait){.agua{background-image:url(img/fondo-alto.webp);background-position:50% 40%}}.agua canvas{display:block;width:100%;height:100%}
+.hero>.rg{position:absolute;left:50%;top:44%;translate:-50% -50%;width:min(66vw,46svh,540px);fill:var(--claro);pointer-events:none}
+.hp{position:absolute;inset:auto 0 0;padding:60px 22px calc(26px + 5vw);display:flex;justify-content:space-between;align-items:flex-end;gap:16px;pointer-events:none;background:linear-gradient(transparent,rgba(10,31,26,.86) 45%)}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;font:600 14px/1.3 Poppins,sans-serif;background:var(--pear);color:var(--dark)}.hp h1{margin:10px 0 0;font:800 clamp(2.7rem,8vw,6rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em}.hp p{margin-top:8px;font:600 15px/1.4 Poppins,sans-serif}
+.ir{pointer-events:auto;flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1.5px solid currentColor;color:inherit}.ir svg{width:20px}
+@media(min-width:900px){.hp{padding:80px max(32px,calc((100vw - 1220px)/2)) calc(34px + 5vw)}}
+</style>
+<section class="s hero" data-transition-cover="rocio-goni" id="inicio"><div class="agua" id="agua"></div>
+ <svg class="rg" role="img" aria-label="Monograma RG de Rocío Goñi" viewBox="0 0 285.79 250.75"><use href="#rg"/></svg>
+ <div class="hp"><div><span class="tag">Cliente real</span><h1>Rocío Goñi</h1><p>Biotecnología · Identidad y papelería</p></div><a class="ir" href="#idea" aria-label="Bajar al proyecto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a></div>
+</section>
+
+<style>
+/* inicio: se lee como una hoja membretada */
+#idea{--b:#fff;--c:var(--tinta);overflow:hidden;padding-top:clamp(130px,11vw,160px)}
+#idea>img{position:absolute;pointer-events:none}#idea .ha{right:0;top:0;width:clamp(190px,40vw,600px)}#idea .hb{left:0;bottom:6vw;width:clamp(70px,13vw,190px)}
+.mem{position:relative;display:flex;align-items:center;gap:18px;padding-bottom:clamp(22px,2.4vw,32px)}.mem svg{fill:var(--bosque)}.mem svg:first-child{width:clamp(50px,5vw,68px)}.mem svg:last-child{width:clamp(150px,17vw,230px)}
+.car1{position:relative;border-top:1.5px solid var(--tinta);padding-top:clamp(48px,4.4vw,64px)}.car1 h2{font-size:clamp(2.7rem,5.4vw,4.6rem)}
+.car1 dl{margin:clamp(40px,4vw,58px) 0 0;display:grid;gap:clamp(28px,2.5vw,36px)}.car1 dt{font-size:17px;line-height:1.4;color:var(--bosque);font-weight:600}.car1 dd{margin:6px 0 0;max-width:24em;font:400 clamp(1.5rem,2.3vw,2.05rem)/1.34 var(--g);text-wrap:pretty}
+.wsp{display:inline-flex;align-items:center;min-height:56px;margin-top:clamp(40px,3.6vw,52px);padding:14px 30px;border-radius:99px;background:var(--bosque);color:#fff;text-decoration:none;font-weight:600;font-size:18px;line-height:1.3;transition:background .3s}.wsp:hover{background:var(--tinta)}
+@media(max-width:759px){.car1 dd{max-width:calc(100vw - 82px)}}@media(min-width:760px){.car1 dl>div{display:grid;grid-template-columns:clamp(150px,20vw,290px) 1fr;align-items:baseline}.car1 dd{margin:0}.wsp{margin-left:clamp(150px,20vw,290px)}}
+</style>
+<section class="s" id="idea"><img class="ha" src="img/hebra-arriba.webp" srcset="img/hebra-arriba-360.webp 360w, img/hebra-arriba-560.webp 560w, img/hebra-arriba.webp 1100w" sizes="(min-width:800px) 42vw, 52vw" loading="lazy" width="1100" height="899" alt=""><img class="hb" src="img/hebra-abajo.webp" srcset="img/hebra-abajo-220.webp 220w, img/hebra-abajo.webp 480w" sizes="(min-width:800px) 18vw, 21vw" loading="lazy" width="480" height="666" alt="">
+<div class="w"><div class="mem" aria-hidden="true"><svg viewBox="0 0 285.79 250.75"><use href="#rg"/></svg><svg viewBox="0 -18 388 62"><use href="#no" x="0" y="-18" width="388" height="62"/></svg></div>
+<div class="car1"><h2>Cuando la marca es tu nombre.</h2>
+<dl><div><dt>Te presento a Rocío</dt><dd>Es licenciada en Biotecnología, asesora y profesora universitaria. Necesitaba una marca para ofrecer sus asesorías y presentarse ante otros profesionales.</dd></div>
+<div><dt>Lo que hice</dt><dd>Fue uno de mis primeros proyectos, en 2022. Diseñé su monograma, sus tarjetas y su papelería. Ahora volví a él y le actualicé los colores y el fondo.</dd></div>
+<div><dt>Cómo quedó</dt><dd>Imprimió las tarjetas y usó la marca en su correspondencia y en sus perfiles. Cuatro años después, sigue siendo ella.</dd></div></dl>
+<a class="wsp" href="https://wa.me/5493417836449?text=Hola%20Angi%2C%20vi%20la%20marca%20de%20Roc%C3%ADo%20y%20quiero%20una%20para%20mi%20profesi%C3%B3n.">Escribime por WhatsApp</a></div></div></section>
+
+<style>
+#logo{--b:var(--claro);--c:var(--tinta)}
+.fra{position:relative;margin:clamp(40px,6vw,80px) auto 0;width:min(100%,680px);cursor:pointer;touch-action:pan-y}.fra svg{display:block;width:100%;overflow:visible}
+.niv{display:block;width:min(100%,680px);margin:34px auto 0;height:44px;appearance:none;-webkit-appearance:none;background:linear-gradient(90deg,var(--bosque) calc(var(--v)*1%),#fff calc(var(--v)*1%)) center/100% 10px no-repeat;cursor:grab}
+.niv::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:42px;background:var(--bosque);border:4px solid #fff;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;box-shadow:0 3px 12px rgba(10,31,26,.3)}.niv::-moz-range-thumb{width:26px;height:36px;background:var(--bosque);border:4px solid #fff;border-radius:50% 50% 50% 50%/62% 62% 38% 38%}
+.ver3{display:grid;gap:clamp(16px,2vw,26px);margin-top:clamp(60px,8vw,110px)}.ver3 figure{display:grid;place-items:center;aspect-ratio:4/3;background:#fff;border-radius:20px;padding:12%}.ver3 svg{fill:currentColor;width:100%}.ver3 .v{display:grid;justify-items:center;gap:14px;width:100%}.ver3 .v svg:first-child{width:52%}.ver3 .v svg:last-child{width:78%}.ver3 .h{display:grid;grid-template-columns:30% 1fr;gap:7%;align-items:center;width:100%}
+.ver3 .n{background:var(--tinta);color:#fff}@media(min-width:760px){.ver3{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section class="s" id="logo"><div class="w"><div class="cab"><h2>La G crece en la pierna de la R.</h2><p class="lead">Son las iniciales de Rocío. La curva larga de la R baja y termina abrazando a la G, por eso parecen una sola pieza. Entre las dos dejé unos cortes finitos, lo justo para que se lean bien incluso a un centímetro de alto. El monograma puede ir solo o con su nombre, según el lugar que haya.</p></div>
+ <div class="fra" id="fra"><svg viewBox="-6 -6 297.8 262.8" role="img" aria-label="Monograma RG que se llena como un frasco"><defs><clipPath id="cl"><use href="#rgp"/></clipPath></defs><use href="#rg" width="285.79" height="250.75" fill="#fff"/><g clip-path="url(#cl)"><path id="o2" fill="#63B76C"/><path id="o1" fill="#0D6653"/></g></svg></div>
+ <input class="niv" id="niv" type="range" min="0" max="100" value="62" style="--v:62" aria-label="Llenar el monograma">
+ <div class="ver3"><figure><div class="v"><svg viewBox="0 0 285.79 250.75" role="img" aria-label="Logo vertical"><use href="#rg"/></svg><svg viewBox="0 -18 388 62" aria-hidden="true"><use href="#no" x="0" y="-18" width="388" height="62"/></svg></div></figure><figure><div class="h"><svg viewBox="0 0 285.79 250.75" role="img" aria-label="Logo horizontal"><use href="#rg"/></svg><svg viewBox="0 -18 388 62" aria-hidden="true"><use href="#no" x="0" y="-18" width="388" height="62"/></svg></div></figure><figure class="n"><svg viewBox="0 0 285.79 250.75" style="width:62%" role="img" aria-label="Monograma en negativo"><use href="#rg"/></svg></figure></div>
+</div></section>
+
+<style>
+#tarjeta{--b:var(--bosque);--c:var(--claro);padding-bottom:0}
+.esc{margin:clamp(44px,6vw,80px) auto 0;width:min(100%,900px);perspective:2200px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.esc.ag{cursor:grabbing}
+.car{position:relative;aspect-ratio:240.945/155.905;transform-style:preserve-3d;will-change:transform}
+.car>*{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.mi{background:url(img/frente.webp) 0 0/200% 100%;box-shadow:0 0 0 1px rgba(202,223,167,.16)}.car .mi{width:50%;backface-visibility:visible;-webkit-backface-visibility:visible}.mi.d{left:50%;background-position:100% 0}.mi.i{transform-origin:100% 50%}
+.car .m{left:33.24%;top:27.26%;width:33.51%;height:auto;inset-inline-end:auto;bottom:auto;fill:var(--claro);transform:translateZ(1px)}
+.car .do{box-shadow:0 0 0 1px rgba(202,223,167,.16);transform:rotateY(180deg);width:100%;height:100%}
+.pas{display:block;margin:38px auto 0;width:min(100%,900px);height:44px;appearance:none;-webkit-appearance:none;cursor:grab;background:linear-gradient(var(--hoja),var(--hoja)) center/100% 2px no-repeat}.pas::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--brote)}.pas::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:var(--brote)}
+.fr{min-height:4.4em;display:grid;place-items:center;text-align:center;font:400 clamp(1.4rem,2.6vw,2rem)/1.25 var(--g)}
+.lle{margin-top:clamp(50px,7vw,90px)}.lle .fo{aspect-ratio:4/5}@media(min-width:760px){.lle .fo{aspect-ratio:2/1}}
+</style>
+<section class="s" id="tarjeta"><div class="w"><div class="cab"><h2>La burbuja más grande es para ella.</h2><p class="lead">En el frente, las burbujas chicas se acomodan a los dos lados y dejan una grande, vacía, en el medio. Ahí va su monograma, sin nada que lo tape. Los datos los dejé para el dorso, así cada cara tiene una sola cosa para decir.</p></div>
+ <div class="esc" id="esc"><div class="car" id="car"><div class="mi d"></div><div class="mi i" id="mii"></div><svg class="m" id="cm" viewBox="0 0 285.79 250.75" aria-hidden="true"><use href="#rg"/></svg><img class="do" src="img/dorso.webp" srcset="img/dorso-700.webp 700w, img/dorso-960.webp 960w, img/dorso.webp 1600w" sizes="auto, 95vw" loading="lazy" width="1600" height="1035" alt="Dorso de la tarjeta, con nombre, profesión, contacto y código QR"></div></div>
+ <input class="pas" id="pas" type="range" min="0" max="1000" value="0" aria-label="Desplegar y dar vuelta la tarjeta"><p class="fr" id="fr" aria-live="polite"></p></div>
+ <div class="lle"><button class="fo" data-v="tarjetas"><img src="img/foto-tarjetas.webp" srcset="img/foto-tarjetas-m.webp 1100w,img/foto-tarjetas.webp 2400w" sizes="(min-width:760px) 100vw,190vw" width="2400" height="1600" alt="Dos tarjetas de Rocío Goñi, frente y dorso, sobre una superficie clara" loading="lazy"></button></div>
+</section>
+
+<style>
+#color{padding:0;--b:var(--bosque);--c:var(--claro);overflow:hidden;isolation:isolate}
+.cap{position:absolute;inset:0;z-index:-1}.cap div{position:absolute;inset:0}
+.co{min-height:max(100svh,760px);display:grid;grid-template-rows:auto 1fr auto;gap:clamp(40px,4.4vw,60px);padding:calc(70px + 5vw) 0 calc(46px + 5vw);transition:color .4s .4s}
+.co .mk{align-self:center;justify-self:center;width:min(62vw,40svh,440px);fill:currentColor}
+.fic{display:grid;gap:30px 40px;align-items:end}.fic h3{font-size:clamp(3rem,9vw,6.4rem);line-height:1;margin-bottom:.16em}.fic p{max-width:24em;min-height:3.2em}@media(max-width:759px){.fic p{max-width:calc(100vw - 84px);min-height:4.8em}}.cod{display:inline-flex;align-items:center;gap:10px;min-height:46px;margin-top:8px;padding:4px 18px;border:1.5px solid currentColor;border-radius:99px;font-weight:600}
+.tus{display:flex;gap:clamp(8px,1.6vw,18px)}.tus button{position:relative;width:clamp(50px,14vw,66px);height:126px;border-radius:8px 8px 34px 34px;border:2.5px solid currentColor;overflow:hidden;background:rgba(255,255,255,.14);transition:translate .5s cubic-bezier(.2,1.3,.4,1)}.tus button::before{content:"";position:absolute;inset:34% 0 0;background:var(--k);border-top:3px solid rgba(255,255,255,.35);transition:inset .7s cubic-bezier(.3,.8,.3,1)}.tus button[aria-pressed=true]{translate:0 -12px}.tus button[aria-pressed=true]::before{inset:82% 0 0}
+@media(min-width:900px){.fic{grid-template-columns:1fr auto}.co{padding-bottom:calc(60px + 5vw)}}
+</style>
+<section class="s" id="color"><div class="cap" id="cap"><div style="background:var(--bosque)"></div></div><div class="w co" id="co">
+ <div class="cab"><h2>Cinco muestras, un solo verde que cambia.</h2><p class="lead">Los colores son parte de lo que actualicé ahora. Todos salen del verde, que va de casi negro a casi blanco. Con esos cinco tonos alcanza para toda la marca, y como son de la misma familia, se llevan bien entre ellos.</p></div>
+ <svg class="mk" viewBox="0 0 285.79 250.75" aria-hidden="true"><use href="#rg"/></svg>
+ <div class="fic"><div aria-live="polite"><h3 id="cn"></h3><p id="cd"></p><button class="cod" id="cc"></button></div><div class="tus" id="tus" role="group" aria-label="Colores de la marca"></div></div>
+</div></section>
+
+<style>
+#letra{--b:#fff;--c:var(--tinta)}
+.ho{display:grid;gap:44px;margin-top:clamp(44px,6vw,80px)}
+.pag{position:relative;container-type:inline-size;width:min(100%,620px);margin:auto;aspect-ratio:1300/1839;background:#fff url(img/hoja.webp) 0 0/100% 100%;box-shadow:0 2px 4px rgba(10,31,26,.12),0 30px 70px rgba(10,31,26,.18)}
+.pag textarea{position:absolute;left:8%;width:78%;border:0;padding:0;background:none;resize:none;overflow:hidden;caret-color:var(--bosque);outline-offset:8px}
+.pag .t1{top:26%;height:21%;font:400 9.2cqw/1.02 var(--g);letter-spacing:-.015em}.pag .t2{top:49%;height:33%;font:300 max(16px,3.5cqw)/1.5 var(--m)}
+.pag i{position:absolute;top:15.9%;translate:-50% -50%;font:400 2.3cqw var(--m)}
+.fam h3{font-size:clamp(2.6rem,6vw,4.4rem)}.fam div+div{margin-top:40px}.fam .my{font-family:var(--m);font-style:italic;font-weight:300;letter-spacing:-.02em}.fam p{max-width:26em;margin-top:8px}
+@media(min-width:900px){.ho{grid-template-columns:7fr 5fr;gap:80px;align-items:center}}
+.dos{display:grid;gap:8px;margin-top:clamp(60px,8vw,120px)}.dos .fo{aspect-ratio:1.25}@media(min-width:760px){.dos{grid-template-columns:1fr 1fr}.dos .fo{aspect-ratio:1.45}}
+</style>
+<section class="s" id="letra" style="padding-bottom:0"><div class="w"><div class="cab"><h2>La hoja ya habla por ella.</h2><p class="lead">En su hoja membretada, las burbujas se quedan en dos puntas y el resto va en blanco, porque lo importante es lo que Rocío escribe. Elegí dos letras y cada una tiene su tarea: una se ocupa de los títulos y la otra, de todo lo demás.</p></div>
+ <div class="ho"><div class="pag" id="pag"><i id="d1" style="left:63.9%"></i><i id="d2" style="left:68.6%"></i><i id="d3" style="left:73.8%"></i><textarea class="t1" id="t1" maxlength="52" spellcheck="false" aria-label="Título, en Garamond"></textarea><textarea class="t2" id="t2" maxlength="330" spellcheck="false" aria-label="Cuerpo, en Myriad"></textarea></div>
+ <div class="fam"><div><h3>Garamond</h3><p>Es la de su nombre y los títulos. Tiene siglos de libros encima, y esa seriedad se contagia. A alguien que da clases en la universidad le queda natural.</p></div><div><h3 class="my">Myriad</h3><p>Es la de los datos y los textos largos. Es fina y clara, así que se lee sin esfuerzo. Cuando acompaña a su nombre, va un poquito inclinada.</p></div></div></div></div>
+ <div class="dos"><button class="fo" data-v="papeleria"><img src="img/foto-papeleria.webp" srcset="img/foto-papeleria-m.webp 1100w,img/foto-papeleria.webp 2400w" sizes="(min-width:760px) 66vw,150vw" width="2400" height="1286" alt="Hojas membretadas y tarjetas sobre un fondo crema" loading="lazy" style="object-position:48% 50%"></button><button class="fo" data-v="hojas"><img src="img/foto-hojas.webp" srcset="img/foto-hojas-m.webp 1100w,img/foto-hojas.webp 2400w" sizes="(min-width:760px) 66vw,150vw" width="2400" height="1286" alt="Dos hojas membretadas con clips de cobre" loading="lazy" style="object-position:55% 50%"></button></div>
+</section>
+
+<style>
+#pantalla{--b:var(--brote);--c:var(--tinta);padding-bottom:0}
+.dig{display:grid;gap:54px;margin-top:clamp(44px,6vw,80px);align-items:center;justify-items:center}
+.cel{position:relative;width:min(300px,78vw);aspect-ratio:300/624;border-radius:44px;border:9px solid var(--tinta);overflow:hidden;box-shadow:0 34px 70px rgba(10,31,26,.32);background:linear-gradient(#38905F,var(--bosque));color:#fff;text-align:center;padding:50px 14px 0;transition:background .6s}
+.av{display:grid;place-items:center;border-radius:50%;background:var(--ab);transition:background .6s}.av svg{width:62%;fill:var(--af);transition:fill .6s}.cel .av{width:88px;height:88px;margin:auto}.cel b{display:block;margin-top:14px;font-size:20px}.cel p{font-size:15px;line-height:1.35;margin:6px 6px 20px}.cel span{display:flex;align-items:center;justify-content:center;height:48px;margin-top:11px;border-radius:24px;background:#fff;color:var(--tinta);font-size:16px}
+.mail{width:100%;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(10,31,26,.2)}.mail header{padding:14px 24px;background:var(--tinta);color:var(--claro);font-weight:600}.mail .cu{padding:22px 24px 30px;min-height:120px}
+.fir{display:flex;align-items:center;gap:clamp(14px,3vw,26px);padding:0 24px 34px}.fir .av{flex:none;width:clamp(84px,24vw,130px);aspect-ratio:1}.fir div:last-child{border-left:3px solid var(--hoja);padding-left:clamp(14px,3vw,24px);font-size:16px;line-height:1.42}.fir b{color:var(--bosque)}
+.sel{display:flex;gap:14px;margin-top:26px}.sel button{width:60px;height:60px;border-radius:50%;padding:4px;border:3px solid transparent;transition:border-color .3s}.sel button[aria-pressed=true]{border-color:var(--tinta)}.sel .av{width:100%;height:100%}
+@media(min-width:900px){.dig{grid-template-columns:5fr 7fr;gap:70px}}
+</style>
+<section class="s" id="pantalla"><div class="w"><div class="cab"><h2>También firma los mails.</h2><p class="lead">Muchas veces, lo primero que alguien ve de Rocío es un mail o una foto de perfil. Para esos lugares está este sello redondo, que también va en su página de enlaces. Hay tres versiones, así siempre tiene una que se vea bien sobre el fondo que toque.</p></div>
+ <div class="dig" id="dig"><div class="cel" aria-hidden="true"><div class="av"><svg viewBox="0 0 285.79 250.75"><use href="#rg"/></svg></div><b>Rocío Goñi</b><p>Lic. en Biotecnología. Asesora/Consultora. Especialista en Cannabis. Profesora.</p><span>Linkedin</span><span>Whatsapp</span><span>Instagram</span></div>
+ <div style="width:100%"><div class="mail"><header>Mensaje nuevo</header><p class="cu" id="cu">&nbsp;</p><div class="fir"><div class="av"><svg viewBox="0 0 285.79 250.75" role="img" aria-label="Sello RG"><use href="#rg"/></svg></div><div><b>Rocío Goñi</b><br>Licenciada en Biotecnología<br>Asesora/Consultora<br>Profesora Universitaria<br>Especialista en Cannabis</div></div></div><div class="sel" id="sel" role="group" aria-label="Versión del sello"></div></div></div></div>
+ <div class="dos"><button class="fo" data-v="linktree"><img src="img/foto-linktree.webp" srcset="img/foto-linktree-m.webp 1100w,img/foto-linktree.webp 2400w" sizes="(min-width:760px) 52vw,110vw" width="2400" height="1564" alt="La página de enlaces en una tablet y un celular" loading="lazy"></button><button class="fo" data-v="firma"><img src="img/foto-firma.webp" srcset="img/foto-firma-m.webp 1100w,img/foto-firma.webp 2400w" sizes="(min-width:760px) 52vw,110vw" width="2400" height="1600" alt="La firma de email en una notebook y un celular" loading="lazy"></button></div>
+</section>
+
+
+<style>
+#fin{--b:var(--claro);--c:var(--tinta)}#fin .w{display:grid;gap:34px;justify-items:start}#fin svg{width:min(100%,620px);fill:currentColor}#fin h2{max-width:11em}
+
+</style>
+<section class="s" id="fin"><div class="w"><svg viewBox="0 -18 388 62" role="img" aria-label="Rocío Goñi"><use href="#no" x="0" y="-18" width="388" height="62"/></svg><h2>Las marcas también cumplen años.</h2><p class="lead">El logo de Rocío es el mismo de 2022: cambiaron los colores y el fondo, y no hizo falta empezar de cero. Eso le pido a una identidad, que pueda crecer con la persona que la usa.</p></div></section>
+</main>
+<div class="reina cierre" data-cierre="rocio-goni"></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const press=(l,e)=>l.forEach(b=>b.setAttribute('aria-pressed',b===e));
+/* bucle que solo corre mientras el bloque se ve */
+const loop=(el,f)=>{let on=false,id;const go=t=>{f(t/1000);if(on&&!calm)id=requestAnimationFrame(go)};new IntersectionObserver(e=>{const v=e.at(-1).isIntersecting;if(v&&!on){on=true;id=requestAnimationFrame(go)}else if(!v){on=false;cancelAnimationFrame(id)}}).observe(el)};
+/* demo: el bloque se mueve solo hasta que la persona lo toca */
+const demo=(el,f)=>{const s={off:calm};const z=el.closest('.s');['pointerdown','keydown'].forEach(e=>z.addEventListener(e,()=>s.off=true,{once:true}));loop(el,t=>{if(!s.off)f(t,s)});return s};
+const tween=(a,b,ms,f)=>{if(calm){f(b);return()=>{}}let t0,id;const go=t=>{t0??=t;const k=cl((t-t0)/ms);f(a+(b-a)*ease(k));if(k<1)id=requestAnimationFrame(go)};id=requestAnimationFrame(go);return()=>cancelAnimationFrame(id)};
+/* mancha: recorte circular con borde de líquido */
+const mancha=(el,x,y,r,s)=>{let p=[];for(let i=0;i<72;i++){const a=i/72*6.2832,q=r*(1+.055*Math.sin(a*3+s)+.035*Math.sin(a*7-s*1.7));p.push(`${(x+Math.cos(a)*q).toFixed(1)}px ${(y+Math.sin(a)*q).toFixed(1)}px`)}el.style.clipPath=`polygon(${p})`};
+
+{const m=$('#mm');$('#ham').onclick=()=>m.showModal();$('#mmx').onclick=()=>m.close();$$('a',m).forEach(a=>a.addEventListener('click',()=>m.close()))}
+{const v=$('#ver'),i=$('img',v);$$('.fo').forEach(b=>b.addEventListener('click',()=>{i.src=`img/foto-${b.dataset.v}.webp`;i.alt=$('img',b).alt;v.showModal()}));$('.x',v).onclick=()=>v.close();v.addEventListener('click',e=>{if(e.target===v)v.close()})}
+
+
+
+/* ===== logo: frasco que se llena ===== */
+{
+const o1=$('#o1'),o2=$('#o2'),r=$('#niv'),fra=$('#fra');let v=0,obj=62,am=1,lx;
+const ola=(y,a,f)=>{let d='M-10 270V'+y.toFixed(1);for(let x=-10;x<=300;x+=10)d+=`L${x} ${(y+Math.sin(x*.045+f)*a+Math.sin(x*.021-f*.7)*a*.7).toFixed(1)}`;return d+'V270Z'};
+const pinta=t=>{const y=256-v*2.62;o1.setAttribute('d',ola(y,3+am*5,t*2.2));o2.setAttribute('d',ola(y-5,3.4+am*6,-t*1.7+2))};
+const pon=n=>{obj=cl(n,0,100);r.value=obj;r.style.setProperty('--v',obj);am=Math.min(2.4,am+.7)};
+r.addEventListener('input',()=>pon(+r.value));
+fra.addEventListener('click',e=>{const b=fra.getBoundingClientRect();pon(100-(e.clientY-b.top)/b.height*100)});
+fra.addEventListener('pointermove',e=>{if(lx!==undefined)am=Math.min(2.4,am+Math.abs(e.clientX-lx)*.012);lx=e.clientX});
+let u=0;demo(fra,t=>{if(t-u>3.6){u=t;pon([88,34,100,58][Math.floor(t/3.6)%4])}});
+loop(fra,t=>{if(calm)v=obj;v+=(obj-v)*.035;am+=(.35-am)*.02;pinta(t)});if(calm){r.addEventListener('input',()=>{v=obj;pinta(0)});fra.addEventListener('click',()=>{v=obj;pinta(0)})}
+}
+
+/* ===== tarjeta: se despliega y después se da vuelta ===== */
+{
+const p=$('#pas'),car=$('#car'),mi=$('#mii'),m=$('#cm'),fr=$('#fr'),esc=$('#esc'),ds=$$('.mi',car);let v=0,obj=0,txt='';
+const T=['Media tarjeta.','Se abre, y la burbuja se completa.','Del otro lado, cómo encontrarla.'];
+const pinta=()=>{const a=cl(v/.45),g=cl((v-.55)/.45)*180;mi.style.transform=`rotateY(${(-180*(1-a)).toFixed(2)}deg) translateZ(.5px)`;m.style.opacity=cl((a-.72)/.28);m.style.visibility=g>90?'hidden':'';car.style.transform=`translateX(${(-25*(1-a)).toFixed(2)}%) rotateX(${(Math.sin(v*3.1416)*7).toFixed(2)}deg) rotateY(${(-g).toFixed(2)}deg)`;ds.forEach(d=>d.style.visibility=g>90?'hidden':'');const n=T[v<.12?0:v<.78?1:2];if(n!==txt)fr.textContent=txt=n};
+const pon=n=>{obj=cl(n);p.value=obj*1000};
+p.addEventListener('input',()=>pon(p.value/1000));
+let x0,v0;esc.addEventListener('pointerdown',e=>{x0=e.clientX;v0=obj;esc.classList.add('ag')});addEventListener('pointermove',e=>{if(x0!==undefined)pon(v0-(e.clientX-x0)/(esc.clientWidth*.9))});['pointerup','pointercancel'].forEach(k=>addEventListener(k,()=>{x0=undefined;esc.classList.remove('ag')}));
+let ini;demo(esc,t=>{ini??=t;const c=(t-ini)%11;pon(c<.8?0:c<3.4?ease((c-.8)/2.6)*.5:c<5?.5:c<7.2?.5+ease((c-5)/2.2)*.5:c<9?1:1-ease((c-9)/2))});
+if(calm)pon(.5);loop(esc,()=>{v+=(obj-v)*(calm?1:.13);pinta()});if(calm)p.addEventListener('input',()=>{v=obj;pinta()});
+}
+
+/* ===== color: cada muestra se derrama ===== */
+{
+const K=[['Tinta','#0A1F1A','#DDECD8','Va donde otra marca usaría negro. Es un verde tan oscuro que casi no se nota, pero se siente.'],['Bosque','#0D6653','#DDECD8','Es el color de la marca. Si algún día hay que elegir uno solo, que sea este.'],['Hoja','#63B76C','#0A1F1A','El más vivo de los cinco. Lo vas a ver en el borde de las burbujas y en los detalles chiquitos.'],['Brote','#CADFA7','#0A1F1A','Es la luz: aparece sobre las líneas y en los acentos, cuando el fondo es oscuro.'],['Claro','#DDECD8','#0D6653','Parece blanco, pero tiene una gotita de verde. Va en el monograma y en los fondos suaves.']];
+const cap=$('#cap'),co=$('#co'),tus=$('#tus'),cc=$('#cc');let cur=-1,stop,tm;
+tus.innerHTML=K.map(k=>`<button aria-label="${k[0]}" aria-pressed="false" style="--k:${k[1]}"></button>`).join('');const bs=$$('button',tus);
+const pon=(i,ya)=>{if(i===cur)return;cur=i;const[n,h,c,d]=K[i];press(bs,bs[i]);$('#cn').textContent=n;$('#cd').textContent=d;cc.textContent=h;co.style.color=c;
+ const l=document.createElement('div');l.style.background=h;const r=cap.getBoundingClientRect(),b=bs[i].getBoundingClientRect(),x=b.left+b.width/2-r.left,y=b.top+b.height*.4-r.top,R=Math.hypot(Math.max(x,r.width-x),Math.max(y,r.height-y))*1.14;
+ if(ya||calm){cap.replaceChildren(l);return}mancha(l,x,y,1,0);cap.append(l);tween(0,1,1500,k=>{mancha(l,x,y,R*k,k*6);if(k===1){l.style.clipPath='';while(cap.firstChild!==l&&cap.contains(l))cap.firstChild.remove()}})};
+bs.forEach((b,i)=>b.addEventListener('click',()=>pon(i)));pon(1,true);
+cc.addEventListener('click',async()=>{const h=K[cur][1];try{await navigator.clipboard.writeText(h);cc.textContent='Copiado'}catch{cc.textContent=h}clearTimeout(tm);tm=setTimeout(()=>cc.textContent=K[cur][1],1300)});
+let u;demo(tus,t=>{u??=t;if(t-u>3.8){u=t;pon((cur+1)%5)}});
+}
+
+/* ===== letra: la hoja se escribe ===== */
+{
+const f=new Date(),z=n=>String(n).padStart(2,'0');$('#d1').textContent=z(f.getDate());$('#d2').textContent=z(f.getMonth()+1);$('#d3').textContent=f.getFullYear();
+const a=$('#t1'),b=$('#t2'),A='Lo que dicen los datos',B='Hola, ¿cómo están? Les comparto los resultados de la primera etapa. Cualquier duda, me escriben y lo vemos juntos.\n\nSaludos,\nRocío';
+if(calm){a.value=A;b.value=B}else{let i0;const s=demo($('#pag'),(t,s)=>{i0??=t;const n=Math.floor((t-i0)*20);a.value=A.slice(0,n);b.value=B.slice(0,Math.max(0,n-A.length-6));if(n>A.length+B.length+8)s.off=true});$('#letra').addEventListener('pointerdown',()=>{if(!a.value||a.value.length<A.length)a.value=A;if(b.value.length<B.length&&B.startsWith(b.value))b.value=B},{once:true})}
+}
+
+/* ===== pantalla: tres sellos ===== */
+{
+const S=[['Sello en tinta','#0A1F1A','#DDECD8'],['Sello claro','#DDECD8','#0D6653'],['Sello en verdes','linear-gradient(200deg,#0D6653,#63B76C 62%,#CADFA7)','#fff']],d=$('#dig'),e=$('#sel'),cu=$('#cu');
+e.innerHTML=S.map(s=>`<button aria-label="${s[0]}" aria-pressed="false"><span class="av" style="--ab:${s[1]};--af:${s[2]}"><svg viewBox="0 0 285.79 250.75" aria-hidden="true"><use href="#rg"/></svg></span></button>`).join('');const bs=$$('button',e);let c=0,u,w;
+const pon=i=>{c=i;press(bs,bs[i]);d.style.setProperty('--ab',S[i][1]);d.style.setProperty('--af',S[i][2])};pon(0);bs.forEach((b,i)=>b.addEventListener('click',()=>pon(i)));
+const M='Les paso el informe y quedo atenta a sus comentarios.';if(calm)cu.textContent=M;else{let s0,fin=false;loop(cu,t=>{if(fin)return;s0??=t;const n=Math.floor((t-s0)*18);cu.textContent=M.slice(0,n)||'\u00a0';fin=n>M.length})}
+demo(e,t=>{u??=t;if(t-u>2.8){u=t;pon((c+1)%3)}});
+}
+
+/* ===== tubo de ensayo: índice y nivel ===== */
+{
+const L=[['idea','El proyecto','#DDECD8'],['logo','El logo','#63B76C'],['tarjeta','La tarjeta','#0D6653'],['color','Los colores','#CADFA7'],['letra','La letra','#DDECD8'],['pantalla','En pantalla','#CADFA7']],tu=$('#tubo'),ix=$('#idx'),cv=$('canvas',tu),c=cv.getContext('2d');
+ix.innerHTML=L.map(l=>`<a href="#${l[0]}" style="--k:${l[2]}">${l[1]}</a>`).join('');const as=$$('a',ix),ss=L.map(l=>$('#'+l[0]));let v=0,am=0,ly=scrollY,h=0;
+const abre=b=>{ix.hidden=!b;tu.setAttribute('aria-expanded',b)};tu.onclick=()=>abre(ix.hidden);as.forEach(a=>a.addEventListener('click',()=>abre(false)));addEventListener('keydown',e=>{if(e.key==='Escape'&&!ix.hidden){abre(false);tu.focus()}});addEventListener('pointerdown',e=>{if(!ix.hidden&&!e.target.closest('#idx,#tubo'))abre(false)});
+const lee=()=>{const y=scrollY,a=ss[0].offsetTop,b=$('#fin').offsetTop;h=cl((y-a+innerHeight*.5)/(b-a),0,1);const vis=y>innerHeight*.45&&y<$('.reina').offsetTop-innerHeight*.35;tu.classList.toggle('on',vis);if(!vis&&!ix.hidden)abre(false);let n=-1;ss.forEach((s,i)=>{if(s.offsetTop<y+innerHeight*.5)n=i});as.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));am=Math.min(5,am+Math.abs(y-ly)*.02);ly=y};
+addEventListener('scroll',lee,{passive:true});addEventListener('resize',lee);lee();
+const dib=t=>{const d=Math.min(devicePixelRatio||1,2),w=tu.clientWidth,H=tu.clientHeight;if(cv.width!==Math.round(w*d)||cv.height!==Math.round(H*d)){cv.width=Math.round(w*d);cv.height=Math.round(H*d)}c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,w,H);v+=(h-v)*(calm?1:.08);am*=.95;const y=H-8-v*(H-26);[['#63B76C',-4,1.7,2],['#0D6653',0,-2.1,0]].forEach(([k,o,s,f])=>{c.fillStyle=k;c.beginPath();c.moveTo(0,H);for(let x=0;x<=w;x+=3)c.lineTo(x,y+o+Math.sin(x*.16+t*s+f)*(1+am));c.lineTo(w,H);c.fill()})};
+if(calm){dib(0);addEventListener('scroll',()=>dib(0),{passive:true})}else{const go=t=>{if(tu.classList.contains('on')&&!document.hidden)dib(t/1000);requestAnimationFrame(go)};requestAnimationFrame(go)}
+}
+}
+</script>
+</body>
+</html>

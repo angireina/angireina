@@ -1,0 +1,68 @@
+:root {
+  /* Paleta general */
+  --c-night: #17152A;
+  --c-night-2: #1E1B33;
+  --c-purple: #4B2479;
+  --c-purple-glow: #6B3FA8;
+  --c-lilac: #A77BEA;
+  --c-lilac-soft: #C9B3F2;
+  --c-lime: #CDE343;
+  --c-lime-soft: #DDEB86;
+  --c-cream: #FBFBEA;
+  --c-ink: #1A1730;
+  --c-white: #FFFFFF;
+  --c-muted-dark: rgba(255, 255, 255, .72);
+  --c-muted-light: #5A5670;
+  --c-line-dark: rgba(255, 255, 255, .14);
+  --c-line-light: rgba(26, 23, 48, .18);
+
+  /* Paletas por proyecto */
+  --p-tochigo-bg: var(--c-cream);
+  --p-tochigo-ink: var(--c-ink);
+  --p-nam-bg: #F1E1D5;
+  --p-nam-ink: #4A221C;
+  --p-kaelum-bg: #1D1D21;
+  --p-kaelum-ink: #F2F0EA;
+  --p-mira-bg: #1B1930;
+  --p-mira-ink: #FFFFFF;
+  --p-puro-bg: var(--c-purple);
+  --p-puro-ink: #FFFFFF;
+
+  /* Tipografía */
+  --f-display: "Bricolage Grotesque", sans-serif;
+  --f-body: "Manrope", sans-serif;
+  --f-script: "Sacramento", cursive;
+  --fs-hero: clamp(3rem, 7vw, 5.5rem);
+  --fs-giant: clamp(6rem, 20vw, 16rem);
+  --fs-h2: clamp(2rem, 4.5vw, 3.25rem);
+  --fs-h3: clamp(1.4rem, 2.5vw, 1.9rem);
+  --fs-body: 0.95rem;
+  --fs-small: 0.8rem;
+  --fs-micro: 0.65rem;
+
+  /* Radios y sombras */
+  --r-sm: 12px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --r-xl: 36px;
+  --r-pill: 999px;
+  --sh-card: 0 20px 50px -20px rgba(23, 21, 42, .25);
+  --sh-float: 0 30px 80px -30px rgba(23, 21, 42, .45);
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: 16px;
+  --section-y: clamp(80px, 12vw, 140px);
+
+  /* Movimiento y vidrio */
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --dur: 600ms;
+  --glass-bg: rgba(255, 255, 255, .06);
+  --glass-blur: 18px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 24px;
+  }
+}

@@ -1,0 +1,197 @@
+/* Cierre de los manuales interactivos: siguiente proyecto con el color de su marca y contacto.
+   Repite el cierre del resto de la web sin cargar base.css, para no tocar el estilo de cada manual.
+   El contenido lo arma js/cierre.js. */
+
+.cierre {
+  --linea: rgba(255, 255, 255, .14);
+  --suave: cubic-bezier(.16, 1, .3, 1);
+
+  position: relative;
+  z-index: 10;
+  background: #4B2479;
+  color: #fff;
+  font: 400 16px/1.5 Manrope, system-ui, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.cierre *,
+.cierre *::before { box-sizing: border-box; }
+
+.cierre h2,
+.cierre h3,
+.cierre p { margin: 0; padding: 0; max-width: none; text-transform: none; }
+
+.cierre h2,
+.cierre h3 {
+  color: inherit;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: .95;
+}
+
+.cierre a { text-decoration: none; }
+.cierre :focus-visible { outline: 3px solid #CDE343; outline-offset: 4px; }
+
+.cierre__ancho {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+/* Siguiente proyecto, sobre el color de la marca que se está viendo */
+.cierre__proyectos {
+  padding-block: clamp(56px, 11vw, 160px) clamp(80px, 10vw, 140px);
+  background: var(--marca);
+}
+
+.cierre__proyectos > .cierre__ancho {
+  display: grid;
+  justify-items: center;
+  gap: clamp(32px, 8vw, 72px);
+}
+
+.cierre .project-next {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid var(--linea);
+  border-radius: 36px;
+  background-color: var(--next-bg);
+  color: var(--next-ink);
+  transition: transform 600ms var(--suave);
+}
+
+.cierre .project-next[data-theme="light"] { --linea: rgba(26, 23, 48, .18); }
+.cierre__antetitulo { font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.cierre .cierre__antetitulo { text-transform: uppercase; }
+.cierre .cierre__nombre { margin-block: 9px; font-size: 3.2rem; overflow-wrap: anywhere; }
+.cierre .cierre__rubro { margin-bottom: 6px; }
+.cierre__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.cierre__chips span {
+  padding: 4px 10px;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.cierre__flecha {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--next-ink);
+  color: var(--next-bg);
+}
+
+.cierre svg { flex: none; width: 14px; height: 14px; transition: transform 360ms var(--suave); }
+
+/* Contacto */
+.cierre__contacto { padding-block: 80px 24px; background: #4B2479; scroll-margin-top: 0; }
+.cierre__contacto > .cierre__ancho { display: grid; gap: 12px; }
+
+.cierre .cierre__firma {
+  justify-self: start;
+  margin-bottom: 4px;
+  color: #CDE343;
+  font: 400 2.6rem/1.1 Sacramento, cursive;
+  transform: rotate(-4deg);
+}
+
+.cierre__tarjeta {
+  padding: 16px;
+  border: 1px solid var(--linea);
+  border-radius: 36px;
+  background: rgba(255, 255, 255, .05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+
+.cierre__tarjeta h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.cierre__tarjeta h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.cierre .cierre__mensaje { margin-top: 10px; }
+.cierre__acciones { display: grid; gap: 8px; margin-top: 18px; }
+.cierre__redes { display: grid; gap: 12px; }
+
+.cierre__boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 12px 20px;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 360ms var(--suave);
+}
+
+.cierre__boton--lima { border-color: transparent; background: #CDE343; color: #1A1730; }
+.cierre__boton--volver { border-color: transparent; background: var(--volver-bg); color: var(--volver-ink); }
+.cierre .cierre__pie { padding: 40px 16px 0; color: rgba(255, 255, 255, .6); font-size: 12px; text-align: center; }
+
+@media (min-width: 641px) {
+  .cierre__ancho { padding-inline: 24px; }
+  .cierre .project-next { align-items: center; padding: 34px 40px; border-radius: 28px; }
+  .cierre .cierre__nombre { font-size: clamp(4rem, 7.6vw, 7.4rem); }
+  .cierre__flecha { width: 64px; height: 64px; }
+  .cierre .cierre__firma { margin-bottom: 0; font-size: clamp(3.4rem, 5.4vw, 5.2rem); }
+  .cierre__contacto > .cierre__ancho { gap: 14px; }
+  .cierre__tarjeta { padding: 34px; border-radius: 30px; }
+  .cierre__tarjeta h2 { font-size: clamp(2.8rem, 4vw, 3.9rem); }
+  .cierre__tarjeta h3 { font-size: clamp(2rem, 2.8vw, 2.6rem); }
+  .cierre__acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .cierre__redes { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; }
+  .cierre__boton { font-size: 14px; }
+  .cierre .cierre__pie { padding-top: 24px; }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .cierre .project-next:hover { transform: scale(1.01); }
+  .cierre .project-next:hover svg { transform: translateX(3px); }
+  .cierre__boton:hover { transform: translateY(-1px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cierre .project-next, .cierre__boton, .cierre svg { transition: none; }
+}
+
+.cierre__pie img { display: inline-block; width: 56px; height: auto; margin-left: 2px; vertical-align: -2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(*) { animation-duration: 300ms; }
+}
+
+html:has(dialog:modal) { overflow: hidden; }
+@media (pointer: coarse) {
+  #ham, #mmx { min-width: 44px; min-height: 44px; }
+}
+
+/* La tarjeta cubre la ventana y se disuelve sobre la página nueva. */
+.page-transition, html.is-arriving::after {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  pointer-events: none;
+  transform-origin: top left;
+  background: var(--page-transition-color, var(--arrive-color));
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.is-arriving::after {
+    content: "";
+    animation: reina-arrival 560ms cubic-bezier(.35,0,.2,1) forwards;
+  }
+}
+@keyframes reina-arrival {
+  0%, 8% { opacity: 1; }
+  100% { opacity: 0; }
+}

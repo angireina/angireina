@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gragea | Branding, piezas impresas y redes · Angi Reina</title>
+<meta name="description" content="Proyecto conceptual de branding para Gragea, una marca de brunch y pastelería. Conocé a Gea, la mascota que aparece en vasos, bolsas y uniformes.">
+  <link rel="icon" href="../../img/reina-icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Gragea | Branding, piezas impresas y redes · Angi Reina">
+  <meta property="og:description" content="Proyecto conceptual de branding para Gragea, una marca de brunch y pastelería. Conocé a Gea, la mascota que aparece en vasos, bolsas y uniformes.">
+  <meta property="og:image" content="https://angireina.com/img/reina-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reina, Branding y Social Media">
+  <script>
+    // Continuar el color de la tarjeta desde el primer fotograma.
+    try {
+      const key = "reina:page-transition";
+      const entry = JSON.parse(sessionStorage.getItem(key));
+      sessionStorage.removeItem(key);
+      if (entry?.url === location.href && Date.now() - entry.time < 10000 &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.style.setProperty("--arrive-color", entry.color);
+        document.documentElement.classList.add("is-arriving");
+      }
+    } catch {}
+  </script>
+<style>.cierre {
+--linea: rgba(255, 255, 255, .14);
+--suave: cubic-bezier(.16, 1, .3, 1);position: relative;
+z-index: 10;
+background: #4B2479;
+color: #fff;
+font: 400 16px/1.5 Manrope, system-ui, sans-serif;
+letter-spacing: normal;
+text-transform: none;
+}.cierre *,
+.cierre *::before { box-sizing: border-box; }.cierre h2,
+.cierre h3,
+.cierre p { margin: 0; padding: 0; max-width: none; text-transform: none; }.cierre h2,
+.cierre h3 {
+color: inherit;
+font-family: "Bricolage Grotesque", sans-serif;
+font-weight: 800;
+letter-spacing: -.045em;
+line-height: .95;
+}.cierre a { text-decoration: none; }
+.cierre :focus-visible { outline: 3px solid #CDE343; outline-offset: 4px; }.cierre__ancho {
+max-width: 1200px;
+margin-inline: auto;
+padding-inline: 16px;
+}.cierre__proyectos {
+padding-block: clamp(56px, 11vw, 160px) clamp(80px, 10vw, 140px);
+background: var(--marca);
+}.cierre__proyectos > .cierre__ancho {
+display: grid;
+justify-items: center;
+gap: clamp(32px, 8vw, 72px);
+}.cierre .project-next {
+display: grid;
+grid-template-columns: minmax(0, 1fr) auto;
+align-items: end;
+gap: 10px;
+width: 100%;
+padding: 20px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background-color: var(--next-bg);
+color: var(--next-ink);
+transition: transform 600ms var(--suave);
+}.cierre .project-next[data-theme="light"] { --linea: rgba(26, 23, 48, .18); }
+.cierre__antetitulo { font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.cierre .cierre__antetitulo { text-transform: uppercase; }
+.cierre .cierre__nombre { margin-block: 9px; font-size: 3.2rem; overflow-wrap: anywhere; }
+.cierre .cierre__rubro { margin-bottom: 6px; }
+.cierre__chips { display: flex; flex-wrap: wrap; gap: 6px; }.cierre__chips span {
+padding: 4px 10px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+font-size: 13px;
+line-height: 1.3;
+}.cierre__flecha {
+display: grid;
+place-items: center;
+width: 44px;
+height: 44px;
+border-radius: 50%;
+background: var(--next-ink);
+color: var(--next-bg);
+}.cierre svg { flex: none; width: 14px; height: 14px; transition: transform 360ms var(--suave); }.cierre__contacto { padding-block: 80px 24px; background: #4B2479; scroll-margin-top: 0; }
+.cierre__contacto > .cierre__ancho { display: grid; gap: 12px; }.cierre .cierre__firma {
+justify-self: start;
+margin-bottom: 4px;
+color: #CDE343;
+font: 400 2.6rem/1.1 Sacramento, cursive;
+transform: rotate(-4deg);
+}.cierre__tarjeta {
+padding: 16px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background: rgba(255, 255, 255, .05);
+box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}.cierre__tarjeta h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.cierre__tarjeta h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.cierre .cierre__mensaje { margin-top: 10px; }
+.cierre__acciones { display: grid; gap: 8px; margin-top: 18px; }
+.cierre__redes { display: grid; gap: 12px; }.cierre__boton {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+min-height: 46px;
+padding: 12px 20px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+color: #fff;
+font-size: 13px;
+font-weight: 700;
+transition: transform 360ms var(--suave);
+}.cierre__boton--lima { border-color: transparent; background: #CDE343; color: #1A1730; }
+.cierre__boton--volver { border-color: transparent; background: var(--volver-bg); color: var(--volver-ink); }
+.cierre .cierre__pie { padding: 40px 16px 0; color: rgba(255, 255, 255, .6); font-size: 12px; text-align: center; }@media (min-width: 641px) {
+.cierre__ancho { padding-inline: 24px; }
+.cierre .project-next { align-items: center; padding: 34px 40px; border-radius: 28px; }
+.cierre .cierre__nombre { font-size: clamp(4rem, 7.6vw, 7.4rem); }
+.cierre__flecha { width: 64px; height: 64px; }
+.cierre .cierre__firma { margin-bottom: 0; font-size: clamp(3.4rem, 5.4vw, 5.2rem); }
+.cierre__contacto > .cierre__ancho { gap: 14px; }
+.cierre__tarjeta { padding: 34px; border-radius: 30px; }
+.cierre__tarjeta h2 { font-size: clamp(2.8rem, 4vw, 3.9rem); }
+.cierre__tarjeta h3 { font-size: clamp(2rem, 2.8vw, 2.6rem); }
+.cierre__acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.cierre__redes { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; }
+.cierre__boton { font-size: 14px; }
+.cierre .cierre__pie { padding-top: 24px; }
+}@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+.cierre .project-next:hover { transform: scale(1.01); }
+.cierre .project-next:hover svg { transform: translateX(3px); }
+.cierre__boton:hover { transform: translateY(-1px); }
+}@media (prefers-reduced-motion: reduce) {
+.cierre .project-next, .cierre__boton, .cierre svg { transition: none; }
+}.cierre__pie img { display: inline-block; width: 56px; height: auto; margin-left: 2px; vertical-align: -2px; }@media (prefers-reduced-motion: no-preference) {
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: 300ms; }
+}html:has(dialog:modal) { overflow: hidden; }
+@media (pointer: coarse) {
+#ham, #mmx { min-width: 44px; min-height: 44px; }
+}.page-transition, html.is-arriving::after {
+position: fixed;
+inset: 0;
+z-index: 10000;
+pointer-events: none;
+transform-origin: top left;
+background: var(--page-transition-color, var(--arrive-color));
+}
+@media (prefers-reduced-motion: no-preference) {
+html.is-arriving::after {
+content: "";
+animation: reina-arrival 560ms cubic-bezier(.35,0,.2,1) forwards;
+}
+}
+@keyframes reina-arrival {
+0%, 8% { opacity: 1; }
+100% { opacity: 0; }
+}</style>
+<script defer src="../../js/rutas.js"></script>
+<script defer src="../../js/data.js"></script>
+<script defer src="../../js/cierre.js"></script>
+<script defer src="../../js/animations.js"></script>
+<link rel="preload" as="image" href="img/logo.svg" type="image/svg+xml" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="img/m1.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/m3.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/m4.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/m5.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/m8.webp" type="image/webp" fetchpriority="high">
+
+<style>@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwDVXplDs.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwA1Xp.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJnecmNE.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJfecg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<style>
+@font-face{font-family:Chillax;src:url(fonts/chillax-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Chillax;src:url(fonts/chillax-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--masa:#F6E6D5;--mos:#DFB342;--fru:#CF6381;--cho:#563025;--papel:#FFFCF7;
+--violeta:#3D2178;--lavanda:#BFA8F7;--pear:#D6E84F;--dark:#1C1230;--ivory:#FBF8F1;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--masa);color:var(--cho);font:400 clamp(17px,1.2vw,18px)/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%;height:auto}
+h2,h3,.c{font-family:Chillax,system-ui,sans-serif;font-weight:600;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2.7rem,7vw,5.8rem)}h3{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid var(--cho);outline-offset:4px}
+section{position:relative;padding:clamp(84px,10vw,150px) 0}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.lead{max-width:33em;margin-top:18px;font-size:clamp(1.08rem,1.4vw,1.25rem)}
+/* borde de sobre de papel entre secciones */
+.z::before{content:"";position:absolute;z-index:3;left:0;right:0;top:-17px;height:18px;background:inherit;-webkit-mask:conic-gradient(from 135deg at 50% 0,#000 90deg,transparent 0) 50% 0/36px 18px;mask:conic-gradient(from 135deg at 50% 0,#000 90deg,transparent 0) 50% 0/36px 18px}
+.lg{display:block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;aspect-ratio:1125.7/343.75;--m:url(img/logo.svg)}.lg.s{--m:url(img/logo-solo.svg)}
+.seg{display:inline-flex;flex:none;gap:4px;padding:5px;border-radius:99px;background:var(--papel);box-shadow:4px 5px 0 var(--cho);border:3px solid var(--cho)}
+.seg button{white-space:nowrap;min-height:46px;padding:8px 20px;border-radius:99px;font:600 18px/1.2 Chillax,sans-serif;transition:background .25s,color .25s}.seg button[aria-pressed=true]{background:var(--cho);color:var(--papel)}
+.glo{position:relative;display:inline-block;padding:11px 20px 13px;border:4px solid var(--cho);border-radius:26px;background:var(--papel);color:var(--cho);font:600 clamp(1.15rem,2vw,1.6rem)/1.1 Chillax,sans-serif;box-shadow:4px 5px 0 var(--cho)}
+.glo::after{content:"";position:absolute;left:var(--q,34px);top:calc(100% - 3px);width:20px;height:17px;background:var(--papel);border:4px solid var(--cho);border-width:0 4px 4px 0;border-radius:0 0 6px 0;transform:skewX(32deg)}
+.skip{position:fixed;left:16px;top:-80px;z-index:60;padding:12px 20px;border-radius:99px;background:var(--papel)}.skip:focus{top:16px}
+.pop{animation:pop .45s cubic-bezier(.3,1.7,.5,1)}@keyframes pop{from{scale:.6}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+  <link rel="canonical" href="https://angireina.com/proyectos/gragea/">
+  <meta property="og:url" content="https://angireina.com/proyectos/gragea/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Angi Reina">
+  <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://angireina.com/#sitio","url":"https://angireina.com/","name":"Angi Reina","publisher":{"@id":"https://angireina.com/#angi"}},{"@type":"Person","@id":"https://angireina.com/#angi","name":"Angi Reina","alternateName":["reinabyangi","Reina by Angi"],"url":"https://angireina.com/sobre-mi/","image":"https://angireina.com/img/cv/angi.webp","jobTitle":"Diseñadora gráfica y community manager","description":"Diseñadora gráfica y community manager venezolana que vive en Villa Gobernador Gálvez, Argentina.","address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","nationality":{"@type":"Country","name":"Venezuela"},"knowsLanguage":["es","en"],"sameAs":["https://www.instagram.com/reinabyangi/"],"knowsAbout":["Diseño gráfico","Branding","Identidad visual","Rediseño de logo","Packaging","Gestión de redes sociales","Community management","Edición de videos","Contenido con inteligencia artificial","Tiendanube"]},{"@type":"ProfessionalService","@id":"https://angireina.com/#reina","name":"Reina · Angi Reina","url":"https://angireina.com/","description":"Servicio freelance de Angi Reina: branding, identidad visual y contenido para redes para PyMEs locales e internacionales.","image":"https://angireina.com/img/reina-compartir.png","logo":"https://angireina.com/img/logos/reina.svg","founder":{"@id":"https://angireina.com/#angi"},"address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","sameAs":["https://www.instagram.com/reinabyangi/"],"areaServed":["Villa Gobernador Gálvez","Rosario","Santa Fe","Argentina","Chile","Italia","Estados Unidos"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding e identidad visual","description":"Logo, colores, tipografías y aplicaciones para tu marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social media y community management","description":"Contenido para redes y community management, alineado a la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Edición de videos","description":"Edición de videos para redes, con la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tiendas online en Tiendanube","description":"Armado de tienda online en Tiendanube con la imagen de la marca.","provider":{"@id":"https://angireina.com/#reina"}}}]}},{"@type":"WebPage","url":"https://angireina.com/proyectos/gragea/","name":"Gragea | Branding, piezas impresas y redes · Angi Reina","description":"Proyecto conceptual de branding para Gragea, una marca de brunch y pastelería. Conocé a Gea, la mascota que aparece en vasos, bolsas y uniformes.","inLanguage":"es-AR","isPartOf":{"@id":"https://angireina.com/#sitio"},"mainEntity":{"@type":"CreativeWork","name":"Gragea","description":"Gragea es una marca conceptual de brunch & bakery: el detalle que alegra la mesa. Tiene un logo de letras propias, colores de pastelería y a Gea, una nutria con delantal que aparece en vasos, bolsas y uniformes. Las imágenes son mockups; las ilustraciones se hicieron con ayuda de inteligencia artificial.","creator":{"@id":"https://angireina.com/#angi"},"genre":"Proyecto conceptual","about":"Branding, piezas impresas y redes","image":"https://angireina.com/img/inicio/gragea-800.webp"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://angireina.com/"},{"@type":"ListItem","position":2,"name":"Proyectos","item":"https://angireina.com/proyectos/"},{"@type":"ListItem","position":3,"name":"Gragea","item":"https://angireina.com/proyectos/gragea/"}]}]}</script>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;z-index:30;top:14px;left:50%;translate:-50% 0;width:min(1200px,100% - 32px);height:64px;padding:0 10px 0 22px;display:flex;align-items:center;justify-content:space-between;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(28,18,48,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ivory);font:600 16px Poppins,sans-serif}
+.nav img{width:96px}.nav ul{display:none;gap:4px}.nav ul a,.mm a{color:inherit;text-decoration:none}.nav ul a{display:block;padding:11px 17px;border-radius:99px}.nav ul a:hover,.nav ul a[aria-current]{background:rgba(255,255,255,.16)}
+.ham{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--pear);color:var(--dark)}.ham svg{width:20px}
+@media(min-width:700px){.nav ul{display:flex}.ham{display:none}}
+.mm{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:14px 16px;border:0;background:rgba(28,18,48,.96);color:var(--ivory)}.mm header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px 9px 22px}.mm img{width:96px}.mm ul{display:grid;gap:10px;margin-top:20px}.mm li a{display:block;padding:18px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);font:800 26px "Bricolage Grotesque",sans-serif}
+
+.nav a:focus-visible,.nav button:focus-visible{outline-color:var(--pear)}
+.tj{width:max-content;position:fixed;z-index:29;left:50%;translate:-50% 0;bottom:max(12px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;padding:8px 16px 8px 10px;border-radius:16px;background:var(--papel);border:3px solid var(--cho);box-shadow:4px 5px 0 var(--cho);opacity:0;pointer-events:none;visibility:hidden;transition:opacity .3s}
+.tj.on{opacity:1;pointer-events:auto;visibility:visible}.tj>img{width:48px;margin-block:-14px -4px}.tj>span{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+.tj i{width:20px;height:20px;border-radius:50%;border:2px dashed var(--cho)}.tj i.on{border:0;background:var(--fru) url(img/g12.svg) center/92% no-repeat}.tj i.ya{outline:3px solid var(--mos);outline-offset:1px}
+.card{width:min(640px,100% - 28px);margin:auto;padding:0;border:0;border-radius:24px;background:var(--masa);color:var(--cho);overflow:visible;box-shadow:8px 10px 0 var(--fru)}.card::backdrop,.ver::backdrop{background:rgba(50,24,18,.78)}
+.card>div{padding:clamp(22px,5vw,40px)}.card h3{font-size:clamp(1.9rem,6vw,2.8rem)}.card .x,.ver .x{position:absolute;right:12px;top:12px;width:46px;height:46px;border-radius:50%;background:var(--cho);color:var(--papel);display:grid;place-items:center}.x svg{width:20px}
+.sel{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 8px;margin-top:22px}.sel a{display:grid;justify-items:center;gap:6px;color:inherit;text-decoration:none;font:600 clamp(14px,3.6vw,17px)/1.15 Chillax,sans-serif;text-align:center}
+.sel b{display:grid;place-items:center;width:clamp(56px,16vw,92px);aspect-ratio:1;border-radius:50%;border:3px dashed var(--cho);font:600 1.6rem Chillax,sans-serif}.sel a.on b{font-size:0;border:3px solid var(--cho);background:var(--fru) url(img/g12.svg) center/84% no-repeat;rotate:var(--r,-6deg)}
+.pie-t{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-top:22px;font-weight:600}.pie-t .lg{width:110px}
+</style>
+<a class="skip" href="#idea">Ir al manual</a>
+<nav class="nav" aria-label="Navegación principal"><a href="../../" aria-label="Reina, inicio"><img src="../../img/logos/reina.svg" alt="" width="96" height="31"></a><ul><li><a href="../../proyectos/" aria-current="page">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul><button class="ham" id="ham" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></nav>
+<dialog class="mm" id="mm" aria-label="Menú"><header><img src="../../img/logos/reina.svg" alt="Reina" width="96" height="31"><button class="ham" id="mmx" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><ul><li><a href="../../proyectos/">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul></dialog>
+
+<button class="tj" id="tj" aria-label="Abrir la tarjeta con las secciones"><img src="img/g10.svg" alt="" width="48" height="30"><span id="mini"></span></button>
+<dialog class="card" id="card" aria-label="Secciones del manual"><div><h3>juntá 7 sellos</h3><p>y el octavo café lo invita Gea.</p><nav class="sel" id="sel" aria-label="Manual de Gragea"></nav><div class="pie-t"><span>@gragea.brunch</span><span class="lg"></span></div></div><button class="x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></dialog>
+<dialog class="ver" id="ver" aria-label="Pieza de cerca"><img alt=""><button class="x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></dialog>
+<style>.ver{margin:auto;padding:0;border:0;background:none;max-width:calc(100% - 24px);max-height:calc(100% - 24px);overflow:visible}.ver img{max-width:100%;max-height:calc(100dvh - 40px);border-radius:20px}</style>
+
+<style>
+.hero{padding:0;height:100svh;min-height:620px;max-height:1100px;background:var(--fru);color:var(--masa);overflow:hidden;isolation:isolate}
+.hero .logo{position:absolute;z-index:1;left:50%;translate:-50% 0;top:clamp(96px,14svh,140px);width:min(82vw,44svh)}
+.ml{position:absolute;z-index:3;left:var(--x);top:var(--y);width:var(--s);touch-action:none;cursor:grab;border-radius:40%;filter:drop-shadow(7px 9px 0 rgba(86,48,37,.38));transition:left .55s cubic-bezier(.3,.8,.3,1),top .55s cubic-bezier(.3,.8,.3,1),scale .4s,opacity .3s}
+.ml img{width:100%;rotate:var(--r);pointer-events:none;user-select:none;-webkit-user-drag:none}.ml.drag{transition:none;cursor:grabbing;scale:1.08;z-index:6}.ml.no{opacity:0;scale:0;pointer-events:none}
+.gea{position:absolute;z-index:2;left:50%;translate:-50% 0;bottom:clamp(128px,19svh,180px);width:min(66vw,36svh);aspect-ratio:1.1}.gea img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;opacity:0}.gea img.on{opacity:1}
+.gea.mm1{animation:mast .28s 5 alternate ease-in-out}@keyframes mast{to{transform:scale(1.04,.96)}}.gea{transform-origin:50% 100%}
+.hero .glo{position:absolute;z-index:4;right:46%;bottom:97%;white-space:nowrap;--q:calc(100% - 62px)}
+.pie{position:absolute;z-index:5;inset:auto 0 0;padding:70px 0 46px;background:linear-gradient(transparent,rgba(58,28,22,.9) 62%);color:var(--papel);pointer-events:none}.pie .w{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;font:600 14px/1.3 Poppins,sans-serif;background:var(--pear);color:var(--dark)}
+.pie h1{margin:10px 0 0;font:800 clamp(3.2rem,9vw,7rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em}.pie p{margin-top:8px;font:600 15px/1.4 Poppins,sans-serif}
+.ir{pointer-events:auto;flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(28,18,48,.35);color:var(--ivory)}.ir svg{width:20px}
+@media(max-width:899px) and (max-height:720px){.pie{padding:40px 0 34px}.pie h1{font-size:2.7rem}.hero .logo{top:88px;width:min(66vw,40svh)}.gea{bottom:118px}}
+@media(min-width:900px){.hero .logo{left:max(24px,calc((100vw - 1200px)/2));translate:0 0;top:22%;width:min(46vw,600px)}.gea{left:auto;translate:0 0;right:max(5vw,calc((100vw - 1240px)/2));bottom:8%;width:min(38vw,64svh)}.hero .glo{right:70%;bottom:92%}.pie{padding-bottom:60px}.pie h1{font-size:clamp(4rem,7vw,6.4rem)}}
+</style>
+<main>
+<section class="hero" data-transition-cover="gragea" id="inicio">
+ <span class="lg logo" role="img" aria-label="Gragea, brunch y bakery"></span>
+ <div id="mls"></div>
+ <div class="gea" id="gea"><img class="on" fetchpriority="high" src="img/g22.svg" alt="Gea, la nutria de Gragea, esperando una medialuna"><img src="img/g05.svg" alt=""><img src="img/g20.svg" alt=""><img src="img/g21.svg" alt=""><p class="glo" id="dice" aria-live="polite">¿es para mí?</p></div>
+ <div class="pie"><div class="w"><div><span class="tag">Marca conceptual</span><h1>Gragea</h1><p>Brunch &amp; bakery · Branding, piezas impresas y redes</p></div><a class="ir" href="#idea" aria-label="Bajar al proyecto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a></div></div>
+</section>
+
+<style>
+.s-idea{background:var(--masa);transition:background .5s}.s-idea .g{display:grid;gap:36px;align-items:center;margin-top:clamp(30px,5vw,60px)}
+.rage{display:flex;justify-content:center;font:700 clamp(4rem,19vw,13rem)/1 Chillax,sans-serif;letter-spacing:-.03em}.rage span{display:inline-block;transition:max-width .5s cubic-bezier(.3,1.3,.5,1),opacity .35s,transform .5s cubic-bezier(.3,1.6,.5,1),color .4s;max-width:1em}
+.antes .rage .o{max-width:0;opacity:0;transform:scale(.2)}.antes .rage span:not(.o){color:var(--fru);animation:tiemb .16s infinite alternate}@keyframes tiemb{from{transform:translate(-1px,1px) rotate(-1.4deg)}to{transform:translate(1px,-1px) rotate(1.4deg)}}
+.cara{display:grid;justify-items:center;gap:26px}.cara .im{position:relative;width:min(70vw,330px);aspect-ratio:1.1}.cara .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .2s,scale .45s cubic-bezier(.3,1.7,.5,1)}.cara .im .b,.antes .cara .im .a{opacity:0;scale:.8}.antes .cara .im .b{opacity:1;scale:1}
+@media(min-width:900px){.s-idea .g{grid-template-columns:1.25fr 1fr}}
+/* comanda de inicio */
+.com{position:relative;display:grid;gap:44px;margin-bottom:clamp(90px,12vw,170px)}
+.riel{position:absolute;z-index:2;left:0;right:0;top:0;height:24px;border-radius:99px;background:var(--cho);box-shadow:0 6px 0 rgba(86,48,37,.25)}
+.hoja{position:relative;width:min(100% - 12px,600px);margin:8px auto 0;padding:46px clamp(20px,5vw,42px) 50px;rotate:-1.4deg;transform-origin:50% 0;background:var(--papel);--z:conic-gradient(from -45deg at 50% 100%,#000 90deg,transparent 0) 50% 100%/26px 13px repeat-x,linear-gradient(#000 0 0) 0 0/100% calc(100% - 12.5px) no-repeat;-webkit-mask:var(--z);mask:var(--z)}
+.papel-s{filter:drop-shadow(8px 10px 0 rgba(86,48,37,.24))}
+.hoja header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:16px;border-bottom:3px dashed rgba(86,48,37,.4)}.hoja header .lg{width:clamp(128px,38%,180px)}.hoja header b{padding:7px 16px 9px;border:3px solid var(--fru);border-radius:12px;color:#A83A5A;font:600 clamp(1.05rem,3vw,1.3rem)/1 Chillax,sans-serif;rotate:4deg}
+.hoja h2{font-size:clamp(1.35rem,3.4vw,1.7rem)}.hoja .it{padding:18px 0;border-bottom:3px dashed rgba(86,48,37,.4)}.hoja .it:last-child{border:0;padding-bottom:0}.hoja .it p{margin-top:6px;font-size:clamp(1.08rem,1.5vw,1.2rem);line-height:1.5}
+.hoja h2{display:flex;align-items:center;gap:10px}.hoja h2 svg{flex:none;width:26px;color:var(--fru)}
+.pide{display:grid;justify-items:center;gap:22px;text-align:center}.pide .stic{display:grid;place-items:center;width:min(62vw,250px);aspect-ratio:1;border-radius:50%;background:var(--fru);border:9px solid var(--papel);box-shadow:6px 8px 0 rgba(86,48,37,.3);rotate:-5deg}.pide img{width:80%;margin-left:6%}.pide .c{font-size:clamp(1.9rem,4.4vw,3.2rem);max-width:11em}
+.wa{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:12px 30px 14px;border-radius:99px;background:var(--cho);color:var(--papel);font:600 clamp(1.1rem,2vw,1.3rem)/1.15 Chillax,sans-serif;text-decoration:none;box-shadow:5px 6px 0 var(--fru);transition:translate .2s,box-shadow .2s}.wa:hover{translate:2px 3px;box-shadow:3px 3px 0 var(--fru)}
+.com.entra .papel-s{animation:cuelga 1.1s cubic-bezier(.3,.8,.4,1)}@keyframes cuelga{0%{transform:translateY(-34px) rotate(-4deg)}45%{transform:rotate(2.4deg)}72%{transform:rotate(-1.2deg)}}.papel-s{transform-origin:50% 0}
+.com.entra h2 svg{animation:pop .4s calc(.6s + var(--n)*.25s) cubic-bezier(.3,1.7,.5,1) backwards}
+@media(min-width:900px){.com{grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}.pide{padding-top:60px}.pide .stic{width:290px}}
+</style>
+<section class="s-idea z antes" id="idea"><div class="w">
+ <div class="com" id="com"><div class="riel" aria-hidden="true"></div>
+  <div class="papel-s"><div class="hoja"><header><span class="lg" role="img" aria-label="Gragea, brunch y bakery"></span><b aria-hidden="true">¡marche!</b></header>
+   <div class="it"><h2><svg style="--n:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 13 5 6L20 5"/></svg>Te presento a Gragea</h2><p>Un brunch &amp; bakery para desayunar, merendar y volver al otro día. No lo busques en el mapa: es una marca conceptual, la inventé de cero.</p></div>
+   <div class="it"><h2><svg style="--n:1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 13 5 6L20 5"/></svg>Lo que hice</h2><p>Todo, desde el nombre hasta los uniformes: logo, colores, menú, vasos, bolsas y redes. Y a Gea, la nutria. Me encantan las nutrias, así que tenía que haber una.</p></div>
+   <div class="it"><h2><svg style="--n:2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 13 5 6L20 5"/></svg>Lo que quería mostrar</h2><p>Que una marca puede estar en el vaso, en la pared y en tu celular, y sentirse siempre la misma.</p></div></div></div>
+  <div class="pide"><span class="stic"><img src="img/g11.svg" alt="Gea con un pedido para llevar"></span><p class="c">¿Tenés un café o una panadería?</p><a class="wa" href="https://wa.me/5493417836449?text=Hola%20Angi%2C%20vi%20Gragea%20y%20tengo%20un%20caf%C3%A9%20o%20panader%C3%ADa.">Escribime por WhatsApp</a></div>
+ </div>
+ <h2>El detalle que alegra la mesa.</h2>
+ <div class="g"><p class="rage" aria-label="Gragea"><span class="o">G</span><span>r</span><span>a</span><span>g</span><span>e</span><span class="o">a</span></p>
+ <div class="cara"><div class="im"><img class="a" src="img/g01.svg" alt="Gea contenta con su gragea" loading="lazy"><img class="b" src="img/g19.svg" alt="Gea con cara de sueño y un café" loading="lazy"></div><div class="seg" id="cafe"><button aria-pressed="true">antes del café</button><button aria-pressed="false">después</button></div></div></div>
+ <p class="lead" style="margin:36px auto 0;text-align:center">¿Viste ese malhumor de antes del café? Está escondido en el nombre: <b>rage</b>. Se arregla con algo chiquito y dulce, como una gragea.</p>
+</div></section>
+
+<style>
+.s-logo{background:var(--mos)}
+.mesa1{position:relative;height:clamp(300px,42vw,500px);margin-top:clamp(28px,4vw,50px);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.dough{position:absolute;inset:0;margin:auto;width:calc(34% + 60%*var(--p,1));height:calc(56% + 30%*var(--p,1));background:var(--masa);border:5px solid var(--cho);border-radius:calc(50% - 38%*var(--p,1))/calc(50% - 32%*var(--p,1));box-shadow:9px 11px 0 rgba(86,48,37,.85)}
+.mesa1 .lg{position:absolute;inset:0;margin:auto;width:min(62%,600px);opacity:var(--o,1);scale:calc(.72 + .28*var(--p,1));color:var(--cho)}
+.palo{position:absolute;top:0;bottom:0;left:var(--l,50%);translate:-50% 0;width:clamp(48px,6vw,74px);pointer-events:none}.palo::before,.palo i{content:"";position:absolute;border:5px solid var(--cho);left:0;right:0}
+.palo::before{inset:0 30%;background:var(--fru);border-radius:20px}.palo i{inset:13% 0;border-radius:14px;background:repeating-linear-gradient(0deg,#fffcf7 0 100%);box-shadow:inset -11px 0 0 #e7cfb6,7px 8px 0 rgba(86,48,37,.4)}
+.mesa1 input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}.mesa1:focus-within{outline:3px solid var(--cho);border-radius:20px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:clamp(30px,5vw,60px)}.vs div{display:grid;place-items:center;aspect-ratio:4/3;border-radius:22px;padding:14%;background:var(--b);color:var(--i)}.vs .lg{width:100%}
+.dos{display:grid;gap:18px;margin-top:26px}@media(min-width:900px){.vs{grid-template-columns:repeat(4,1fr)}.dos{grid-template-columns:1fr 1fr;gap:50px}}
+</style>
+<section class="s-logo z" id="logo"><div class="w">
+ <h2>Hecho con las manos en la masa.</h2>
+ <p class="lead">Quería un logo que diera ganas de tocarlo. Por eso las letras son anchas y blanditas, como recién amasadas. Y mirá la g del medio: baja y le hace lugar a «brunch» de un lado y a «bakery» del otro.</p>
+ <div class="mesa1" id="masa"><div class="dough"></div><span class="lg" role="img" aria-label="Logo de Gragea"></span><div class="palo"><i></i></div><input type="range" min="0" max="100" value="50" aria-label="Pasar el palo de amasar"></div>
+ <div class="vs"><div style="--b:var(--fru);--i:var(--masa)"><span class="lg"></span></div><div style="--b:var(--masa);--i:var(--cho)"><span class="lg"></span></div><div style="--b:var(--cho);--i:var(--masa)"><span class="lg s"></span></div><div style="--b:var(--papel);--i:var(--fru)"><span class="lg s"></span></div></div>
+ <div class="dos"><p><b>Con «brunch &amp; bakery»</b>, para presentarse: en la fachada, los vasos, las bolsas y la gorra. Así, quien pasa por primera vez ya sabe qué va a encontrar.</p><p><b>Solo el nombre</b>, cuando ya hay confianza o queda poco espacio: en la remera, el delantal y las redes. Se lee bien aunque sea chiquito.</p></div>
+</div></section>
+
+<style>
+.s-color{background:var(--papel)}.s-color .g{display:grid;gap:34px;margin-top:clamp(30px,5vw,60px);align-items:center}
+.torta{width:min(100%,520px);margin:clamp(40px,14vw,70px) auto 0;padding-bottom:30px;position:relative}.torta::after{content:"";position:absolute;left:-2%;right:-2%;bottom:0;height:30px;border:5px solid var(--cho);border-radius:8px 8px 40px 40px;background:var(--papel)}
+.torta button{position:relative;display:block;width:86%;margin:0 auto -5px;height:var(--h);background:var(--c);border:5px solid var(--cho);border-radius:14px;color:var(--t);text-align:left;padding:0 22px;font:600 clamp(1.2rem,3vw,1.7rem) Chillax,sans-serif;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.torta button[aria-pressed=true]{transform:translateX(7%);z-index:2}.torta button:first-child{border-radius:34px 34px 14px 14px}
+.torta .gota{position:absolute;top:calc(100% - 2px);width:30px;border:5px solid var(--cho);border-top:0;border-radius:0 0 20px 20px;background:var(--cho);z-index:3}
+.torta .gt{position:absolute;right:16%;bottom:calc(100% - 12px);width:34%;z-index:0}
+.torta.demo button{animation:capa 5.6s ease-in-out infinite;animation-delay:calc(var(--n)*.5s)}@keyframes capa{0%,16%,100%{translate:0}7%{translate:3.5% 0}}
+.dato h3{font-size:clamp(2.6rem,7vw,4.6rem)}.dato p{margin-top:12px;min-height:5em;max-width:30em}.hex{min-height:52px;padding:8px 24px;border-radius:99px;background:var(--b);color:var(--i);border:3px solid var(--cho);font:800 1.1rem Manrope,sans-serif;font-variant-numeric:tabular-nums;box-shadow:4px 5px 0 var(--cho)}
+@media(min-width:900px){.s-color .g{grid-template-columns:1.1fr 1fr;gap:80px}}
+</style>
+<section class="s-color z" id="color"><div class="w"><h2>Cuatro colores, una sola torta.</h2><p class="lead">Los colores salieron de la vitrina: masa, frutilla, mostaza y chocolate. Y como en toda buena torta, importa cuánto va de cada uno. La capa más alta es la que más se usa.</p>
+ <div class="g"><div class="torta" id="torta"></div><div class="dato"><h3 id="cn"></h3><p id="cd" aria-live="polite"></p><button class="hex" id="hex"></button></div></div></div></section>
+
+<style>
+.s-letra{background:var(--fru)}.s-letra h2{color:var(--papel)}
+.atril{position:relative;width:min(100%,760px);margin:clamp(30px,5vw,60px) auto 0;padding:clamp(26px,5vw,56px) clamp(22px,5vw,56px) clamp(34px,5vw,60px);background:#43241B;color:var(--masa);border:clamp(10px,1.8vw,18px) solid var(--mos);border-radius:26px;outline:5px solid var(--cho);box-shadow:12px 14px 0 5px rgba(86,48,37,.55);min-height:clamp(430px,48vw,540px)}
+.atril textarea{display:block;width:100%;background:none;border:0;padding:0;margin:0;resize:none;overflow:hidden}.atril textarea:focus{outline:0;box-shadow:0 4px 0 var(--mos)}
+#t1{font:600 clamp(2.9rem,9vw,6rem)/1.02 Chillax,sans-serif;color:var(--masa);letter-spacing:-.015em}#t2{margin-top:20px;font:400 clamp(1.12rem,2vw,1.4rem)/1.5 Manrope,sans-serif;color:#F3D48A}
+.atril .gt{position:absolute;right:-3%;bottom:-6%;width:clamp(120px,26%,190px);transition:rotate .3s}.atril small{display:block;margin-bottom:8px;font:600 1rem Manrope,sans-serif;color:#E9A9BB}.atril .b2{margin-top:clamp(22px,4vw,40px);padding-right:clamp(90px,26%,190px)}
+.fr{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:44px}.fr button{min-height:48px;padding:9px 20px;border-radius:99px;background:var(--papel);border:3px solid var(--cho);box-shadow:3px 4px 0 var(--cho);font:600 1.05rem Chillax,sans-serif}
+.pap{margin:34px auto 0;max-width:760px;display:grid;gap:14px;color:var(--cho);background:var(--masa);border-radius:22px;padding:24px 28px}@media(min-width:700px){.pap{grid-template-columns:1fr 1fr;gap:34px}}
+</style>
+<section class="s-letra z" id="letra"><div class="w"><h2>Dos letras con las que da gusto charlar.</h2>
+ <div class="atril" id="atril"><small>Chillax</small><textarea id="t1" rows="1" maxlength="38" spellcheck="false" aria-label="Escribí un título en Chillax">¿uno más?</textarea><div class="b2"><small>Manrope</small><textarea id="t2" rows="2" maxlength="120" spellcheck="false" aria-label="Escribí un texto en Manrope">Abierto todos los días, de 8 a 20. Café de especialidad y horno propio.</textarea></div><img class="gt" src="img/g09.svg" alt="" loading="lazy"></div>
+ <div class="fr" id="fr"></div>
+ <div class="pap"><p><b class="c">Chillax</b> es la que te saluda en la puerta. Redonda y simpática, va en títulos, frases y nombres de platos. Cuando leés «¿uno más?», es ella la que habla.</p><p><b>Manrope</b> es la que te explica la carta con paciencia. Clara y fácil de leer, va en precios, ingredientes y horarios. No necesita llamar la atención, porque de eso ya se ocupa la otra.</p></div>
+</div></section>
+
+<style>
+.s-gea{background:var(--mos)}.pega{display:grid;gap:22px;margin-top:clamp(28px,4vw,50px)}
+.bol{position:relative;height:min(112vw,560px);width:min(84vw,430px);margin:58px auto 0;background:var(--fru);border:5px solid var(--cho);border-radius:8px;box-shadow:11px 13px 0 rgba(86,48,37,.8);touch-action:pan-y}
+.bol::before{content:"";position:absolute;left:30%;right:30%;bottom:100%;height:58px;border:9px solid var(--cho);border-bottom:0;border-radius:60px 60px 0 0}.bol::after{content:"";position:absolute;inset:0 0 auto;height:26px;background:rgba(86,48,37,.16);border-bottom:3px solid rgba(86,48,37,.35)}
+.bol .lg{position:absolute;left:14%;top:11%;width:72%;color:var(--masa)}.stk{position:absolute;left:var(--x);top:var(--y);width:var(--s,40%);translate:-50% -50%;rotate:var(--r);touch-action:none;cursor:grab;filter:drop-shadow(3px 4px 0 rgba(86,48,37,.35))}.stk img{width:100%;pointer-events:none;-webkit-user-drag:none}.stk.drag{cursor:grabbing;scale:1.1;z-index:9}
+.pl{display:grid;grid-template-rows:repeat(2,1fr);grid-auto-flow:column;grid-auto-columns:clamp(104px,29vw,138px);gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:6px 20px 16px;margin-inline:-20px;scrollbar-color:var(--cho) transparent}
+.pl button{scroll-snap-align:start;scroll-margin-left:20px;aspect-ratio:1;border-radius:20px;background:var(--papel);display:grid;place-items:center;padding:11px;transition:scale .3s cubic-bezier(.3,1.7,.5,1),background .3s}.pl button:hover{scale:1.05}.pl button.on{background:#EFCF7E}.pl img{width:100%;height:100%;object-fit:contain}
+.pl .d{animation:desp 1s ease-in-out}@keyframes desp{40%{rotate:-10deg;scale:1.12;translate:0 -7px}}
+.quien{min-height:7.4em}.quien p{margin-top:8px;max-width:30em}
+@media(min-width:900px){.pega{grid-template-columns:430px minmax(0,1fr);gap:26px 80px;align-items:center}.bol{grid-row:1/3;margin-top:50px}.pl{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(6,1fr);overflow:visible;margin:0;padding:0}.quien{align-self:end}}
+</style>
+<section class="s-gea z" id="gea-s"><div class="w"><h2>Gea guarda lo más rico.</h2><p class="lead">¿Sabías que las nutrias guardan su piedrita favorita? Gea guarda una gragea. Tiene hambre, sueño y opinión sobre todo, igual que nosotros. Por eso tiene tantas poses: siempre hay una para lo que la marca necesita decir.</p>
+ <div class="pega"><div class="bol" id="bol"><span class="lg"></span></div><div class="quien"><h3 id="gn"></h3><p id="gd" aria-live="polite"></p></div><div class="pl" id="pl"></div></div>
+</div></section>
+
+<style>
+.s-mesa{background:var(--cho);color:var(--masa)}.brun{display:grid;gap:22px;margin-top:clamp(28px,4vw,46px)}
+.tab{position:relative;aspect-ratio:1/1.12;border-radius:36px;background:var(--fru);box-shadow:0 0 0 7px var(--masa),0 0 0 12px #3c1f17,14px 18px 0 9px rgba(30,12,8,.5);margin:12px;overflow:hidden}
+.tab .ind{position:absolute;left:12%;top:17%;right:12%;bottom:17%;border-radius:22px;background:var(--mos);rotate:-4deg;border:4px dashed rgba(86,48,37,.4)}
+.tab .gt{position:absolute;right:5%;bottom:-3px;width:36%;z-index:30;pointer-events:none;transition:translate .5s cubic-bezier(.3,1.5,.5,1)}
+.pla{position:absolute;left:var(--x);top:var(--y);width:var(--s);translate:-50% -50%;rotate:var(--r);touch-action:none;cursor:grab;filter:drop-shadow(5px 7px 0 rgba(86,48,37,.45));animation:cae .5s cubic-bezier(.3,1.5,.5,1)}@keyframes cae{from{scale:1.7;opacity:0}}
+.pla.drag{cursor:grabbing;scale:1.08;z-index:20}.pla.fue{transition:scale .35s,opacity .35s;scale:.1;opacity:0}.pla svg{width:100%;display:block;pointer-events:none}
+.car{display:flex;gap:10px;overflow-x:auto;padding:4px 20px 14px;margin-inline:-20px;scrollbar-color:var(--mos) transparent}.car button{flex:none;width:118px;padding:10px 8px 12px;border-radius:20px;background:var(--masa);color:var(--cho);text-align:center;line-height:1.2;transition:background .25s,scale .3s cubic-bezier(.3,1.7,.5,1)}.car button:active{scale:.94}.car button.on{background:var(--mos)}
+.car svg{width:74px;margin:auto;display:block}.car b{display:block;margin-top:6px;font:600 1rem/1.1 Chillax,sans-serif;min-height:2.2em;display:grid;place-items:center}.car span{font-weight:600;font-size:.95rem;font-variant-numeric:tabular-nums}
+.tot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px}.tot p{font:600 clamp(1.3rem,3vw,1.9rem)/1.15 Chillax,sans-serif}.tot button{min-height:48px;padding:8px 22px;border-radius:99px;border:3px solid var(--masa);font:600 1.05rem Chillax,sans-serif}
+.pared{display:grid;gap:26px;align-items:center;margin-top:clamp(56px,8vw,110px)}.pared button{display:block;width:min(100%,430px);margin:auto;rotate:-2deg;border-radius:6px;box-shadow:0 0 0 12px #C8955A,14px 18px 0 12px rgba(30,12,8,.5);transition:rotate .5s cubic-bezier(.3,1.7,.5,1)}.pared button:hover{rotate:0deg}.pared img{border-radius:4px;width:100%}
+@media(min-width:900px){.brun{grid-template-columns:1.15fr 1fr;gap:20px 56px}.tab{aspect-ratio:1/.98;grid-row:1/3}.car{flex-wrap:wrap;overflow:visible;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);align-self:end}.car button{width:auto}.tot{align-self:start}.pared{grid-template-columns:1fr 1.1fr;gap:80px}}
+</style>
+<section class="s-mesa z" id="mesa"><div class="w"><h2>Tu mesa, como la quieras.</h2><p class="lead">Sentate, que hay de todo: café, fresquito, salado y dulce. Armá la mesa a tu gusto y cuidá el plato, porque Gea está mirando.</p>
+ <div class="brun"><div class="tab" id="tab"><div class="ind"></div><img class="gt" src="img/g10.svg" alt="Gea asomada al borde de la mesa" loading="lazy"></div><div class="car" id="car"></div><div class="tot"><p id="tot" aria-live="polite"></p><button id="lim">levantar la mesa</button></div></div>
+ <div class="pared"><button data-ver="menu" aria-label="Ver el menú de cerca"><img src="img/menu.webp" alt="Menú de Gragea: café, fresquito, salado y dulce" width="1240" height="1754" loading="lazy"></button><div><h3 style="font-size:clamp(2rem,4.4vw,3.6rem)">La carta va colgada en la pared.</h3><p class="lead">Elegir qué comer tiene que ser la parte fácil. Por eso cada grupo tiene su espacio y los precios se encuentran de un vistazo. ¿Y si algo no está en la vitrina? Ya sabés quién se lo comió.</p></div></div>
+</div></section>
+
+<style>
+.s-loc{background:var(--masa)}.fac{display:grid;gap:26px;align-items:center;margin-top:0}
+.fot{position:relative;border-radius:28px;overflow:hidden;box-shadow:10px 12px 0 var(--fru)}.fot>img{width:100%;aspect-ratio:1086/1448;object-fit:cover;transition:filter .7s}.fac.cer .fot>img:first-child{filter:brightness(.34) saturate(.65)}
+.fot .cart{position:absolute;left:74.6%;top:52.4%;width:clamp(84px,25%,132px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--mos);color:var(--cho);border:4px solid var(--cho);font:600 clamp(1.05rem,2.2vw,1.5rem)/1 Chillax,sans-serif;box-shadow:4px 5px 0 rgba(50,24,18,.7);transform-origin:50% -40%}.fac.demo .cart{animation:cuel 3.4s ease-in-out infinite}@keyframes cuel{0%,45%,100%{rotate:0deg}10%{rotate:9deg}20%{rotate:-7deg}30%{rotate:4deg}}
+.fac.cer .cart{background:var(--fru);color:var(--papel)}.fot .duer{position:absolute;left:8%;bottom:9%;width:46%!important;aspect-ratio:auto!important;opacity:0;translate:0 30px;transition:opacity .5s,translate .5s}.fac.cer .duer{opacity:1;translate:0 0}
+.don{display:flex;flex-direction:column;align-items:flex-start;gap:24px;margin-top:clamp(70px,10vw,130px)}.vol{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px;perspective:1600px}
+.vol button{border-radius:22px;overflow:hidden;transition:transform .3s ease-in}.vol button.gi{transform:rotateY(90deg)}.vol img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}
+.tres{position:relative;margin-top:clamp(56px,8vw,110px);display:grid;gap:28px;align-items:center}.va{position:relative;border-radius:28px;overflow:hidden}.va img{width:100%;aspect-ratio:1086/1130;object-fit:cover;object-position:50% 70%}.va>button{position:absolute;bottom:18%;height:58%;width:28%;border-radius:20px}.va .glo{position:absolute;left:var(--gx);top:4%;white-space:nowrap;translate:var(--tx,0) 0}
+@media(min-width:900px){.fac{grid-template-columns:1fr 1fr;gap:80px}.vol{grid-template-columns:repeat(4,1fr)}.don{flex-direction:row;align-items:center;justify-content:space-between}.tres{grid-template-columns:1.2fr 1fr;gap:70px}}
+</style>
+<section class="s-loc z" id="local"><div class="w">
+ <div class="fac" id="fac"><div class="fot"><img src="img/fachada.webp" alt="Fachada de Gragea al atardecer, con toldo frutilla y mesas en la vereda" width="1086" height="1448" loading="lazy"><img class="duer" src="img/g08.svg" alt="" loading="lazy"><button class="cart" id="sign" aria-pressed="true">abierto</button></div><div><h2>Se reconoce desde la esquina.</h2><p class="lead">El toldo frutilla te llama de lejos, el cartel te dice dónde estás y Gea te espera asomada en el vidrio. Quería que entrar se sintiera como caer en lo de una amiga.</p></div></div>
+ <div class="don"><h2>¿Para acá o para llevar?</h2><div class="seg" id="paq"><button aria-pressed="true">para acá</button><button aria-pressed="false">para llevar</button></div></div>
+ <p class="lead">Hay quien se queda a charlar y quien sale corriendo con el café en la mano. Pensé en los dos: el menú y la tarjeta de sellos te acompañan en la mesa, y los vasos y las bolsas se van de paseo con vos.</p>
+ <div class="vol" id="vol"></div>
+ <div class="tres"><div class="va" id="va"><img src="img/vasos.webp" alt="Tres vasos de Gragea: chico crema, mediano mostaza y grande frutilla" loading="lazy"><p class="glo" id="vg"></p></div><div><h3 style="font-size:clamp(2rem,4.4vw,3.6rem)">Cada tamaño tiene su humor.</h3><p class="lead">En el chico, Gea se asoma. En el mediano todavía no se despertó. En el grande ya no entra. Juntos cuentan una historia, y cada uno por su cuenta lleva la marca a pasear por el barrio.</p></div></div>
+</div></section>
+
+<style>
+.s-eq{background:var(--fru)}.s-eq h2{color:var(--papel)}.nota{max-width:36em;margin-top:24px;padding:20px 26px;border-radius:20px;background:var(--masa);font-size:clamp(1.08rem,1.4vw,1.25rem)}.eq{display:grid;gap:26px;margin-top:clamp(26px,4vw,46px);justify-items:center}
+.rem{width:min(100%,520px);perspective:1400px;touch-action:pan-y}.rem div{position:relative;aspect-ratio:1200/1160;transform-style:preserve-3d;transform:rotateY(var(--g,0deg));transition:transform .8s cubic-bezier(.4,1.25,.5,1)}.rem img{position:absolute;inset:0;width:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden}.rem .at{transform:rotateY(180deg)}
+.panu{background:var(--mos);border-radius:36px;padding:26px 14px;width:100%;display:grid;justify-items:center;gap:14px;border:5px solid var(--cho);box-shadow:9px 11px 0 var(--cho)}.panu .s-t{max-width:26em;text-align:center;min-height:5em;font-weight:600}
+.fe{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}.fe button{border-radius:22px;overflow:hidden}.fe button:first-child{grid-column:1/3}.fe img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}.fe button:first-child img{aspect-ratio:1/1.05;object-position:50% 30%}.fe img.pop{animation:pop .4s}
+@media(min-width:900px){.eq{grid-template-columns:1fr 1fr;gap:36px}.panu{align-content:center}}
+</style>
+<section class="s-eq z" id="equipo"><div class="w"><h2>El uniforme también atiende.</h2><p class="nota">Antes de probar el café, ya conociste a alguien del equipo. Por eso la ropa también cuenta quién es Gragea. La remera es la misma para todos, y lo que cambia es la espalda.</p>
+ <div class="eq"><div class="panu"><div class="seg" id="rol"><button aria-pressed="true">cocina</button><button aria-pressed="false">salón</button></div><button class="rem" id="rem" aria-label="Dar vuelta la remera"><div><img src="img/remera-frente.webp" alt="Frente de la remera, con el logo chico" loading="lazy"><img class="at" src="img/remera-cocina.webp" alt="Espalda de la remera" loading="lazy"></div></button><p class="s-t" id="rt" aria-live="polite"></p></div><div class="fe" id="fe"></div></div>
+</div></section>
+
+<style>
+.s-red{background:var(--papel);overflow:hidden}.ban{margin-top:clamp(28px,4vw,50px);padding:clamp(10px,2vw,22px);border-radius:26px;background:linear-gradient(160deg,#c9c4bf,#8f8882 45%,#bdb7b1);box-shadow:inset 0 0 0 3px #706963,0 14px 0 -4px #6a625c,9px 24px 0 -2px rgba(86,48,37,.3);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,1.2vw,14px)}
+.ban button{position:relative;border-radius:10px;overflow:hidden;background:var(--masa)}.ban img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:opacity .9s,filter 1.4s;transition-delay:calc(var(--n)*.16s)}.ban.crudo img{opacity:.12;filter:sepia(1) brightness(1.4)}.ban button:hover{outline:4px solid var(--mos)}
+.sem{display:grid;grid-auto-flow:column;grid-auto-columns:min(66vw,262px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:clamp(36px,6vw,70px) -20px 0;padding:14px 20px 24px;scrollbar-color:var(--fru) transparent}
+.st{scroll-snap-align:center;position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:var(--b);color:var(--i);container-type:inline-size;display:flex;flex-direction:column;align-items:center;text-align:center;padding:9% 7%}
+.st header{width:100%;display:flex;justify-content:space-between;align-items:center;margin-bottom:7cqw}.st header b{padding:1.4cqw 4cqw;border-radius:99px;background:var(--p);color:var(--q);font:800 max(13px,4.4cqw)/1.3 Manrope}.st .lg{width:26cqw}.st .f{width:86cqw;aspect-ratio:1/1.05;object-fit:cover;border:1.6cqw solid var(--papel);border-radius:5cqw;rotate:-4deg;box-shadow:1.4cqw 1.8cqw 0 rgba(50,24,18,.6)}
+.st h3{font-size:15.6cqw;line-height:1}.st h3 em{font-style:normal;color:var(--e)}.st .gt{position:absolute;width:36cqw}.st p{font-size:max(14px,5.6cqw);line-height:1.35;margin-top:3cqw;font-weight:600}
+.vota{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:2.4cqw;margin-top:auto;margin-bottom:10cqw;padding:3cqw;border-radius:6cqw;background:var(--papel)}.vota button{position:relative;overflow:hidden;min-height:44px;border-radius:99px;background:var(--masa);color:var(--cho);font:600 6cqw Chillax,sans-serif}.vota button.si{background:var(--mos)}
+.fin{margin-top:clamp(60px,9vw,120px);display:grid;gap:26px;justify-items:center;text-align:center}.fin img{width:min(100%,520px)}.fin .sl{display:flex;gap:7px}.fin .sl i{width:clamp(32px,8.6vw,54px);aspect-ratio:1;border-radius:50%;background:var(--fru) url(img/g12.svg) center/86% no-repeat;border:3px solid var(--cho)}.fin .sl i:last-child{background-color:var(--mos);scale:1.2;margin-left:8px}
+.cred{font-size:15px;opacity:.85}
+@media(min-width:900px){.redg{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}.redg .ban{margin:0}.sem{grid-auto-flow:initial;grid-template-columns:repeat(4,1fr);overflow:visible;margin-inline:0;padding-inline:0}}
+</style>
+<section class="s-red z" id="redes"><div class="w"><div class="redg"><div><h2>El feed sale en bandeja.</h2><p class="lead">Un posteo de color con Gea, una foto que da hambre, y vuelta a empezar. El perfil se ve ordenado, y siempre hay algo rico para guardar o mandarle a esa persona con la que querés ir.</p></div><div class="ban" id="ban"></div></div>
+ <div class="sem" id="sem" tabindex="0" role="group" aria-label="Historias de la semana">
+  <div class="st" style="--b:var(--mos);--i:var(--cho);--p:var(--cho);--q:var(--mos);--e:#8E2C48"><header><b>Lunes</b><span class="lg s"></span></header><img class="f" src="img/espresso.webp" alt="" loading="lazy"><h3 style="margin-top:9cqw">Café + <em>algo dulce</em></h3><p>¿con medialuna? siempre.</p><img class="gt" src="img/g05.svg" alt="" style="right:2cqw;top:98cqw"></div>
+  <div class="st" style="--b:var(--fru);--i:var(--papel);--p:var(--papel);--q:var(--cho)"><header><b>Miércoles</b><span class="lg s"></span></header><h3 style="margin-top:6cqw">¿Dulce o salado?</h3><img src="img/g20.svg" alt="Gea mira de reojo su medialuna" style="width:62cqw;margin-top:9cqw" loading="lazy"><div class="vota" id="vota"><button>dulce</button><button>salado</button></div></div>
+  <div class="st" style="--b:#2f1710;--i:var(--papel);--p:var(--mos);--q:var(--cho);--e:#F0C65B;background:linear-gradient(transparent 40%,rgba(58,26,18,.95) 72%),url(img/horno.webp) center/cover"><header><b>Jueves</b><span class="lg s"></span></header><h3 style="margin-top:auto">Detrás <em>del horno</em></h3><p style="margin-bottom:8cqw">antes de abrir, ya huele a manteca.</p></div>
+  <div class="st" style="--b:var(--cho);--i:var(--masa);--p:var(--mos);--q:var(--cho);--e:var(--mos)"><header><b>Viernes</b><span class="lg s"></span></header><h3>Reservá <em>tu mesa.</em></h3><img class="f" src="img/post1.webp" alt="" style="margin-top:10cqw;rotate:3deg" loading="lazy"><p style="margin-top:12cqw">sábado y domingo se llena: mejor avisá.</p><img class="gt" src="img/g07.svg" alt="" style="left:1cqw;top:108cqw"></div>
+ </div>
+ <div class="fin" id="fin"><div class="sl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h2>El octavo café lo invita Gea.</h2><p class="lead" style="margin-top:0">Gracias por recorrer Gragea hasta acá. Juntaste todos los sellos, y eso en esta casa se festeja.</p><img src="img/g18.svg" alt="Gea brinda con una amiga" loading="lazy"><p class="cred">Ilustraciones y fotos hechas con ayuda de IA.</p></div>
+</div></section>
+
+</main>
+<div class="reina cierre" data-cierre="gragea"></div>
+
+<script>
+{
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,press=(bs,b)=>bs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+const im=(n,a='')=>`<img src="img/${n}.webp" alt="${a}" loading="lazy">`;
+/* demo: corre mientras el bloque está a la vista y nadie lo tocó */
+const watch=(el,go,stop)=>{el=typeof el==='string'?$(el):el;if(quieto)return;let on=0,done=0;const io=new IntersectionObserver(es=>{const v=es[es.length-1].isIntersecting;if(done)return;if(v&&!on){on=1;go()}else if(!v&&on){on=0;stop()}},{threshold:.3});io.observe(el);const end=e=>{if(e.isTrusted&&!done){done=1;if(on)stop();on=0;io.disconnect()}};el.addEventListener('pointerdown',end);el.addEventListener('keydown',e=>{if(e.key!=='Tab')end(e)})};
+const demoCls=s=>watch(s,()=>$(s).classList.add('demo'),()=>$(s).classList.remove('demo'));
+/* arrastrar: mueve --x/--y en % del contenedor; un toque sin mover llama a tap */
+const drag=(b,box,{tap,drop})=>{let s=null;b.addEventListener('pointerdown',e=>{const r=box.getBoundingClientRect(),q=b.getBoundingClientRect(),c=getComputedStyle(b);s={r,x:e.clientX,y:e.clientY,l:parseFloat(c.left),t:parseFloat(c.top),m:0};b.setPointerCapture(e.pointerId)});
+b.addEventListener('pointermove',e=>{if(!s)return;const dx=e.clientX-s.x,dy=e.clientY-s.y;if(!s.m&&Math.hypot(dx,dy)<6)return;s.m=1;b.classList.add('drag');b.style.setProperty('--x',Math.max(0,Math.min(97,(s.l+dx)/s.r.width*100))+'%');b.style.setProperty('--y',Math.max(0,Math.min(97,(s.t+dy)/s.r.height*100))+'%')});
+const up=e=>{if(!s)return;const m=s.m;s=null;b.classList.remove('drag');if(m){b.dataset.m=1;setTimeout(()=>delete b.dataset.m,40);drop&&drop(b)}};b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);b.addEventListener('click',()=>{if(!b.dataset.m)tap(b)})};
+const toca=(a,b)=>{const p=a.getBoundingClientRect(),q=b.getBoundingClientRect(),x=p.left+p.width/2,y=p.top+p.height/2;return x>q.left&&x<q.right&&y>q.top-20&&y<q.bottom};
+
+/* portada: darle medialunas a Gea */
+{const box=$('.hero'),gea=$('#gea'),im4=$$('img',gea),dice=$('#dice'),wide=matchMedia('(min-width:900px)');
+const A=[['3%','28%','26vw',-10,1],['70%','31%','26vw',12,4],['-7%','56%','28vw',20,3],['78%','52%','27vw',-14,5],['38%','28%','22vw',6,8]],B=[['50%','40%','12vw',-10,1],['82%','12%','12vw',14,4],['40%','56%','14vw',18,3],['88%','47%','12vw',-10,5],['4%','53%','12vw',8,2]];
+let t;const cara=(i,s)=>{im4.forEach((x,k)=>x.classList.toggle('on',k===i));if(dice.textContent!==s){dice.textContent=s;dice.classList.remove('pop');void dice.offsetWidth;dice.classList.add('pop')}};
+const sirve=()=>{const L=wide.matches?B:A;$$('.ml').forEach((b,i)=>{const[x,y,s,r]=L[i];b.style.cssText=`--x:${x};--y:${y};--s:min(${s},${wide.matches?'190px':'17svh'});--r:${r}deg`;b.classList.remove('no');b.tabIndex=0})};
+$('#mls').innerHTML=A.map(a=>`<button class="ml" aria-label="Darle una medialuna a Gea"><img src="img/m${a[4]}.webp" srcset="img/m${a[4]}-200.webp 200w, img/m${a[4]}.webp ${[0,393,0,296,414,381,0,0,393][a[4]]}w" sizes="min(28vw,190px)" alt="" draggable="false"></button>`).join('');sirve();wide.addEventListener('change',sirve);
+const F=['¿uno más?','mmm, otra.','no comparto.','es mía.','no quedan.'];
+const come=b=>{if(b.classList.contains('no'))return;const r=box.getBoundingClientRect(),g=gea.getBoundingClientRect(),q=b.getBoundingClientRect();b.style.setProperty('--x',(g.left-r.left+g.width*.5-q.width/2)+'px');b.style.setProperty('--y',(g.top-r.top+g.height*.42-q.height/2)+'px');clearTimeout(t);
+setTimeout(()=>{b.classList.add('no');b.tabIndex=-1;const n=$$('.ml.no').length;cara(1,'ñam');gea.classList.remove('mm1');void gea.offsetWidth;gea.classList.add('mm1');t=setTimeout(()=>{const f=F[n-1];cara(n===5?3:n>=3?2:0,f);t=setTimeout(()=>{if(n===5){sirve();cara(0,'recién horneadas')}},2600)},1500)},520)};
+$$('.ml').forEach(b=>drag(b,box,{tap:come,drop:b=>{if(toca(b,gea))come(b)}}));let iv;
+watch(box,()=>{iv=setInterval(()=>{const b=$('.ml:not(.no)');if(b)come(b)},4600)},()=>clearInterval(iv))}
+
+/* comanda: cae y se tilda una sola vez */
+{const c=$('#com');if(!quieto){const io3=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){c.classList.add('entra');io3.disconnect()}},{threshold:.2});io3.observe(c)}}
+
+/* antes y después del café */
+{const s=$('#idea'),b=$$('#cafe button'),go=i=>{press(b,b[i]);s.classList.toggle('antes',!i)};b.forEach((x,i)=>x.onclick=()=>go(i));let iv,k=0;watch('#idea .g',()=>{iv=setInterval(()=>go(++k%2),2600)},()=>clearInterval(iv));if(quieto)go(1)}
+
+/* amasar el logo */
+{const m=$('#masa'),r=$('input',m);let p=0,l=50,raf=0,last=null;const put=(nl)=>{nl=Math.max(8,Math.min(92,nl));p=Math.min(1,p+Math.abs(nl-l)/230);l=nl;m.style.setProperty('--l',l+'%');m.style.setProperty('--p',p.toFixed(3));m.style.setProperty('--o',Math.max(0,(p-.3)/.7).toFixed(3))};
+const pos=e=>{const q=m.getBoundingClientRect();return(e.clientX-q.left)/q.width*100};
+if(quieto){p=1;put(92)}else{put(50);p=0;put(50)}
+m.addEventListener('pointerdown',e=>{last=1;if(p>=1)p=0;m.setPointerCapture(e.pointerId);put(pos(e))});m.addEventListener('pointermove',e=>{if(last)put(pos(e))});['pointerup','pointercancel'].forEach(k=>m.addEventListener(k,()=>last=null));
+r.addEventListener('input',()=>put(+r.value));
+watch(m,()=>{const s=performance.now();const f=n=>{const u=((n-s)%8200)/1000;if(u<.05)p=0;put(u<4.2?50+42*Math.sin(u*1.5*Math.PI/1.05):92);raf=requestAnimationFrame(f)};p=0;raf=requestAnimationFrame(f)},()=>cancelAnimationFrame(raf))}
+
+/* torta de colores */
+{const C=[['Chocolate','#563025','#FFFCF7','58px','La cobertura que une todo. Lo vas a ver en los textos, las tapas y los delantales, porque se lee fácil y combina con el resto.'],['Frutilla','#CF6381','#FFFCF7','104px','El color del antojo. Está en el toldo, en la bolsa grande y en los posteos que tienen que llamar la atención.'],['Mostaza','#DFB342','#563025','80px','El toque de sol. Va de a poquito, para que los ojos vayan directo a lo importante. Si todo brillara, no se destacaría nada.'],['Masa','#F6E6D5','#563025','150px','La base de la receta. Está en el papel, las remeras, el menú y hasta en Gea. Es cálida y deja lucir a los demás.']],t=$('#torta');
+t.innerHTML='<img class="gt" src="img/g06.svg" alt="">'+C.map((c,i)=>`<button style="--c:${c[1]};--t:${c[2]};--h:${c[3]};--n:${i}">${c[0]}${i?'':'<i class="gota" style="left:14%;height:34px"></i><i class="gota" style="left:38%;height:52px"></i><i class="gota" style="left:70%;height:28px"></i>'}</button>`).join('');
+const bs=$$('button',t),h=$('#hex');let c;const go=i=>{c=C[i];press(bs,bs[i]);$('#cn').textContent=c[0];$('#cd').textContent=c[4];h.textContent=c[1];h.style.cssText=`--b:${c[1]};--i:${c[2]}`};bs.forEach((b,i)=>b.onclick=()=>go(i));go(1);
+h.onclick=()=>{const v=c[1];(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(()=>{h.textContent='Copiado'},()=>{h.textContent=v}).then(()=>setTimeout(()=>h.textContent=c[1],1200))};demoCls('#torta')}
+
+/* pizarra */
+{const a=$('#t1'),b=$('#t2'),g=$('.atril .gt'),F=['¿uno más?','antes del café, no.','antojos para todos los días','cuidado: Gea anda cerca','16 oz de puro antojo'],TB=b.value;const fit=e=>{e.style.height='auto';e.style.height=e.scrollHeight+'px'};
+[a,b].forEach(e=>e.addEventListener('input',()=>{fit(e);g.style.rotate=(e.value.length%2?-5:4)+'deg'}));const say=(e,s)=>{e.value=s;e.dispatchEvent(new Event('input'))};
+$('#fr').innerHTML=F.map(f=>`<button>${f}</button>`).join('');let tm,on=0,id=0,k=0;const stop=()=>{on=0;clearTimeout(tm);say(a,F[k%F.length]);say(b,TB)};
+const w=ms=>new Promise(r=>tm=setTimeout(r,ms));const run=async n=>{while(on===n){const s=F[k%F.length];for(let i=1;i<=s.length&&on===n;i++){say(a,s.slice(0,i)+'|');await w(80)}if(on!==n)break;say(a,s);await w(2300);for(let i=s.length;i>0&&on===n;i--){say(a,s.slice(0,i)+'|');await w(24)}if(on===n)k++}};
+watch('#atril',()=>{on=++id;run(on)},stop);$$('#fr button').forEach((x,i)=>x.onclick=()=>{on=0;clearTimeout(tm);k=i;say(a,F[i])});
+const re=()=>{fit(a);fit(b)};document.fonts.ready.then(re);addEventListener('resize',re);re()}
+
+/* stickers de Gea */
+{const P=[['22','de brunch','La cara que ponemos todos cuando llega el plato. Está en la bolsa grande.'],['19','antes del café','Dale cinco minutos y te contesta. Vive en el vaso mediano.'],['05','con medialuna','Feliz con poco. Acompaña los posteos de cosas dulces.'],['20','es mía','Comparte todo, menos esto. Ideal para las promos que vuelan.'],['07','hola','La primera en saludar: reservas, bienvenidas y mensajes.'],['15','gragea gigante','Su tesoro más preciado. Lo lleva en la espalda el equipo de salón.'],['23','amasando','Harina hasta los bigotes. Es la cara de la cocina y las recetas.'],['11','para llevar','Tu pedido, en buenas manos. Va en el sobre de medialunas.'],['08','mimida','Avisa que hoy descansamos, con mucha ternura. Para feriados y días de local cerrado.'],['13','limonada','Su plan para los días de calor y las bebidas frescas.'],['21','no quedan','Da la mala noticia por vos, y así nadie se enoja.'],['06','cupcake','La primera en llegar a los cumpleaños. También acompaña los pedidos especiales.']],bol=$('#bol'),pl=$('#pl');
+pl.innerHTML=P.map(p=>`<button aria-label="Pegar a Gea ${p[1]}"><img src="img/g${p[0]}.svg" alt="" loading="lazy"></button>`).join('');const bs=$$('button',pl),S=[[50,68,-4,54],[21,43,-12,32],[79,42,10,32],[20,88,8,33],[80,89,-9,33],[50,40,4,27]];let n=0;
+const pega=i=>{const p=P[i],v=S[n++%6],L=$$('.stk',bol);if(L.length>5)L[0].remove();const b=document.createElement('button');b.className='stk pop';b.style.cssText=`--x:${v[0]}%;--y:${v[1]}%;--r:${v[2]}deg;--s:${v[3]}%`;b.setAttribute('aria-label','Sticker: Gea '+p[1]);b.innerHTML=`<img src="img/g${p[0]}.svg" alt="" draggable="false">`;bol.append(b);drag(b,bol,{tap:()=>{b.style.setProperty('--r',(Math.random()*40-20)+'deg')}});bs.forEach((x,k)=>x.classList.toggle('on',k===i));$('#gn').textContent=p[1];$('#gd').textContent=p[2]};
+bs.forEach((b,i)=>b.onclick=()=>pega(i));pega(0);let iv,k=0;watch('.pega',()=>{iv=setInterval(()=>{k=(k+1)%P.length;bs[k].classList.add('d');const j=k;setTimeout(()=>{bs[j].classList.remove('d')},1000);pega(k);if(getComputedStyle(pl).overflowX==='auto')pl.scrollTo({left:bs[k].offsetLeft-90,behavior:'smooth'})},2100)},()=>clearInterval(iv))}
+
+/* mesa de brunch: platos dibujados con la línea de la marca */
+{const K='#563025',o=`stroke="${K}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"`,ci=(x,y,r,f,e=o)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`,pa=(d,f='none',e=o)=>`<path d="${d}" fill="${f}" ${e}/>`;
+const plato=ci(100,100,92,'#FFFCF7')+ci(100,100,72,'none',`stroke="#E7CFB6" stroke-width="4"`),taza=(r,c,a)=>ci(100,100,r+34,'#FFFCF7')+`<rect x="${98+r}" y="90" width="28" height="20" rx="9" fill="#FFFCF7" ${o} transform="rotate(-35 100 100)"/>`+ci(100,100,r,'#F6E6D5')+ci(100,100,r-11,c)+a,vaso=(c,a)=>ci(100,100,66,'#FFFCF7')+ci(100,100,54,c)+a,paj=(c)=>pa('M112 92 168 26',undefined,`stroke="${K}" stroke-width="17" stroke-linecap="round"`)+pa('M112 92 168 26',undefined,`stroke="${c}" stroke-width="8" stroke-linecap="round"`),hielo=(x,y,r)=>`<rect x="${x}" y="${y}" width="32" height="32" rx="7" fill="#FFFCF7" fill-opacity=".8" ${o} transform="rotate(${r} ${x+16} ${y+16})"/>`,cor=(x,y,s,f,e=o)=>`<g transform="translate(${x} ${y}) scale(${s})">${pa('M0 22C-34-2-22-26-7-20-3-18-1-15 0-12 1-15 3-18 7-20 22-26 34-2 0 22Z',f,e)}</g>`,li=`stroke="${K}" stroke-width="4" stroke-linecap="round"`;
+const limon=(x,y,r)=>ci(x,y,r,'#DFB342')+ci(x,y,r-7,'#FFF1BF','')+[0,60,120].map(a=>`<path d="M${x-r+9} ${y}H${x+r-9}" stroke="#DFB342" stroke-width="4" transform="rotate(${a} ${x} ${y})"/>`).join('');
+const D=[['Espresso',4200,30,taza(38,'#6E3E2C',ci(100,100,17,'none','stroke="#B98A6A" stroke-width="5"'))],['Flat white',6000,33,taza(48,'#B98A6A',cor(100,102,1.05,'#FFFCF7',''))],['Latte',5900,35,taza(54,'#C99B76',cor(100,84,.72,'#FFFCF7','')+pa('M72 104Q100 128 128 104M78 118Q100 138 122 118',undefined,'stroke="#FFFCF7" stroke-width="8" stroke-linecap="round"'))],['Iced latte',6400,33,vaso('#D0A684',hielo(66,72,14)+hielo(98,96,-20)+paj('#CF6381'))],['Limonada',6500,33,vaso('#F4DC93',limon(84,108,28)+hielo(100,62,16)+paj('#CF6381'))],['Jugo',6300,31,vaso('#E8A33C',ci(84,84,5,'#FFF1BF','')+ci(76,112,4,'#FFF1BF','')+ci(108,122,5,'#FFF1BF','')+paj('#FFFCF7'))],
+['Tostón de palta',14000,42,plato+pa('M56 78Q56 50 86 52H122Q148 52 146 78 142 88 142 100V136Q142 148 128 148H72Q58 148 58 136V100Q58 88 56 78Z','#C98A4B')+pa('M70 82Q70 66 90 66H118Q132 66 131 82 128 92 128 102V128Q128 135 118 135H82Q72 135 72 126V102Q72 92 70 82Z','#A9B45C')+ci(100,102,25,'#FFFCF7')+ci(101,101,11,'#DFB342')+[[80,80],[120,80],[84,126],[118,125]].map(p=>ci(p[0],p[1],3,K,'')).join('')],['Huevos revueltos',13500,42,plato+pa('M46 112Q40 90 62 86 66 62 90 70 112 58 122 78 146 84 136 106 142 126 118 128 102 142 84 130 58 138 46 112Z','#F0C95B')+pa('M66 104Q78 92 88 106M96 90Q108 82 114 98M94 118Q106 108 116 114')+pa('M118 132 152 92Q160 122 140 142Z','#C98A4B')],['Medialuna rellena',5500,40,plato+pa('M44 122C38 78 70 50 102 52 140 52 164 84 156 122 152 134 138 132 136 120 134 102 120 92 101 92 82 92 68 102 65 120 62 134 47 134 44 122Z','#D9963F')+pa('M84 56Q78 76 84 95M118 56Q124 76 118 95M58 82Q68 92 74 102M144 82Q134 92 127 102')+pa('M66 118Q76 96 101 95 126 96 135 118',undefined,'stroke="#CF6381" stroke-width="6" stroke-linecap="round"')],
+['Pancakes',14500,42,plato+ci(106,106,54,'#C98A4B')+ci(97,97,54,'#E3AE62')+pa('M66 90Q72 64 98 72 124 60 130 88 142 104 122 112 118 130 100 120 80 132 76 112 58 106 66 90Z','#A4622F')+`<rect x="82" y="78" width="30" height="26" rx="5" fill="#FFF1BF" ${o} transform="rotate(-12 97 91)"/>`+cor(142,136,.62,'#CF6381')+cor(118,150,.5,'#CF6381')],['Roll de canela',6800,37,plato+ci(100,100,56,'#E3AE62')+pa('M100 100C100 92 112 92 113 102 114 118 90 120 86 102 82 78 114 70 127 90 140 116 116 142 90 134 60 124 58 84 82 66')+pa('M62 74 82 128 96 66 112 136 124 66 142 118',undefined,'stroke="#FFFCF7" stroke-width="9" stroke-linecap="round"')],['Budín del día',5200,38,plato+pa('M54 84Q54 60 80 60H122Q146 60 146 84V130Q146 142 134 142H66Q54 142 54 130Z','#F0D08A')+pa('M54 92Q50 58 80 56H122Q150 58 146 92 140 104 132 94 124 84 116 96 108 108 100 96 92 86 84 98 76 108 68 96 60 104 54 92Z','#CF6381')+ci(80,120,4,K,'')+ci(104,126,4,K,'')+ci(124,116,4,K,'')]];
+const sv=d=>`<svg viewBox="0 0 200 200" aria-hidden="true">${d[3]}</svg>`,tab=$('#tab'),car=$('#car'),gt=$('.gt',tab),S=[[26,24],[70,22],[25,62],[73,57],[49,43],[48,84]];let it=[],seq=0,co=0;const pesos=n=>'$'+n.toLocaleString('es-AR');
+car.innerHTML=D.map(d=>`<button>${sv(d)}<b>${d[0].toLowerCase()}</b><span>${pesos(d[1])}</span></button>`).join('');const bs=$$('button',car);
+const cuenta=()=>{const t=it.reduce((a,x)=>a+D[x.i][1],0);$('#tot').textContent=it.length?`${it.length} ${it.length>1?'antojos':'antojo'}, ${pesos(t)}`:co?'Gea se lo comió.':'¿qué te traigo?';bs.forEach((b,i)=>b.classList.toggle('on',it.some(x=>x.i===i)));$('#lim').style.visibility=it.length?'visible':'hidden'};
+const saca=x=>{it=it.filter(y=>y!==x);x.e.classList.add('fue');setTimeout(()=>x.e.remove(),340);cuenta()};
+const trae=i=>{co=0;const ya=it.find(x=>x.i===i);if(ya)return saca(ya);if(it.length>5)saca(it[0]);const u=it.map(x=>x.s),s=S.findIndex((_,k)=>!u.includes(k)),b=document.createElement('button'),x={i,s,e:b};b.className='pla';b.setAttribute('aria-label',D[i][0]+', sacar de la mesa');b.style.cssText=`--x:${S[s][0]}%;--y:${S[s][1]}%;--s:${D[i][2]*.92}%;--r:${(seq++*37)%24-12}deg`;b.innerHTML=sv(D[i]);tab.append(b);it.push(x);drag(b,tab,{tap:()=>saca(x),drop:()=>{if(toca(b,gt)){co=1;gt.style.translate='0 -14px';setTimeout(()=>gt.style.translate='',500);saca(x)}}});cuenta()};
+bs.forEach((b,i)=>b.onclick=()=>trae(i));$('#lim').onclick=()=>{co=0;[...it].forEach(saca)};[2,8,9].forEach(trae);let iv,k=0;const Q=[4,6,0,10,2,11,5,7];watch('.brun',()=>{iv=setInterval(()=>trae(Q[k++%Q.length]),1900)},()=>clearInterval(iv))}
+
+/* abierto, cerrado */
+{const f=$('#fac'),s=$('#sign');s.onclick=()=>{const c=f.classList.toggle('cer');s.textContent=c?'cerrado':'abierto';s.setAttribute('aria-pressed',!c);s.classList.remove('pop');void s.offsetWidth;s.classList.add('pop')};demoCls('#fac')}
+
+/* para acá, para llevar */
+const ver=$('#ver'),abre=(n,a)=>{const i=$('img',ver);i.src=`img/${n}.webp`;i.alt=a||'';ver.showModal()};
+{const A=[[['interior','El menú colgado en la pared del local'],['tarjetas','Tarjetas de fidelización sobre la mesa'],['budin','Budín de limón recién cortado'],['espresso','Espresso cayendo en el vaso chico']],[['bolsas','Bolsa grande frutilla y bolsa chica mostaza'],['chica','Una chica come una medialuna con el sobre y el vaso de Gragea'],['mostaza','Vaso mostaza con una medialuna encima'],['rosa','Vaso frutilla con la cara de Gea tapando una cara']]],v=$('#vol'),b=$$('#paq button');v.innerHTML=A[0].map(()=>'<button></button>').join('');const c=$$('button',v);let m=0;A[1].forEach(x=>{new Image().src=`img/${x[0]}.webp`});
+const pon=(q,x)=>{q.innerHTML=im(...x);q.setAttribute('aria-label',x[1]);q.onclick=()=>abre(...x)};c.forEach((q,i)=>pon(q,A[0][i]));const go=k=>{if(k===m)return;m=k;press(b,b[k]);c.forEach((q,i)=>setTimeout(()=>{q.classList.add('gi');setTimeout(()=>{pon(q,A[m][i]);q.classList.remove('gi')},quieto?0:300)},quieto?0:i*110))};b.forEach((x,i)=>x.onclick=()=>go(i));let iv;const w=[$('.don'),v];watch(v,()=>{iv=setInterval(()=>go(1-m),4200)},()=>clearInterval(iv));$('#paq').addEventListener('pointerdown',()=>clearInterval(iv))}
+$$('[data-ver]').forEach(b=>b.onclick=()=>abre(b.dataset.ver,$('img',b).alt));
+
+/* vasos */
+{const V=[['3%','¿uno más?',2,'0','El vaso chico'],['47%','antes del café, no.',34,'-50%','El vaso mediano'],['97%','16 oz de puro antojo',68,'-100%','El vaso grande']],v=$('#va'),g=$('#vg');const go=i=>{const x=V[i];g.textContent=x[1];g.style.cssText=`--gx:${x[0]};--tx:${x[3]};--q:${['40px','50%','calc(100% - 70px)'][i]}`;g.classList.remove('pop');void g.offsetWidth;g.classList.add('pop')};V.forEach((x,i)=>{const b=document.createElement('button');b.style.left=x[2]+'%';b.setAttribute('aria-label',x[4]+' dice: '+x[1]);b.onclick=()=>go(i);v.append(b)});go(0);let iv,k=0;watch(v,()=>{iv=setInterval(()=>go(++k%3),2200)},()=>clearInterval(iv))}
+
+/* uniforme */
+{const R=[['cocina','Para quienes están en el horno, Gea amasa a la par. Arriba dice «con las manos en la masa», que es justo donde las tienen.',[['masa','Panadero de espaldas, con la remera de cocina'],['gorra','Gorra chocolate con el logo bordado'],['bandeja3','Delantal chocolate y bandeja con los tres vasos']]],['salon','Para quienes atienden, una espalda que saluda aunque estén de camino a otra mesa: «¡hola! ¿qué te traigo?».',[['mesera','Moza de espaldas, con la remera de salón'],['moza','Moza tomando un pedido, con delantal de cintura'],['bandeja3','Delantal chocolate y bandeja con los tres vasos']]]],b=$$('#rol button'),d=$('#rem div'),at=$('#rem .at'),fe=$('#fe');let g=0,m=0;new Image().src='img/remera-salon.webp';
+const gira=()=>{g+=180;d.style.setProperty('--g',g+'deg')},rol=i=>{const r=R[i];m=i;press(b,b[i]);$('#rt').textContent=r[1];at.src=`img/remera-${r[0]}.webp`;fe.innerHTML=r[2].map(x=>`<button aria-label="${x[1]}">${im(...x)}</button>`).join('');$$('button',fe).forEach((q,k)=>q.onclick=()=>abre(...r[2][k]))};b.forEach((x,i)=>x.onclick=()=>{rol(i);if(g%360===0)gira()});$('#rem').onclick=gira;rol(0);gira();
+let iv,k=0;watch('.panu',()=>{iv=setInterval(()=>{gira();if(++k%2===1)setTimeout(()=>{if(g%360===0)rol(1-m)},900)},2700)},()=>clearInterval(iv))}
+
+/* feed */
+{const T=['Los tres vasos','Reservá tu mesa','Espresso','Café + algo dulce','Una medialuna sola','Brunch del finde','Las capas de una medialuna','Receta de la casa','Recién salidas del horno'],b=$('#ban');b.innerHTML=T.map((t,i)=>`<button style="--n:${i}" aria-label="${t}">${im('post'+(i+1),t)}</button>`).join('');$$('button',b).forEach((q,i)=>q.onclick=()=>abre('post'+(i+1),T[i]));
+if(!quieto){b.classList.add('crudo');const io2=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){b.classList.remove('crudo');io2.disconnect()}},{threshold:.15});io2.observe(b)}
+const v=$$('#vota button');v.forEach((x,i)=>x.onclick=()=>{v.forEach(y=>y.classList.toggle('si',y===x));x.classList.remove('pop');void x.offsetWidth;x.classList.add('pop')});let iv,k=0;watch('#vota',()=>{iv=setInterval(()=>v.forEach((y,i)=>y.classList.toggle('si',i===k%2),k++),1500)},()=>clearInterval(iv))}
+
+/* tarjeta: un sello por sección */
+{const N=[['logo','logo'],['color','color'],['letra','letra'],['gea-s','Gea'],['mesa','mesa'],['local','local'],['equipo','equipo'],['redes','redes']],tj=$('#tj'),mi=$('#mini'),sel=$('#sel'),card=$('#card');mi.innerHTML=N.map(()=>'<i></i>').join('');sel.innerHTML=N.map((n,i)=>`<a href="#${n[0]}" style="--r:${[-8,6,-4,10,-10,5,-6,8][i]}deg"><b>${i+1}</b>${n[1]}</a>`).join('');const is=$$('i',mi),as=$$('a',sel),se=N.map(n=>document.getElementById(n[0]));let hi=-1;
+const f=()=>{const y=innerHeight*.55;let k=-1;se.forEach((s,i)=>{if(s.getBoundingClientRect().top<y)k=i});const fin=$('#fin').getBoundingClientRect().top<innerHeight*.75;tj.classList.toggle('on',$('#idea .g').getBoundingClientRect().top<innerHeight*.5&&!fin);for(;hi<k;){hi++;is[hi].classList.add('on','pop');as[hi].classList.add('on')}is.forEach((x,i)=>x.classList.toggle('ya',i===k))};addEventListener('scroll',f,{passive:true});f();
+tj.onclick=()=>card.showModal();as.forEach(a=>a.onclick=()=>card.close());[card,ver].forEach(d=>{$('.x',d).onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d||(d===ver&&e.target.tagName==='IMG'))d.close()})})}
+$('#ham').onclick=()=>$('#mm').showModal();$('#mmx').onclick=()=>$('#mm').close();$$('#mm a').forEach(a=>a.onclick=()=>$('#mm').close());
+}
+</script>
+</body>
+</html>

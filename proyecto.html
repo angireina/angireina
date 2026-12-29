@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Reina</title>
+  <script>
+    var slug = new URLSearchParams(location.search).get("p") || "";
+    var slugs = ["tochigo","puro-ticket","the-villain-music","lumiere","lu-crochet","rocio-goni","gragea","kaelum"];
+    location.replace("proyectos/" + (slugs.indexOf(slug) !== -1 ? slug + "/" : "") + location.hash);
+  </script>
+  <meta http-equiv="refresh" content="0; url=proyectos/">
+</head>
+<body>
+  <p><a href="proyectos/">Esta página cambió de dirección. Entrar</a></p>
+</body>
+</html>

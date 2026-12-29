@@ -5,6 +5,17 @@ El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.0
 
 ---
 
+## [2.0.0] - 2026-12-29
+
+### Cambiado
+- Se publica el portafolio nuevo en lugar de la página En proceso
+
+### Añadido
+- Datos estructurados, sitemap con imágenes, robots.txt para buscadores y asistentes de IA y llms.txt
+- Página 404 propia y exclusión de archivos internos del despliegue
+
+---
+
 ## [1.16.3] - 2026-04-21
 
 ### Anadido

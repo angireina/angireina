@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puro Ticket | Rebranding y presentación · Angi Reina</title>
+<meta name="description" content="Rediseño de marca para Puro Ticket, ticketera de Concepción, Chile. Compará el logo y la presentación comercial antes y después del cambio.">
+  <link rel="icon" href="../../img/reina-icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Puro Ticket | Rebranding y presentación · Angi Reina">
+  <meta property="og:description" content="Rediseño de marca para Puro Ticket, ticketera de Concepción, Chile. Compará el logo y la presentación comercial antes y después del cambio.">
+  <meta property="og:image" content="https://angireina.com/img/reina-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reina, Branding y Social Media">
+  <script>
+    // Continuar el color de la tarjeta desde el primer fotograma.
+    try {
+      const key = "reina:page-transition";
+      const entry = JSON.parse(sessionStorage.getItem(key));
+      sessionStorage.removeItem(key);
+      if (entry?.url === location.href && Date.now() - entry.time < 10000 &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.style.setProperty("--arrive-color", entry.color);
+        document.documentElement.classList.add("is-arriving");
+      }
+    } catch {}
+  </script>
+<style>.cierre {
+--linea: rgba(255, 255, 255, .14);
+--suave: cubic-bezier(.16, 1, .3, 1);position: relative;
+z-index: 10;
+background: #4B2479;
+color: #fff;
+font: 400 16px/1.5 Manrope, system-ui, sans-serif;
+letter-spacing: normal;
+text-transform: none;
+}.cierre *,
+.cierre *::before { box-sizing: border-box; }.cierre h2,
+.cierre h3,
+.cierre p { margin: 0; padding: 0; max-width: none; text-transform: none; }.cierre h2,
+.cierre h3 {
+color: inherit;
+font-family: "Bricolage Grotesque", sans-serif;
+font-weight: 800;
+letter-spacing: -.045em;
+line-height: .95;
+}.cierre a { text-decoration: none; }
+.cierre :focus-visible { outline: 3px solid #CDE343; outline-offset: 4px; }.cierre__ancho {
+max-width: 1200px;
+margin-inline: auto;
+padding-inline: 16px;
+}.cierre__proyectos {
+padding-block: clamp(56px, 11vw, 160px) clamp(80px, 10vw, 140px);
+background: var(--marca);
+}.cierre__proyectos > .cierre__ancho {
+display: grid;
+justify-items: center;
+gap: clamp(32px, 8vw, 72px);
+}.cierre .project-next {
+display: grid;
+grid-template-columns: minmax(0, 1fr) auto;
+align-items: end;
+gap: 10px;
+width: 100%;
+padding: 20px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background-color: var(--next-bg);
+color: var(--next-ink);
+transition: transform 600ms var(--suave);
+}.cierre .project-next[data-theme="light"] { --linea: rgba(26, 23, 48, .18); }
+.cierre__antetitulo { font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; }
+.cierre .cierre__antetitulo { text-transform: uppercase; }
+.cierre .cierre__nombre { margin-block: 9px; font-size: 3.2rem; overflow-wrap: anywhere; }
+.cierre .cierre__rubro { margin-bottom: 6px; }
+.cierre__chips { display: flex; flex-wrap: wrap; gap: 6px; }.cierre__chips span {
+padding: 4px 10px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+font-size: 13px;
+line-height: 1.3;
+}.cierre__flecha {
+display: grid;
+place-items: center;
+width: 44px;
+height: 44px;
+border-radius: 50%;
+background: var(--next-ink);
+color: var(--next-bg);
+}.cierre svg { flex: none; width: 14px; height: 14px; transition: transform 360ms var(--suave); }.cierre__contacto { padding-block: 80px 24px; background: #4B2479; scroll-margin-top: 0; }
+.cierre__contacto > .cierre__ancho { display: grid; gap: 12px; }.cierre .cierre__firma {
+justify-self: start;
+margin-bottom: 4px;
+color: #CDE343;
+font: 400 2.6rem/1.1 Sacramento, cursive;
+transform: rotate(-4deg);
+}.cierre__tarjeta {
+padding: 16px;
+border: 1px solid var(--linea);
+border-radius: 36px;
+background: rgba(255, 255, 255, .05);
+box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}.cierre__tarjeta h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); }
+.cierre__tarjeta h3 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.cierre .cierre__mensaje { margin-top: 10px; }
+.cierre__acciones { display: grid; gap: 8px; margin-top: 18px; }
+.cierre__redes { display: grid; gap: 12px; }.cierre__boton {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+min-height: 46px;
+padding: 12px 20px;
+border: 1px solid var(--linea);
+border-radius: 999px;
+color: #fff;
+font-size: 13px;
+font-weight: 700;
+transition: transform 360ms var(--suave);
+}.cierre__boton--lima { border-color: transparent; background: #CDE343; color: #1A1730; }
+.cierre__boton--volver { border-color: transparent; background: var(--volver-bg); color: var(--volver-ink); }
+.cierre .cierre__pie { padding: 40px 16px 0; color: rgba(255, 255, 255, .6); font-size: 12px; text-align: center; }@media (min-width: 641px) {
+.cierre__ancho { padding-inline: 24px; }
+.cierre .project-next { align-items: center; padding: 34px 40px; border-radius: 28px; }
+.cierre .cierre__nombre { font-size: clamp(4rem, 7.6vw, 7.4rem); }
+.cierre__flecha { width: 64px; height: 64px; }
+.cierre .cierre__firma { margin-bottom: 0; font-size: clamp(3.4rem, 5.4vw, 5.2rem); }
+.cierre__contacto > .cierre__ancho { gap: 14px; }
+.cierre__tarjeta { padding: 34px; border-radius: 30px; }
+.cierre__tarjeta h2 { font-size: clamp(2.8rem, 4vw, 3.9rem); }
+.cierre__tarjeta h3 { font-size: clamp(2rem, 2.8vw, 2.6rem); }
+.cierre__acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.cierre__redes { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; }
+.cierre__boton { font-size: 14px; }
+.cierre .cierre__pie { padding-top: 24px; }
+}@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+.cierre .project-next:hover { transform: scale(1.01); }
+.cierre .project-next:hover svg { transform: translateX(3px); }
+.cierre__boton:hover { transform: translateY(-1px); }
+}@media (prefers-reduced-motion: reduce) {
+.cierre .project-next, .cierre__boton, .cierre svg { transition: none; }
+}.cierre__pie img { display: inline-block; width: 56px; height: auto; margin-left: 2px; vertical-align: -2px; }@media (prefers-reduced-motion: no-preference) {
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: 300ms; }
+}html:has(dialog:modal) { overflow: hidden; }
+@media (pointer: coarse) {
+#ham, #mmx { min-width: 44px; min-height: 44px; }
+}.page-transition, html.is-arriving::after {
+position: fixed;
+inset: 0;
+z-index: 10000;
+pointer-events: none;
+transform-origin: top left;
+background: var(--page-transition-color, var(--arrive-color));
+}
+@media (prefers-reduced-motion: no-preference) {
+html.is-arriving::after {
+content: "";
+animation: reina-arrival 560ms cubic-bezier(.35,0,.2,1) forwards;
+}
+}
+@keyframes reina-arrival {
+0%, 8% { opacity: 1; }
+100% { opacity: 0; }
+}</style>
+<script defer src="../../js/rutas.js"></script>
+<script defer src="../../js/data.js"></script>
+<script defer src="../../js/cierre.js"></script>
+<script defer src="../../js/animations.js"></script>
+
+<style>@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwDVXplDs.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJ2iCwA1Xp.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJnecmNE.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/pxiEyp8kv8JHgFVrJJfecg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Sacramento";font-style:normal;font-weight:400;font-display:swap;src:url("../../fuentes/internas/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggmxSuXd.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("../../fuentes/internas/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("../../fuentes/internas/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Geologica";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWHVlEP2A.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Geologica";font-style:normal;font-weight:800;font-display:swap;src:url("../../fuentes/internas/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWE1lE.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Geologica";font-style:normal;font-weight:900;font-display:swap;src:url("../../fuentes/internas/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWHVlEP2A.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Geologica";font-style:normal;font-weight:900;font-display:swap;src:url("../../fuentes/internas/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWE1lE.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
+<style>
+/* Geologica reemplaza a la fuente de títulos original: cambiar solo --tit cuando esté el archivo */
+:root{--tit:Geologica,system-ui,sans-serif;--noche:#000228;--petro:#01466F;--turq:#00FFEC;--ama:#FFBA08;--graf:#373E46;--negro:#00010F;
+--deg:linear-gradient(135deg,#000228,#01466f 25%,#01829a 50%,#01b6bf 75%,#00ffec);
+--violeta:#3D2178;--lavanda:#BFA8F7;--pear:#D6E84F;--dark:#1C1230;--ivory:#FBF8F1;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--negro);color:#fff;font:400 17px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}img,svg{display:block}
+h1,h2,h3,.t{font-family:var(--tit);font-weight:800;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,min(5.2vw,8.6svh),4.8rem)}h3{font-size:clamp(1.35rem,2.2vw,1.9rem)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.lead{margin-top:18px;max-width:32em;font-size:clamp(1rem,1.3vw,1.2rem)}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;font:600 14px/1.3 Poppins,sans-serif;background:var(--ivory);color:var(--dark)}.tag.r{background:var(--lavanda)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lg{display:block;width:100%;height:auto;overflow:visible}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button{min-height:44px;padding:8px 18px;border-radius:12px 0 12px 0;border:2px solid currentColor;font-weight:600}.seg button[aria-pressed=true]{background:var(--on,var(--turq));border-color:var(--on,var(--turq));color:var(--oi,var(--noche))}
+
+/* una tira de entradas: cada sección se une a la siguiente por el troquel */
+html,body,main{overflow-x:clip}
+.p{position:relative;background:var(--b,var(--noche));color:var(--i,#fff);padding:clamp(88px,11vw,150px) 0}
+.p+.p::before{content:"";position:absolute;z-index:4;top:-11px;left:0;right:0;height:22px;background:radial-gradient(circle,var(--negro) 0 9.5px,transparent 10.5px) 50% 0/36px 22px repeat-x}
+.in{width:min(1200px,100% - 44px);margin:auto;display:grid;gap:clamp(32px,5vw,80px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:821px){.in{grid-template-columns:var(--g,minmax(0,1fr) minmax(0,1fr));align-items:center}}
+@media(max-width:820px){h2{font-size:clamp(2.3rem,9.6vw,4.4rem)}}
+.gr::after{content:"";position:absolute;inset:0;background:url(img/grano.webp);opacity:.55;pointer-events:none}.gr>*{position:relative;z-index:1}
+
+.st{width:20px;height:20px;flex:none;fill:currentColor}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+  <link rel="canonical" href="https://angireina.com/proyectos/puro-ticket/">
+  <meta property="og:url" content="https://angireina.com/proyectos/puro-ticket/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Angi Reina">
+  <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://angireina.com/#sitio","url":"https://angireina.com/","name":"Angi Reina","publisher":{"@id":"https://angireina.com/#angi"}},{"@type":"Person","@id":"https://angireina.com/#angi","name":"Angi Reina","alternateName":["reinabyangi","Reina by Angi"],"url":"https://angireina.com/sobre-mi/","image":"https://angireina.com/img/cv/angi.webp","jobTitle":"Diseñadora gráfica y community manager","description":"Diseñadora gráfica y community manager venezolana que vive en Villa Gobernador Gálvez, Argentina.","address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","nationality":{"@type":"Country","name":"Venezuela"},"knowsLanguage":["es","en"],"sameAs":["https://www.instagram.com/reinabyangi/"],"knowsAbout":["Diseño gráfico","Branding","Identidad visual","Rediseño de logo","Packaging","Gestión de redes sociales","Community management","Edición de videos","Contenido con inteligencia artificial","Tiendanube"]},{"@type":"ProfessionalService","@id":"https://angireina.com/#reina","name":"Reina · Angi Reina","url":"https://angireina.com/","description":"Servicio freelance de Angi Reina: branding, identidad visual y contenido para redes para PyMEs locales e internacionales.","image":"https://angireina.com/img/reina-compartir.png","logo":"https://angireina.com/img/logos/reina.svg","founder":{"@id":"https://angireina.com/#angi"},"address":{"@type":"PostalAddress","addressLocality":"Villa Gobernador Gálvez","addressRegion":"Santa Fe","addressCountry":"AR"},"email":"hola@angireina.com","telephone":"+5493417836449","sameAs":["https://www.instagram.com/reinabyangi/"],"areaServed":["Villa Gobernador Gálvez","Rosario","Santa Fe","Argentina","Chile","Italia","Estados Unidos"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding e identidad visual","description":"Logo, colores, tipografías y aplicaciones para tu marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social media y community management","description":"Contenido para redes y community management, alineado a la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Edición de videos","description":"Edición de videos para redes, con la identidad de la marca.","provider":{"@id":"https://angireina.com/#reina"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tiendas online en Tiendanube","description":"Armado de tienda online en Tiendanube con la imagen de la marca.","provider":{"@id":"https://angireina.com/#reina"}}}]}},{"@type":"WebPage","url":"https://angireina.com/proyectos/puro-ticket/","name":"Puro Ticket | Rebranding y presentación · Angi Reina","description":"Rediseño de marca para Puro Ticket, ticketera de Concepción, Chile. Compará el logo y la presentación comercial antes y después del cambio.","inLanguage":"es-AR","isPartOf":{"@id":"https://angireina.com/#sitio"},"mainEntity":{"@type":"CreativeWork","name":"Puro Ticket","description":"Puro Ticket, una ticketera de Concepción, Chile, quería verse más fresca y moderna. En el logo nuevo, la O se vuelve un destello, el brillo del show, y la I lleva el borde troquelado de una entrada. También armé la presentación de la marca.","creator":{"@id":"https://angireina.com/#angi"},"genre":"Proyecto para cliente","about":"Rebranding y presentación","image":"https://angireina.com/img/inicio/puro-ticket-800.webp"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://angireina.com/"},{"@type":"ListItem","position":2,"name":"Proyectos","item":"https://angireina.com/proyectos/"},{"@type":"ListItem","position":3,"name":"Puro Ticket","item":"https://angireina.com/proyectos/puro-ticket/"}]}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="lh" viewBox="0 0 1363.16 182.96"><path style="fill:var(--a,#fff)" d="M503.46,0c-50.32,0-86.36,41.09-86.36,91.48s36.04,91.48,86.36,91.48,86.37-40.36,86.37-91.48S553.79,0,503.46,0ZM546.93,102.31c-6.66,4.06-12.79,8.89-18.27,14.37-7.24,7.24-13.35,15.62-18.04,24.85-2.98,5.85-5.39,12.04-7.16,18.5-1.78-6.47-4.18-12.66-7.16-18.5-4.69-9.24-10.8-17.61-18.04-24.85-5.55-5.55-11.76-10.43-18.51-14.52-7.65-4.64-15.99-8.26-24.84-10.68,8.86-2.43,17.21-6.05,24.86-10.69,15.56-9.43,28.24-23.05,36.53-39.35,2.98-5.85,5.39-12.04,7.16-18.51,1.78,6.47,4.18,12.66,7.16,18.51,4.7,9.23,10.8,17.6,18.04,24.84,5.47,5.47,11.6,10.3,18.25,14.36,7.72,4.71,16.14,8.39,25.1,10.84-8.95,2.45-17.37,6.12-25.08,10.83Z"/><path style="fill:var(--a,#fff)" d="M271.97,112.52c0,41.34-26.07,68.73-70.95,68.73s-70.95-27.4-70.95-68.73V1.71h41.48v105.91c0,20.79,10.2,32.78,29.47,32.78s29.24-11.99,29.24-32.78V43.42c0-23.04,18.67-41.71,41.71-41.71h0v110.8Z"/><path style="fill:var(--a,#fff)" d="M344.71,1.71c38.99,0,65.96,20.3,65.96,59.93,0,25.44-12.01,42.32-29.92,50.88l32.87,65.31h-15.26c-17.07,0-32.57-9.99-39.62-25.53l-14.71-32.44h-18.13v57.97h-40.58V1.71h59.39ZM325.9,39.38v44.76h20.85c12.47,0,21.99-6.36,21.99-22.5s-9.75-22.26-22.21-22.26h-20.63Z"/><path style="fill:var(--a,#fff)" d="M120.82,61.57c0,40.46-27.27,60.32-66.58,60.32h-2.59v-37.76h3.3c12.73,0,22.49-6.62,22.49-22.56s-10-22.31-22.72-22.31h-13.14v97.2c0,22.97-18.62,41.58-41.58,41.58V1.49h54.24c39.31,0,66.58,20.11,66.58,60.08Z"/><path style="fill:var(--bb,#00ffec)" d="M1006.01,81.4l53.88-74.31h46.49l-54.31,71.97,55.18,96.82h-20.28c-14.69,0-28.2-8.02-35.24-20.91l-26.6-48.72-17.02,21.7c-1.36,1.74-2.1,3.88-2.1,6.09v41.84h-39.76V7.08h19.82c11.01,0,19.94,8.93,19.94,19.94v54.38Z"/><path style="fill:var(--bb,#00ffec)" d="M1117.09,174.89V6.1h108.3l-.96,3.72c-4.89,19.06-21.85,31.07-41.53,31.07h-25.84l-.22,31.32h47.94v34.23h-47.94v32.35h66.04v36.1h-105.8Z"/><path style="fill:var(--bb,#00ffec)" d="M756.67,5.63c0,20.28-16.22,37-36.5,37h-13.06l-.23,134.71c-11.23,0-21.4-4.55-28.76-11.91-7.35-7.36-11.91-17.53-11.91-28.76l.23-94.04h-40.2V5.63h130.42Z"/><path style="fill:var(--bb,#00ffec)" d="M1363.16,5.63c0,20.28-16.22,37-36.5,37h-13.06l-.22,132.74h-40.26c0-12.65-.19-132.74-.19-132.74h-40.2V5.63h130.42Z"/><path style="fill:var(--bb,#00ffec)" d="M763.43,5.62h8.1c17.63,0,31.94,14.31,31.94,31.94v137.81h-40.04V5.62h0Z"/><path style="fill:var(--bb,#00ffec)" d="M849.81,91.51c0,16.39,9.47,30.56,23.24,37.36,7.72,3.81,15.36,3.86,23.76,3.92l59.6.46v43.16h-123.21c.77-2.08,1.19-4.33,1.19-6.68,0-10.69-8.66-19.34-19.34-19.34v-9.91c4.8,0,8.69-3.89,8.69-8.7s-3.89-8.69-8.69-8.69v-11.14c4.8,0,8.69-3.89,8.69-8.7s-3.89-8.69-8.69-8.69v-8.13c4.8,0,8.69-3.89,8.69-8.7s-3.89-8.69-8.69-8.69v-9.1c4.8,0,8.69-3.89,8.69-8.69s-3.89-8.7-8.69-8.7v-9.9c10.68,0,19.34-8.66,19.34-19.35,0-2.35-.42-4.6-1.19-6.68h123.21v4.88c0,21.2-17.19,38.39-38.39,38.39h-26.59c-6.6,0-12.85,1.54-18.39,4.28-13.77,6.79-23.24,20.96-23.24,37.35Z"/></symbol><symbol id="lv" viewBox="0 0 1275.97 746.93"><path style="fill:var(--a,#fff)" d="M1089.13,0c-108.86,0-186.83,88.89-186.83,197.89s77.97,197.9,186.83,197.9,186.84-87.31,186.84-197.9S1198,0,1089.13,0ZM1183.17,221.32c-14.41,8.78-27.67,19.23-39.52,31.08-15.67,15.67-28.88,33.79-39.03,53.76-6.44,12.65-11.65,26.04-15.49,40.03-3.84-13.99-9.05-27.38-15.49-40.03-10.15-19.98-23.36-38.09-39.02-53.75-12-12-25.43-22.56-40.04-31.41-16.54-10.03-34.59-17.86-53.74-23.11,19.17-5.26,37.22-13.09,53.77-23.13,33.66-20.39,61.1-49.86,79.03-85.12,6.44-12.65,11.65-26.05,15.49-40.04,3.84,13.99,9.05,27.39,15.49,40.04,10.16,19.97,23.37,38.08,39.03,53.74,11.84,11.84,25.09,22.29,39.49,31.06,16.69,10.19,34.92,18.14,54.29,23.45-19.36,5.31-37.58,13.25-54.26,23.43Z"/><path style="fill:var(--a,#fff)" d="M588.34,247.1c0,89.42-56.39,148.69-153.49,148.69s-153.49-59.26-153.49-148.69V7.4h89.74v229.12c0,44.98,22.07,70.91,63.75,70.91s63.26-25.93,63.26-70.91V97.63c0-49.83,40.4-90.23,90.23-90.23h0v239.7Z"/><path style="fill:var(--a,#fff)" d="M745.71,7.4c84.34,0,142.7,43.92,142.7,129.64,0,55.03-25.99,91.54-64.73,110.06l71.1,141.28h-33.01c-36.93,0-70.45-21.6-85.71-55.24l-31.83-70.17h-39.23v125.41h-87.78V7.4h128.48ZM705.01,88.89v96.83h45.11c26.97,0,47.57-13.76,47.57-48.68s-21.09-48.15-48.06-48.15h-44.62Z"/><path style="fill:var(--a,#fff)" d="M261.37,136.89c0,87.52-58.99,130.5-144.03,130.5h-5.59v-81.69h7.13c27.53,0,48.66-14.32,48.66-48.8s-21.63-48.27-49.16-48.27h-28.42v210.28c0,49.68-40.27,89.95-89.95,89.95V6.93h117.33c85.05,0,144.03,43.5,144.03,129.96Z"/><path style="fill:var(--bb,#00ffec)" d="M657.5,581.39l92.97-128.23h80.22l-93.72,124.19,95.22,167.07h-35c-25.34,0-48.66-13.84-60.8-36.08l-45.9-84.07-29.36,37.44c-2.35,3-3.63,6.7-3.63,10.51v72.19h-68.6v-291.25h34.2c19,0,34.4,15.4,34.4,34.4v93.83Z"/><path style="fill:var(--bb,#00ffec)" d="M849.17,742.72v-291.25h186.88l-1.65,6.42c-8.45,32.88-37.7,53.61-71.65,53.61h-44.59l-.39,54.05h82.72v59.06h-82.72v55.82h113.96v62.3h-182.56Z"/><path style="fill:var(--bb,#00ffec)" d="M227.25,450.64c0,35-27.98,63.85-62.98,63.85h-22.53l-.39,232.44c-19.37,0-36.92-7.85-49.62-20.55-12.69-12.7-20.55-30.24-20.55-49.62l.39-162.27H2.2v-63.85h225.05Z"/><path style="fill:var(--bb,#00ffec)" d="M1273.76,450.64c0,35-27.98,63.85-62.98,63.85h-22.53l-.38,229.04h-69.46c0-21.82-.32-229.04-.32-229.04h-69.37v-63.85h225.05Z"/><path style="fill:var(--bb,#00ffec)" d="M238.91,450.64h0c38.13,0,69.08,30.96,69.08,69.08v223.81h-69.08v-292.9h0Z"/><path style="fill:var(--bb,#00ffec)" d="M387.96,598.84c0,28.28,16.34,52.74,40.1,64.46,13.33,6.57,26.51,6.66,41,6.77l102.85.79v74.48h-212.6c1.33-3.59,2.05-7.48,2.05-11.53,0-18.44-14.95-33.38-33.38-33.38v-17.1c8.28,0,15-6.72,15-15.01s-6.72-15-15-15v-19.23c8.28,0,15-6.72,15-15.01s-6.72-15-15-15v-14.03c8.28,0,15-6.72,15-15.01s-6.72-15-15-15v-15.7c8.28,0,15-6.72,15-15s-6.72-15.01-15-15.01v-17.08c18.43,0,33.38-14.95,33.38-33.39,0-4.05-.72-7.93-2.05-11.52h212.6v8.43c0,36.58-29.66,66.24-66.24,66.24h-45.88c-11.39,0-22.17,2.65-31.73,7.38-23.76,11.71-40.1,36.17-40.1,64.45Z"/></symbol><symbol id="li" viewBox="0 0 617.25 423.02"><path style="fill:var(--a,#fff)" d="M316.73,143.94c0,96.94-65.33,144.54-159.53,144.54h-33.44v-90.48h35.14c30.49,0,53.9-15.86,53.9-54.05s-23.96-53.46-54.45-53.46h-58.72v232.9c0,55.03-44.61,99.63-99.63,99.63V0h157.2c94.2,0,159.53,48.18,159.53,143.94Z"/><path style="fill:var(--bb,#00ffec)" d="M617.25,0c0,49.97-39.95,100.71-89.92,100.71h-32.15l-.27,152.92-.03,15.57-.06,33.33-.03,21.36-.06,33.33-.03,18.99-.08,46.82c-12.93,0-25.29-2.44-36.63-6.91-12.94-5.08-24.55-12.78-34.2-22.44-16.89-16.87-27.76-39.75-29.19-65.13-.11-1.88-.16-3.79-.16-5.7l.31-124.48.23-97.64h-65.95C329.03,50.74,287.97,0,237.99,0h379.26Z"/></symbol>
+<symbol id="es" viewBox="-70 -70 140 140"><path d="M43.47 10.83c-6.66 4.06-12.79 8.89-18.27 14.37-7.24 7.24-13.35 15.62-18.04 24.85-2.98 5.85-5.39 12.04-7.16 18.5-1.78-6.47-4.18-12.66-7.16-18.5-4.69-9.24-10.8-17.61-18.04-24.85-5.55-5.55-11.76-10.43-18.51-14.52-7.65-4.64-15.99-8.26-24.84-10.68 8.86-2.43 17.21-6.05 24.86-10.69 15.56-9.43 28.24-23.05 36.53-39.35 2.98-5.85 5.39-12.04 7.16-18.51 1.78 6.47 4.18 12.66 7.16 18.51 4.7 9.23 10.8 17.6 18.04 24.84 5.47 5.47 11.6 10.3 18.25 14.36 7.72 4.71 16.14 8.39 25.1 10.84-8.95 2.45-17.37 6.12-25.08 10.83Z"/></symbol>
+</defs></svg>
+
+<style>
+.nav{position:fixed;z-index:30;top:14px;left:50%;translate:-50% 0;width:min(1200px,100% - 32px);height:64px;padding:0 10px 0 22px;display:flex;align-items:center;justify-content:space-between;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(28,18,48,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ivory);font:600 16px Poppins,sans-serif}
+.nav img{width:96px}.nav ul{display:none;gap:4px}.nav ul a,.mm a{color:inherit;text-decoration:none}.nav ul a{display:block;padding:11px 17px;border-radius:99px}.nav ul a:hover,.nav ul a[aria-current]{background:rgba(255,255,255,.16)}
+.ham{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--pear);color:var(--dark)}.ham svg{width:20px}
+@media(min-width:700px){.nav ul{display:flex}.ham{display:none}}
+.mm{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:14px 16px;border:0;background:rgba(28,18,48,.96);color:var(--ivory)}.mm header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px 9px 22px}.mm img{width:96px}.mm ul{display:grid;gap:10px;margin-top:20px}.mm li a{display:block;padding:18px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);font:800 26px "Bricolage Grotesque",sans-serif}
+/* índice: una tirita de entradas que se va perforando */
+.idx{position:fixed;z-index:29;bottom:16px;left:50%;translate:-50% 0;max-width:calc(100% - 24px);display:flex;overflow-x:auto;scrollbar-width:none;border-radius:12px;box-shadow:0 10px 34px rgba(0,1,15,.55);transition:opacity .3s}
+.idx.off{opacity:0;pointer-events:none}
+.idx a{position:relative;flex:none;min-height:46px;display:flex;align-items:center;gap:8px;padding:0 17px;background:#fff;color:var(--noche);font:600 14px/1 Poppins,sans-serif;text-decoration:none;transition:background .25s}
+.idx a+a{border-left:2px dashed rgba(0,2,40,.45)}.idx a[aria-current]{background:var(--turq)}
+.idx a i{width:9px;height:9px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(0,2,40,.4)}.idx a.v i{background:var(--negro);box-shadow:none}
+</style>
+<nav class="nav" aria-label="Navegación principal"><a href="../../" aria-label="Reina, inicio"><img src="../../img/logos/reina.svg" alt="" width="96" height="31"></a><ul><li><a href="../../proyectos/" aria-current="page">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul><button class="ham" id="ham" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></nav>
+<dialog class="mm" id="mm" aria-label="Menú"><header><img src="../../img/logos/reina.svg" alt="Reina" width="96" height="31"><button class="ham" id="mmx" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><ul><li><a href="../../proyectos/">Proyectos</a></li><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul></dialog>
+<nav class="idx" id="idx" aria-label="Manual de Puro Ticket"></nav>
+
+<main>
+
+<style>
+#inicio{padding:0;height:100svh;min-height:600px;max-height:1100px;overflow:clip;background:radial-gradient(90% 70% at 50% 100%,#01466f,#000a35 62%,var(--noche))}
+
+.beams{position:absolute;inset:0;overflow:hidden;opacity:.5;transition:opacity .5s}.beams i{position:absolute;top:-6%;left:var(--x);width:34vmax;height:125%;margin-left:-17vmax;clip-path:polygon(49% 0,51% 0,100% 100%,0 100%);background:linear-gradient(var(--c),transparent 86%);transform-origin:50% 0;rotate:calc(var(--r) + var(--m,0)*1deg);animation:sw var(--d) ease-in-out infinite alternate}@keyframes sw{to{transform:rotate(var(--s))}}
+.cut .beams{opacity:1}
+.crowd{position:absolute;inset:auto 0 0;width:100%;height:34%;pointer-events:none}
+.frase{position:absolute;z-index:2;left:20px;right:20px;top:96px;text-align:center;color:var(--turq);font-size:clamp(1.9rem,8vw,2.8rem);pointer-events:none}
+.tk{position:absolute;left:50%;top:46%;width:min(104vw,74svh);margin-left:calc(min(104vw,74svh)*-.49);translate:0 -50%;rotate:-4deg;user-select:none;-webkit-user-select:none;transition:translate .8s cubic-bezier(.3,1.2,.4,1) .3s}.cut .tk{translate:11% -50%}
+.tk>svg{width:100%;height:auto;overflow:visible}
+#stub{cursor:grab;touch-action:none;outline:none}#stub:active{cursor:grabbing}#stub:focus-visible path{stroke:#FFBA08;stroke-width:6}.cut #stub path{stroke:none!important}
+.pie{position:absolute;z-index:3;inset:auto 0 0;padding:70px 0 36px;background:linear-gradient(transparent,rgba(0,1,15,.92) 60%);pointer-events:none}.pie .w{width:min(1200px,100% - 40px);margin:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.pie h1{margin:10px 0 0;font:800 clamp(2.9rem,13vw,4.4rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em}.pie p{margin-top:8px;font:600 15px/1.4 Poppins,sans-serif}
+.ir{pointer-events:auto;flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(28,18,48,.35);color:var(--ivory)}.ir svg{width:20px;animation:go 1.6s ease-in-out infinite}@keyframes go{50%{transform:translateX(5px)}}
+#otra{position:absolute;z-index:4;left:50%;top:67%;translate:-50% 0;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--turq);color:var(--noche);opacity:0;pointer-events:none;transition:opacity .4s .9s}#otra svg{width:24px}.cut #otra{opacity:1;pointer-events:auto}
+.flash{position:absolute;inset:0;background:var(--turq);opacity:0;pointer-events:none}.cut .flash{animation:fl .7s ease-out}@keyframes fl{0%{opacity:.85}100%{opacity:0}}
+@media(min-width:821px){.frase{left:max(24px,calc((100vw - 1200px)/2));right:auto;width:min(34vw,430px);top:42%;translate:0 -50%;text-align:left;font-size:clamp(2.4rem,4.2vw,4rem)}.tk{left:auto;right:max(24px,calc((100vw - 1240px)/2));margin:0;width:min(58vw,800px,104svh);top:43%}.cut .tk{translate:7% -50%}#otra{left:auto;right:max(24px,calc((100vw - 1200px)/2));top:auto;bottom:120px;translate:none}.pie{padding-bottom:44px}.pie h1{font-size:clamp(4rem,7vw,6.4rem)}}
+.ir svg{rotate:90deg}
+</style>
+<section class="p" data-transition-cover="puro-ticket" id="inicio" >
+ <div class="beams" id="beams" aria-hidden="true"></div>
+ <svg class="crowd" id="crowd" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="flash" aria-hidden="true"></div>
+ <p class="t frase" id="frase" aria-live="polite">Cortá con lo de antes.</p>
+ <div class="tk" id="tk"><svg viewBox="0 0 1000 440" role="group" aria-label="Entrada de Puro Ticket">
+   <defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#000228"/><stop offset=".25" stop-color="#01466f"/><stop offset=".5" stop-color="#01829a"/><stop offset=".78" stop-color="#01b6bf"/><stop offset="1" stop-color="#00ffec"/></linearGradient>
+   <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#00ffec"/><stop offset="1" stop-color="#00ffec" stop-opacity=".2"/></linearGradient>
+   <pattern id="gp" width="220" height="220" patternUnits="userSpaceOnUse"><image href="img/grano.webp" width="220" height="220"/></pattern>
+   <clipPath id="bc"><path id="bcp"/></clipPath><clipPath id="rev"><circle id="rc" cx="740" cy="220" r="0"/></clipPath></defs>
+   <g id="rays" fill="#00ffec" opacity="0"></g>
+   <path id="wedge" fill="url(#wg)"/>
+   <g clip-path="url(#bc)">
+    <g><rect width="760" height="440" fill="#043A8C"/><image href="img/logo-anterior.svg" x="80" y="140" width="590" height="89"/><text x="375" y="300" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="25">TICKETERA NACIONAL</text></g>
+    <g clip-path="url(#rev)"><rect width="760" height="440" fill="url(#dg)"/><rect width="760" height="440" fill="url(#gp)"/>
+     <use href="#lh" x="70" y="92" width="600" height="81"/>
+     <path d="M70 232H670" stroke="#FFBA08" stroke-width="3"/><use href="#es" x="352" y="214" width="36" height="36" fill="#FFBA08"/>
+     <g fill="#fff" font-family="Poppins,sans-serif" font-size="22"><text x="70" y="300" opacity=".85">Función</text><text x="300" y="300" opacity=".85">Lugar</text><text x="540" y="300" opacity=".85">Diseño</text></g>
+     <g fill="#fff" font-family="Geologica,sans-serif" font-weight="800" font-size="30"><text x="70" y="342">Marca nueva</text><text x="300" y="342">Concepción</text><text x="540" y="342">Reina</text></g></g>
+   </g>
+   <g id="stub" tabindex="0" role="button" aria-label="Cortar la entrada por el troquel" data-drag><path id="sp" fill="#043A8C"/><g pointer-events="none"><g fill="#fff" id="bar"></g><text transform="translate(830 220) rotate(-90)" text-anchor="middle" fill="#00ffec" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="38">ADMITE UNO</text></g></g>
+  </svg></div>
+ <button id="otra" aria-label="Volver a cortar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v5h5"/></svg></button>
+ <div class="pie"><div class="w"><div><span class="tag r">Cliente real</span><h1>Puro Ticket</h1><p>Ticketera · Rebranding y presentación</p></div><a class="ir" href="#pedido" aria-label="Avanzar al proyecto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div></div>
+</section>
+
+<style>
+/* inicio del proyecto: una entrada con tres talones que llega plegada y se abre */
+#pedido{--b:var(--turq);--i:var(--noche);padding:clamp(88px,8vw,112px) 0 clamp(80px,7vw,96px)}#pedido .in{--g:minmax(0,1fr);gap:clamp(26px,3.6vw,46px);justify-items:start}#pedido h2{max-width:12em}
+.tri{width:100%;display:grid;perspective:1500px;font-weight:500}
+.ta{--l:0px;--r:0px;--m1:radial-gradient(circle var(--l) at 50% 0,transparent 96%,#000) 0 0/22px 51% round no-repeat;--m2:radial-gradient(circle var(--r) at 50% 100%,transparent 96%,#000) 0 100%/22px 51% round no-repeat;display:flex;flex-direction:column;gap:10px;padding:30px 26px 32px;border-radius:20px;background:var(--f);color:var(--c,#fff);transform-origin:50% 0;-webkit-mask:var(--m1),var(--m2);mask:var(--m1),var(--m2)}
+.ta+.ta{--l:5.5px;margin-top:-1px}.ta:not(:last-child){--r:5.5px}
+.ta h3{text-wrap:balance;color:var(--h,var(--turq));font-size:clamp(1.8rem,3vw,2.6rem)}.ta p{max-width:30em}.ta p+p{font-weight:600}
+.ta1{--f:var(--noche)}.ta2{--f:var(--petro)}.ta3{--f:var(--ama);--c:var(--noche);--h:var(--noche)}
+.art{display:none}.ay{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.ay figcaption{margin-bottom:6px;font-size:15px;font-weight:600}.ay span{display:grid;place-items:center;height:74px;padding:0 14px;border-radius:12px 0 12px 0;background:#043A8C}.ay figure+figure span{background:var(--deg)}.ay img,.ay svg{width:100%;height:auto}
+.wa{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:14px 28px;border-radius:99px;background:var(--noche);color:#fff;font-weight:600;font-size:1.06rem;line-height:1.25;text-decoration:none;transition:background .25s}.wa:hover{background:var(--petro)}.wa svg{width:24px;flex:none;color:var(--turq)}
+.tri.pl .ta+.ta{transform:rotateX(-92deg)}.tri.ab .ta+.ta{transform:none;transition:transform .6s cubic-bezier(.3,1.25,.5,1) .15s}.tri.ab .ta3{transition-delay:.55s}
+@media(min-width:960px){.ta+.ta{margin:0 0 0 -1px}.ta{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:14px}.ta h3{font-size:clamp(1.7rem,2.5vw,2.2rem)}.tri{grid-template-rows:auto 1fr auto;row-gap:14px;grid-template-columns:1fr 1.12fr 1.12fr}.ta{--m1:radial-gradient(circle var(--l) at 0 50%,transparent 96%,#000) 0 0/51% 22px no-repeat round;--m2:radial-gradient(circle var(--r) at 100% 50%,transparent 96%,#000) 100% 0/51% 22px no-repeat round;padding:40px 36px 36px;gap:14px;transform-origin:0 50%}.art{display:block;margin-top:auto;padding-top:26px;height:100px}.art svg{height:100%;width:auto}.ay{margin-top:auto;padding-top:12px}.tri.pl .ta+.ta{transform:rotateY(92deg)}}
+</style>
+<section class="p" id="pedido" data-n="El proyecto"><div class="in"><h2>¿Sentís que tu imagen quedó vieja?</h2>
+<div class="tri" id="tri">
+<div class="ta ta1"><h3>Te presento a Puro&nbsp;Ticket</h3><p>Una ticketera de Concepción, Chile. Ya tenían una marca, pero querían verse más frescos y modernos.</p><div class="art" aria-hidden="true"><svg id="cb" viewBox="0 0 210 74" fill="#fff"></svg></div></div>
+<div class="ta ta2"><h3>Lo que hice</h3><p>Rediseñé el logo y la presentación con la que se muestran. Después seguí por mi cuenta, e imaginé cómo serían sus entradas, sus pulseras y sus credenciales.</p><div class="art" aria-hidden="true"><svg viewBox="0 0 617.25 423.02"><use href="#li"/></svg></div></div>
+<div class="ta ta3"><h3>Cómo quedó</h3><p>Antes, el logo cambiaba de una lámina a otra. Ahora es uno solo y se reconoce en todas. Al cliente le gustó.</p><div class="ay"><figure><figcaption>Antes</figcaption><span><img src="img/logo-anterior.svg" alt="Logo anterior de Puro Ticket" width="590" height="89"></span></figure><figure><figcaption>Ahora</figcaption><span><svg viewBox="0 0 1363.16 182.96" role="img" aria-label="Logo nuevo de Puro Ticket"><use href="#lh"/></svg></span></figure></div></div>
+</div>
+<a class="wa" href="https://wa.me/5493417836449?text=Hola%20Angi%2C%20vi%20Puro%20Ticket%20y%20quiero%20renovar%20mi%20marca.">Quiero renovar mi marca<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3a8.5 8.5 0 1 1 15.6-4.6Z"/><path d="M8.6 8.4c-.3 3.6 3.2 7 6.9 6.9l.7-1.8-2.1-1-1 .9c-1-.5-1.900-1.400-2.400-2.400l.9-1-.9-2.100Z" fill="currentColor" stroke="none"/></svg></a></div></section>
+
+<style>
+#logo{clip-path:inset(-11px 0 0);--b:var(--negro);--g:minmax(0,1.5fr) minmax(0,1fr)}
+.foco{--x:85%;--y:27%;position:relative;touch-action:pan-y;cursor:none;padding:clamp(20px,5svh,60px) 0}
+.foco .bx{position:relative;width:min(100%,92svh);margin:auto}
+.foco .lg{--a:#0d1733;--bb:#0d1733}.foco .on{position:absolute;inset:0;--a:#fff;--bb:var(--turq);-webkit-mask:radial-gradient(circle at var(--x) var(--y),#000 0 17%,transparent 24%);mask:radial-gradient(circle at var(--x) var(--y),#000 0 17%,transparent 24%)}
+.haz{position:absolute;left:0;top:-60svh;width:100%;height:calc(100% + 60svh);overflow:visible;pointer-events:none}
+.fx{min-height:clamp(170px,26svh,230px);margin-top:24px}.fx{padding-bottom:22px}.fx h3{color:var(--turq);font-size:clamp(1.6rem,3vw,2.5rem)}.fx p{margin-top:12px}
+@media(max-width:820px){.foco{margin-top:12px}.fx{min-height:200px;margin-top:18px}.foco .bx{width:100%}}
+</style>
+<section class="p uno" id="logo" data-n="Logo"><div class="in"><div class="c"><div class="foco" id="foco" data-drag><div class="bx"><svg class="haz" id="haz" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00ffec" stop-opacity=".5"/><stop offset="1" stop-color="#00ffec" stop-opacity=".1"/></linearGradient></defs><path fill="url(#hg)"/><ellipse fill="#01466f"/></svg><svg class="lg" viewBox="0 0 1275.97 746.93" role="img" aria-label="Logo de Puro Ticket"><use href="#lv"/></svg><svg class="lg on" viewBox="0 0 1275.97 746.93" aria-hidden="true"><use href="#lv"/></svg></div></div></div>
+<div class="c"><h2>Un logo con luz propia.</h2><div class="fx" id="fx" aria-live="polite"><h3></h3><p></p></div><div class="seg" id="fb"></div></div></div></section>
+
+<style>
+#formatos{--b:var(--deg);--g:minmax(0,1fr) minmax(0,1.5fr)}
+.caja{position:relative;height:clamp(300px,50svh,460px);width:100%}
+.rs{position:absolute;left:0;top:0;width:var(--w);height:var(--h);max-width:100%;max-height:100%;min-width:64px;min-height:64px;background:var(--noche);border-radius:clamp(10px,2vw,22px);display:grid;place-items:center;container-type:size;box-shadow:0 26px 50px rgba(0,2,40,.45)}
+.rs.an{transition:width .55s cubic-bezier(.3,1.3,.5,1),height .55s cubic-bezier(.3,1.3,.5,1)}
+.rs svg.lg{position:absolute;width:min(78cqw,78cqh*var(--ar));opacity:0;scale:.85;transition:opacity .25s,scale .35s}.rs svg.lg.v{opacity:1;scale:1}
+.asa{position:absolute;right:-16px;bottom:-16px;width:48px;height:48px;border-radius:50%;background:var(--ama);color:var(--noche);display:grid;place-items:center;touch-action:none;cursor:nwse-resize;box-shadow:0 6px 18px rgba(0,2,40,.4)}.asa svg{width:22px}
+#fdic{margin:22px 0 16px;min-height:3.2em}
+@media(max-width:820px){.caja{width:calc(100% - 16px)}#fdic{min-height:4.8em}}
+</style>
+<section class="p gr uno" id="formatos" data-n="Formatos"><div class="in"><div class="c"><h2>El logo se acomoda a cada lugar.</h2><p class="lead">El nombre completo entra cómodo en una marquesina, pero en una foto de perfil casi no se leería. Por eso el logo tiene tres versiones, y en cada lugar va la que mejor se lee.</p></div>
+<div class="c"><div class="caja" id="caja"><div class="rs" id="rs" style="--w:100%;--h:38%"><svg class="lg v" style="--ar:7.45" viewBox="0 0 1363.16 182.96" role="img" aria-label="Logo horizontal"><use href="#lh"/></svg><svg class="lg" style="--ar:1.71" viewBox="0 0 1275.97 746.93" role="img" aria-label="Logo vertical"><use href="#lv"/></svg><svg class="lg" style="--ar:1.46" viewBox="0 0 617.25 423.02" role="img" aria-label="Sello PT"><use href="#li"/></svg>
+<button class="asa" id="asa" data-drag aria-label="Cambiar el tamaño con las flechas"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V4h8M18 10v8h-8M4 4l14 14"/></svg></button></div></div>
+<p id="fdic" aria-live="polite"></p><div class="seg" id="fmb"></div></div></div></section>
+
+<style>
+#luces{padding-bottom:clamp(60px,8vw,110px);transition:background .4s,color .4s;padding-top:0;clip-path:inset(-11px 0 0)}
+#luces .in{display:flex;flex-direction:column;align-items:stretch;gap:0;height:100%;min-height:min(86svh,740px);width:min(1200px,100% - 44px)!important;margin:auto!important}
+.riel{position:relative;padding-top:74px;display:grid;grid-template-columns:repeat(6,1fr)}.riel::before{content:"";position:absolute;left:-50vw;right:-50vw;top:92px;height:18px;border-block:4px solid currentColor;background:repeating-linear-gradient(60deg,transparent 0 14px,currentColor 14px 17px);opacity:.5}
+.lam{position:relative;padding-top:28px;display:grid;justify-items:center;touch-action:manipulation}.lam svg{width:clamp(44px,7vw,84px);height:auto;overflow:visible;transition:transform .3s}.lam:hover svg{transform:rotate(-5deg)}
+.lam::after{content:"";position:absolute;top:calc(28px + clamp(44px,7vw,84px)*1.02);left:50%;width:min(56vw,620px);height:90svh;translate:-50% 0;clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);background:linear-gradient(var(--hz),transparent 80%);opacity:0;pointer-events:none;transition:opacity .3s}.lam[aria-pressed=true]::after{opacity:1}
+.lx{flex:1;position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:center;pointer-events:none}.lx>*{pointer-events:auto}
+.lx h2{margin-bottom:12px}.lx .lg{width:min(100%,58svh);margin:auto;transition:none}
+#cop{margin-top:18px;min-height:48px;padding:8px 20px;border-radius:12px 0 12px 0;border:2px solid currentColor;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:820px){.lx{grid-template-columns:minmax(0,1fr);gap:8px;align-content:center}.lx .lg{width:min(58%,26svh);order:-1;margin:46px auto 10px}.riel{padding-top:80px}.riel::before{top:96px}}
+</style>
+<section class="p" id="luces" data-n="Color"><div class="in"><div class="riel" id="riel"></div><div class="lx"><div><h2 id="ln"></h2><p id="ld" aria-live="polite"></p><button id="cop"></button></div><svg class="lg" viewBox="0 0 1275.97 746.93" role="img" aria-label="Logo sobre el color elegido"><use href="#lv"/></svg></div></div></section>
+
+<style>
+#letra{--b:var(--ama);--i:var(--noche)}
+.cam{display:grid;gap:14px;margin-top:clamp(14px,3svh,28px)}.cam label{display:grid;gap:4px}.cam label span{font-weight:500;font-size:15px}
+.cam input{width:100%;padding:8px 0;background:none;border:0;border-bottom:3px solid var(--noche);border-radius:0}.cam input:focus{outline:0;border-bottom-width:5px;padding-bottom:6px}
+#i1{font:800 clamp(1.7rem,3.4vw,2.8rem)/1.15 var(--tit)}#i2{font:500 clamp(1.05rem,1.5vw,1.3rem)/1.4 Poppins,sans-serif}
+#letra .seg{--on:var(--noche);--oi:#fff}
+.imp{position:relative;width:min(100%,400px);margin:auto}
+.bca{position:relative;z-index:2;height:54px;border-radius:16px;background:var(--noche);display:flex;align-items:center;justify-content:space-between;padding:0 20px;color:#fff;font-weight:500;font-size:15px}.bca::after{content:"";position:absolute;left:18px;right:18px;bottom:9px;height:5px;border-radius:9px;background:#000}.bca i{width:10px;height:10px;border-radius:50%;background:var(--turq)}
+.sal{overflow:hidden;height:clamp(380px,56svh,470px);margin:-12px 14px 0;padding-bottom:30px}
+.pap{height:100%;background:var(--deg);color:#fff;container-type:size;position:relative;-webkit-mask:radial-gradient(circle 9px at 50% 100%,transparent 95%,#000) 50% 100%/26px 100%;mask:radial-gradient(circle 9px at 50% 100%,transparent 95%,#000) 50% 100%/26px 100%}
+.pap>div{position:relative;height:100%;padding:9cqh 8cqw 8cqh;display:flex;flex-direction:column}.pap .lg{width:54cqw;flex:none}
+.pap .a{margin-top:auto;font-size:min(15cqw,13cqh);overflow-wrap:anywhere}.pap .b{margin-top:3cqh;font-size:max(14px,4.6cqw);line-height:1.35;overflow-wrap:anywhere}
+.pap .f{display:flex;justify-content:space-between;align-items:center;margin-top:5cqh;padding-top:4cqh;border-top:3px dashed rgba(255,255,255,.7);font-weight:600}.pap .f b{padding:4px 14px;background:var(--ama);color:var(--noche);border-radius:8px 0 8px 0}
+.pap.go{animation:pr 1.5s steps(14) both}@keyframes pr{from{transform:translateY(-101%)}}
+@media(max-width:820px){#prt{width:auto}}
+</style>
+<section class="p" id="letra" data-n="Letra"><div class="in"><div class="c"><h2>Letras que se leen desde la fila.</h2><p class="lead">Para el nombre del show va una letra ancha y pesada, de esas que leés aunque tengas diez personas adelante. Para el lugar, la fecha y el precio va Poppins, que es redonda y clara. Así, cada cosa se encuentra rápido.</p>
+<div class="cam"><label><span>El show, en la de títulos</span><input id="i1" maxlength="26" value="¡Una más!" autocomplete="off" spellcheck="false"></label><label><span>Los datos, en Poppins</span><input id="i2" maxlength="70" value="Sábado, 21 h. Campo, puerta 3." autocomplete="off" spellcheck="false"></label><div class="seg" id="tb"><button aria-pressed="true">General</button><button aria-pressed="false">VIP</button><button aria-pressed="false">Staff</button></div></div></div>
+<div class="c"><div class="imp" id="imp"><div class="bca"><span>Boletería</span><i></i></div><div class="sal"><div class="pap gr" id="pap"><div><svg class="lg" viewBox="0 0 1363.16 182.96" aria-hidden="true"><use href="#lh"/></svg><p class="t a" id="o1"></p><p class="b" id="o2"></p><p class="f"><span>Entrada de muestra</span><b id="o3">General</b></p></div></div></div></div><div class="seg" style="justify-content:center"><button id="prt">Imprimir</button></div></div></div></section>
+
+<style>
+#presentacion{--b:var(--petro);--g:minmax(0,1.75fr) minmax(0,1fr)}
+.pan{position:relative;width:min(100%,104svh);margin:auto;aspect-ratio:16/9;background:#000;border-radius:14px;box-shadow:0 0 0 10px var(--noche),0 34px 60px rgba(0,2,40,.55)}
+.pan img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:6px;transition:opacity .18s}.pan .aa{opacity:0}.ant .pan .aa{opacity:1}
+.pan::after{content:"";position:absolute;inset:0;border-radius:6px;background:var(--negro);opacity:0;pointer-events:none}.pan.ap::after{animation:ap .45s steps(5)}@keyframes ap{0%{opacity:1}30%{opacity:.2}50%{opacity:.9}100%{opacity:0}}
+.pan>.tag{position:absolute;z-index:2;left:14px;top:14px}
+.lla{display:flex;align-items:center;gap:16px;margin-top:22px;font-weight:600;font-size:1.1rem}.lla i{position:relative;width:92px;height:48px;border-radius:99px;background:var(--turq);transition:background .2s;flex:none}.lla i::after{content:"";position:absolute;width:38px;height:38px;border-radius:50%;background:var(--noche);top:5px;right:5px;transition:translate .25s}.ant .lla i{background:var(--graf)}.ant .lla i::after{translate:-44px 0;background:#fff}
+#pt{min-height:6.4em;margin-top:20px}.nu{display:flex;gap:6px;margin-top:18px}
+/* los números troquelados salen de su presentación */
+.nu button{flex:1;max-width:48px;height:52px;background:rgba(255,255,255,.18);font-weight:600;-webkit-mask:radial-gradient(circle 7px at 50% 0,transparent 95%,#000) 0 0/100% 51% no-repeat,radial-gradient(circle 7px at 50% 100%,transparent 95%,#000) 0 100%/100% 51% no-repeat;mask:radial-gradient(circle 7px at 50% 0,transparent 95%,#000) 0 0/100% 51% no-repeat,radial-gradient(circle 7px at 50% 100%,transparent 95%,#000) 0 100%/100% 51% no-repeat}.nu button[aria-pressed=true]{background:var(--ama);color:var(--noche)}
+@media(max-width:820px){.pan{width:100%;box-shadow:0 0 0 6px var(--noche)}#pt{min-height:4.8em}.nu{gap:4px;flex-wrap:nowrap}.nu button{flex:1;height:46px}}
+</style>
+<section class="p gr" id="presentacion" data-n="Presentación"><div class="in" id="pres"><div class="c"><div class="pan" id="pan"><span class="tag" id="pq"></span><img id="pn" loading="lazy" width="1200" height="675" alt=""><img class="aa" id="pa" loading="lazy" width="1200" height="675" alt=""></div></div>
+<div class="c"><h2>La misma información, otro show.</h2><button class="lla" id="lla" role="switch" aria-checked="true"><i></i><span id="llt"></span></button><p id="pt" aria-live="polite"></p><div class="nu" id="nu"></div></div></div></section>
+
+<style>
+/* álbum: cada foto es una entrada. Para cambiar un mockup, reemplazar img/foto-*.webp con el mismo nombre */
+#fotos{--b:#fff;--i:var(--noche);clip-path:inset(-11px 0 0)}#fotos h2{max-width:9em}
+.alb{width:min(1200px,100% - 44px);margin:clamp(32px,5vw,64px) auto 0;display:grid;gap:34px}
+.en{--sy:calc(var(--p,0)*var(--k,0px));position:relative;display:flex;flex-direction:column;width:100%;text-align:left;color:var(--ci);translate:0 var(--sy);transition:rotate .4s cubic-bezier(.3,1.4,.5,1);filter:drop-shadow(0 18px 24px rgba(0,2,40,.22));rotate:var(--g0,0deg)}.en:hover{rotate:0deg}
+.ft{display:block;overflow:hidden;border-radius:22px 22px 0 0;aspect-ratio:var(--ar,4/3);background:var(--noche)}.ft img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);scale:1.08;translate:0 calc(var(--p,0)*-3.5%)}
+.tl{position:relative;display:flex;align-items:center;gap:14px;padding:22px 26px 20px;background:var(--c);border-radius:0 0 22px 22px;transform-origin:0 0;font-size:1.5rem}.tl .st{width:26px;height:26px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:-6px;height:12px;background:radial-gradient(circle,#fff 0 5px,transparent 5.8px) 50% 0/20px 12px repeat-x}
+.en.ve .tl{animation:tl 1.1s cubic-bezier(.4,0,.3,1) .25s}@keyframes tl{35%{transform:rotate(4.5deg) translateY(5px)}60%{transform:rotate(-.8deg)}}
+.en.cor .tl{transform:translateY(120px) rotate(17deg);opacity:0;transition:transform .42s cubic-bezier(.5,0,.9,.6),opacity .42s}
+.en.v{--ar:4/5}.en:nth-child(1){--ar:16/10}.en:nth-child(5){--ar:7/5}.en:nth-child(7){--ar:16/9}.en:nth-child(odd){--g0:-1.2deg}.en:nth-child(even){--g0:1.2deg}
+@media(max-width:599px){.en:nth-child(odd){margin-left:-34px;width:calc(100% + 14px)}.en:nth-child(even){margin-left:20px;width:calc(100% + 14px)}.en:nth-child(odd) .ft{border-top-left-radius:0}.en:nth-child(odd) .tl{border-bottom-left-radius:0;padding-left:44px}}
+@media(min-width:600px){.alb{grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(20px,3vw,44px);align-items:start}.en:nth-child(1),.en:nth-child(5){grid-column:1/8}.en:nth-child(2),.en:nth-child(6){grid-column:8/13;margin-top:22%;--k:-46px}.en:nth-child(3){grid-column:1/6;--k:-30px}.en:nth-child(4){grid-column:6/13;margin-top:14%}.en:nth-child(7){grid-column:1/13;--g0:0deg;--ar:16/9;margin-top:10px}}
+@media(min-width:960px){/* en ancho, las apaisadas llevan el talón al costado */.en.h{flex-direction:row}.en.h .ft{flex:1;aspect-ratio:var(--ar,4/3);border-radius:22px 0 0 22px}.en.h .tl{flex:none;width:92px;padding:26px 0;flex-direction:column;justify-content:space-between;border-radius:0 22px 22px 0}.en.h .tl b{writing-mode:vertical-rl;rotate:180deg}.en.h .tl::before{left:-6px;right:auto;top:0;bottom:0;width:12px;height:auto;background:radial-gradient(circle,#fff 0 5px,transparent 5.8px) 0 50%/12px 20px repeat-y}}
+#lb{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none;width:max-content;color:#fff}#lb::backdrop{background:rgba(0,1,15,.9)}#lb img{max-width:94vw;max-height:88svh;width:auto;height:auto;border-radius:18px}#lb[open] img{animation:lb .45s cubic-bezier(.2,1.1,.3,1)}@keyframes lb{from{scale:.86;opacity:0}}
+#lb button{position:absolute;right:12px;top:12px;width:50px;height:50px;border-radius:50%;background:var(--turq);color:var(--noche);display:grid;place-items:center}#lb svg{width:22px}
+</style>
+<section class="p" id="fotos" data-n="En la calle"><div class="in" style="--g:minmax(0,1fr)"><div class="c"><h2>De la pantalla a la calle.</h2><p class="lead">Una marca así no vive solo en una presentación. Por eso la imaginé donde la verías de verdad: en la ruta, en la boletería, colgada del cuello y en tu mano, en pleno show.</p></div></div><div class="alb" id="alb"><button class="en h" style="--c:#00FFEC;--ci:#000228" data-s aria-label="Ver de cerca: la valla"><span class="ft"><img src="img/foto-valla.webp" alt="Valla publicitaria de un show con la identidad de Puro Ticket" width="1760" height="1100" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">La valla</b></span></button><button class="en v" style="--c:#FFBA08;--ci:#000228" data-s aria-label="Ver de cerca: el staff"><span class="ft"><img src="img/foto-staff.webp" alt="Credencial de staff colgada" width="1200" height="1500" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">El staff</b></span></button><button class="en v" style="--c:#000228;--ci:#fff" data-s aria-label="Ver de cerca: el artista"><span class="ft"><img src="img/foto-artista.webp" alt="Credencial de artista con su cinta" width="1200" height="1500" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">El artista</b></span></button><button class="en h" style="--c:#01466F;--ci:#fff" data-s aria-label="Ver de cerca: la boletería"><span class="ft"><img src="img/foto-boleteria.webp" alt="Boletería con el logo y los afiches de Puro Ticket" width="1760" height="1320" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">La boletería</b></span></button><button class="en h" style="--c:#000228;--ci:#fff" data-s aria-label="Ver de cerca: las entradas"><span class="ft"><img src="img/foto-tickets.webp" alt="Tres entradas de Puro Ticket apiladas" width="2100" height="1500" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">Las entradas</b></span></button><button class="en v" style="--c:#00FFEC;--ci:#000228" data-s aria-label="Ver de cerca: el show"><span class="ft"><img src="img/foto-concierto.webp" alt="Entrada de Puro Ticket en un concierto" width="1200" height="1500" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">El show</b></span></button><button class="en h" style="--c:#FFBA08;--ci:#000228" data-s aria-label="Ver de cerca: la serie"><span class="ft"><img src="img/foto-serie.webp" alt="Serie de entradas en los tres colores de la marca" width="2400" height="1350" loading="lazy"></span><span class="tl"><svg class="st" aria-hidden="true"><use href="#es"/></svg><b class="t">La serie</b></span></button></div></section>
+<dialog id="lb" aria-label="Foto ampliada"><img alt=""><button aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></dialog>
+
+<style>
+#acceso{--g:minmax(0,1fr) minmax(0,1.7fr);background:radial-gradient(80% 90% at 70% 110%,#01466f,var(--noche) 70%)}
+#acceso .seg{margin-top:22px}#ok{margin-top:20px;min-height:3.2em;font-weight:600;color:var(--turq)}
+#acceso{clip-path:inset(-11px 0 0)}.puer{--k:var(--turq);position:relative;height:clamp(350px,92vw,560px);width:min(100%,680px);margin:auto}
+.cel{position:absolute;z-index:3;left:5%;top:0;height:80%;max-width:46%;touch-action:pan-y;cursor:grab;padding:0;transform:translate(var(--dx,0),var(--dy,0)) rotate(var(--dr,-4deg))}.cel img{height:100%;width:auto;max-width:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 26px 26px rgba(0,1,15,.55))}.cel:active{cursor:grabbing}.cel.vu{transition:transform .5s cubic-bezier(.3,1.2,.5,1)}
+.lec{position:absolute;right:5%;top:6%;height:68%;aspect-ratio:.75}.lec>img{width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(0,1,15,.5))}
+.lec .v{position:absolute;left:10.5%;right:8.5%;top:8.5%;bottom:32%;border-radius:9% / 8%;overflow:hidden;display:grid;place-items:center;text-align:center;transition:background .15s}.lec .v::before{content:"";position:absolute;left:8%;right:8%;top:10%;height:3px;border-radius:9px;background:#ff3d52;box-shadow:0 0 14px #ff3d52;animation:sc 2s ease-in-out infinite alternate}@keyframes sc{to{top:88%}}
+.lec .v::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14),transparent 38%)}
+.lec .v span{position:relative;font:800 clamp(1.05rem,2.2vw,1.7rem)/1.1 var(--tit)}
+.pasa .lec .v{background:var(--k);color:var(--noche)}.pasa .lec .v::before{display:none}
+.pul{position:absolute;z-index:4;left:-2%;width:104%;bottom:0;opacity:0;translate:-60% 0;scale:.9;rotate:-2deg;transition:translate .7s cubic-bezier(.2,1.3,.4,1) .12s,scale .7s cubic-bezier(.2,1.3,.4,1) .12s,opacity .15s .12s;pointer-events:none}.pul img{width:100%;height:auto;filter:drop-shadow(0 18px 18px rgba(0,1,15,.6))}.pasa .pul{opacity:1;translate:0 0;scale:1}
+
+#cred{--b:var(--deg);--g:minmax(0,1fr) minmax(0,1fr)}
+#cred{--ch:min(86svh,780px)}.col{height:calc(var(--ch) - 110px)}#cred{clip-path:inset(-11px 0 0)}#cred .in{position:static}#cred .c+.c{position:relative;z-index:1}
+.crd{position:absolute;top:0;left:28%;height:var(--ch);aspect-ratio:384/1097;translate:-50% 0;transform-origin:50% 0;animation:col 4.5s ease-in-out infinite alternate}@keyframes col{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+.tar{display:block;width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.2,.4,1)}.tar[aria-pressed=true]{transform:rotateY(180deg)}.tar img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden}.tar .dor{transform:rotateY(180deg)}
+@media(max-width:820px){#cred{--ch:min(66svh,600px)}.col{height:calc(var(--ch) - 88px)}.crd{left:50%}}
+</style>
+<section class="p" id="acceso" data-n="Acceso"><div class="in"><div class="c"><h2>Un color para cada acceso.</h2><p class="lead">Cuando la puerta se llena, nadie tiene tiempo de ponerse a leer. Por eso cada entrada tiene su color: turquesa para general, amarillo para VIP y blanco para staff. Así se ve de lejos quién entra por dónde.</p><div class="seg" id="ac"><button aria-pressed="true">General</button><button aria-pressed="false">VIP</button><button aria-pressed="false">Staff</button></div><p id="ok" aria-live="polite"></p></div>
+<div class="c"><div class="puer" id="puer"><div class="lec"><img loading="lazy" decoding="async" src="img/lector.webp" alt=""><div class="v"><span id="lv2">Acercá la entrada</span></div></div><button class="cel" id="cel" data-drag aria-label="Pasar la entrada por el lector"><img id="ci" loading="lazy" decoding="async" src="img/celular-general.webp" alt=""></button><div class="pul" id="pul" aria-hidden="true"><img id="pi" loading="lazy" decoding="async" src="img/pulsera-general.webp" alt=""></div></div></div></div></section>
+<section class="p gr uno" id="cred"><div class="in"><div class="c"><div class="col"><div class="crd" id="crd"><button class="tar" id="tar" aria-pressed="false" aria-label="Dar vuelta la credencial"><img loading="lazy" decoding="async" src="img/cred-f.webp" alt="Credencial de staff"><img class="dor" loading="lazy" decoding="async" src="img/cred-b.webp" alt=""></button></div></div></div>
+<div class="c"><h2>Del otro lado de la valla.</h2><p class="lead">Esta es para quienes trabajan mientras el resto canta. Adelante lleva el logo vertical y atrás, el sello. El cargo va en letra gigante, porque es lo primero que tiene que leer quien controla la entrada.</p></div></div></section>
+
+<style>
+#salida{min-height:min(92svh,820px);display:flex;--b:var(--turq);--i:var(--noche);clip-path:inset(-11px 0 0)}.fin{width:min(1200px,100% - 44px);margin:auto;display:grid;gap:clamp(24px,6svh,56px);justify-items:start}
+.fin h2{font-size:clamp(2.8rem,min(8.6vw,15svh),8rem);max-width:9em}.fin .lg{--a:var(--noche);--bb:var(--noche);width:min(100%,520px)}.fin i{rotate:calc(var(--p,0)*60deg);position:absolute;right:-9vmin;bottom:-9vmin;width:62vmin;color:#fff;opacity:.55;animation:tw 7s ease-in-out infinite}.fin i svg{width:100%;height:auto}.fin>:not(i){position:relative}@keyframes tw{50%{transform:scale(.8) rotate(45deg)}}
+</style>
+<section class="p" id="salida" data-n="Salida"><div class="fin" data-s><i aria-hidden="true"><svg viewBox="0 0 140 140" fill="currentColor"><use href="#es"/></svg></i><h2>Nos vemos en la próxima función.</h2><svg class="lg" viewBox="0 0 1363.16 182.96" role="img" aria-label="Puro Ticket"><use href="#lh"/></svg></div></section>
+</main>
+
+<style>
+/* tablet vertical: letra más grande */
+@media(min-width:600px) and (max-width:820px){body{font-size:20px}h2{font-size:clamp(3.4rem,8.4vw,4.4rem)}.in{gap:48px}.lead,.fx p,#fdic{font-size:20px}.fx h3{font-size:2.2rem}.seg button,.cam label span,.idx a{font-size:17px}.nu button{height:58px;max-width:64px}.ta{padding:36px 40px}.ta p{font-size:21px}.ay span{height:104px;padding:0 28px}.lx .lg{width:56%}.fin h2{font-size:6rem}.pie p{font-size:19px}.puer{height:600px}.fx{min-height:170px}}
+</style>
+<div class="reina cierre" data-cierre="puro-ticket"></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const press=(l,e)=>l.forEach(b=>b.setAttribute('aria-pressed',b===e)),cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const seen=(el,f,t=.5)=>new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();f()}},{threshold:t}).observe(el);
+
+{const m=$('#mm');$('#ham').onclick=()=>m.showModal();$('#mmx').onclick=()=>m.close();$$('a',m).forEach(a=>a.addEventListener('click',()=>m.close()))}
+/* reserva el alto del texto más largo, para que nada salte al cambiar */
+const fija=(el,ts)=>{let w=0;const f=()=>{if(w===innerWidth)return;w=innerWidth;const k=el.innerHTML;el.style.minHeight=0;const h=Math.max(...ts.map(t=>{el.innerHTML=t;return el.offsetHeight}));el.innerHTML=k;el.style.minHeight=h+'px'};f();addEventListener('resize',f);document.fonts?.ready.then(()=>{w=0;f()})};
+/* cada bloque muestra solo cómo se usa; para cuando la persona lo toca */
+const demo=(el,f,ms,max=1e3)=>{if(calm)return;const z=el.closest('.p');let on=false,off=false,n=0,t;const go=()=>{clearTimeout(t);if(on&&!off&&n<max){f(n++);t=setTimeout(go,ms)}};['pointerdown','keydown','focusin'].forEach(e=>z.addEventListener(e,()=>{off=true;clearTimeout(t)},{once:true}));new IntersectionObserver(e=>{const w=on;on=e[0].isIntersecting;if(on&&!w){clearTimeout(t);t=setTimeout(go,900)}else if(!on)clearTimeout(t)},{threshold:.6}).observe(el)};
+
+/* ===== índice y scroll: siempre el scroll normal del navegador ===== */
+const ps=$$('main>.p'),idx=$('#idx'),end=$('.reina'),mv=$$('[data-s]');let cur=-1,tk0=0;
+const goTo=el=>el.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+const names=ps.filter(p=>p.dataset.n);idx.innerHTML=names.map(p=>`<a href="#${p.id}"><i></i>${p.dataset.n}</a>`).join('');const as=$$('a',idx);
+const upd=()=>{tk0=0;const H=innerHeight,m=H*.5;let k=0;names.forEach((p,i)=>{if(p.getBoundingClientRect().top<=m)k=i});idx.classList.toggle('off',names[0].getBoundingClientRect().top>m||end.getBoundingClientRect().top<H*.75);
+if(!calm)mv.map(e=>e.getBoundingClientRect()).forEach((b,i)=>{if(b.bottom>-200&&b.top<H+200)mv[i].style.setProperty('--p',cl((b.top+b.height/2-m)/(H*.5+b.height/2),-1,1).toFixed(3))});
+if(k===cur)return;cur=k;as.forEach((a,i)=>{i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(i<k)a.classList.add('v')});const a=as[k];idx.scrollTo({left:a.offsetLeft-idx.clientWidth/2+a.offsetWidth/2,behavior:calm?'auto':'smooth'})};
+const ask=()=>{tk0||=requestAnimationFrame(upd)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);upd();
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=$(a.getAttribute('href'));if(t){e.preventDefault();goTo(t)}});
+
+/* arrastrar: down/move/up con distancia */
+const drag=(el,{down,move,up})=>{let s=null;el.addEventListener('pointerdown',e=>{if(e.button)return;s={x:e.clientX,y:e.clientY,m:false};el.setPointerCapture(e.pointerId);down?.(e)});el.addEventListener('pointermove',e=>{if(!s)return;const dx=e.clientX-s.x,dy=e.clientY-s.y;if(Math.hypot(dx,dy)>5)s.m=true;move(dx,dy,e)});const u=e=>{if(!s)return;const m=s.m;s=null;up?.(m,e)};el.addEventListener('pointerup',u);el.addEventListener('pointercancel',u)};
+
+/* ===== portada: cortar la entrada ===== */
+{const sec=$('#inicio'),X=740,H=440,R=9,gap=40;
+/* luces y público */
+$('#beams').innerHTML=[[8,-22,'rgba(0,255,236,.42)',7,12],[26,-8,'rgba(1,130,154,.75)',9,-14],[44,6,'rgba(0,255,236,.3)',6,10],[60,-6,'rgba(255,186,8,.3)',10,-9],[77,10,'rgba(1,130,154,.75)',8,13],[93,24,'rgba(0,255,236,.42)',7,-12]].map(b=>`<i style="--x:${b[0]}%;--r:${-b[1]}deg;--c:${b[2]};--d:${b[3]}s;--s:${b[4]}deg"></i>`).join('');
+let sd=7;const rn=()=>(sd=sd*16807%2147483647)/2147483647;const row=(y,s,c,st,ph)=>{let o='';for(let x=-20;x<1640;x+=st*(.8+rn()*.4)){const h=y+rn()*26,k=s*(.88+rn()*.24);o+=`<ellipse cx="${x}" cy="${h}" rx="${k*.78}" ry="${k}"/><path d="M${x-k*2} 310C${x-k*2} ${h+k*1.4} ${x-k} ${h+k*.9} ${x} ${h+k*.9}S${x+k*2} ${h+k*1.4} ${x+k*2} 310Z"/>`;if(rn()<.42){const d=rn()<.5?-1:1,ax=x+d*k*1.5,t=h-k*(2.2+rn()*1.6);o+=`<path d="M${ax} ${h+k*2.4}L${ax+d*k*.5} ${t+k}L${ax+d*k*.25} ${t}" fill="none" stroke="${c}" stroke-width="${k*.52}" stroke-linecap="round" stroke-linejoin="round"/>`;if(ph&&rn()<.4)o+=`<rect x="${ax+d*k*.25-k*.32}" y="${t-k*1.2}" width="${k*.64}" height="${k*1.1}" rx="3" fill="#00ffec"/>`}}return`<g fill="${c}">${o}</g>`};
+$('#crowd').innerHTML=row(120,17,'#01305a',42,1)+row(165,23,'#001338',58,1)+row(222,31,'#00010f',80,0);
+/* forma del ticket */
+const ys=[];for(let y=40;y<H-20;y+=gap)ys.push(y);
+const edge=(dn,sw)=>(dn?ys:[...ys].reverse()).map(y=>`V${dn?y-R:y+R}A${R} ${R} 0 0 ${sw} ${X} ${dn?y+R:y-R}`).join('');
+$('#bcp').setAttribute('d',`M26 0H${X-20}A20 20 0 0 0 ${X} 20${edge(1,0)}V${H-20}A20 20 0 0 0 ${X-20} ${H}H26A26 26 0 0 1 0 ${H-26}V26A26 26 0 0 1 26 0Z`);
+$('#sp').setAttribute('d',`M${X+20} 0H974A26 26 0 0 1 1000 26V${H-26}A26 26 0 0 1 974 ${H}H${X+20}A20 20 0 0 0 ${X} ${H-20}${edge(0,0)}V20A20 20 0 0 0 ${X+20} 0Z`);
+let b='',bx=60;while(bx<380){const w=3+rn()*8;b+=`<rect x="872" y="${bx}" width="74" height="${w}"/>`;bx+=w+4+rn()*7}$('#bar').innerHTML=b;
+$('#rays').innerHTML=[-150,-90,-35,20,80,140].map((a,i)=>`<path opacity="${.5-i%2*.2}" d="M${X} 20L${X+a*3-34} -520L${X+a*3+34} -520Z"/>`).join('');
+const stub=$('#stub'),we=$('#wedge'),ry=$('#rays'),rc=$('#rc'),tk=$('#tk'),fr=$('#frase');let p=0,to=0,raf=0,done=false,dr=false;
+const draw=()=>{const a=p*26,r=a*Math.PI/180;stub.setAttribute('transform',`translate(${p*16} ${p*4}) rotate(${a} ${X} ${H})`);we.setAttribute('d',p>.01?`M${X-8} ${H}L${X-8} 20L${X+Math.sin(r)*420+p*16+6} ${H-Math.cos(r)*420}Z`:'');ry.setAttribute('opacity',p*.7)};
+const tick=()=>{raf=0;if(done)return;p+=(to-p)*(dr?.45:.16);draw();if(p>.93){cut();return}if(Math.abs(to-p)>.002)raf=requestAnimationFrame(tick);else{p=to;draw()}};
+const kick=()=>raf||=requestAnimationFrame(tick);
+const anim=(ms,f,e)=>{if(calm){f(1);e?.();return}const s=performance.now(),g=n=>{const u=cl((n-s)/ms,0,1);f(u);u<1?requestAnimationFrame(g):e?.()};requestAnimationFrame(g)};
+function cut(){done=true;sec.classList.add('cut');fr.textContent='Más fresca, más moderna.';we.setAttribute('d','');stub.setAttribute('tabindex','-1');
+ anim(1300,u=>{const a=26+u*150;stub.setAttribute('transform',`translate(${16+u*330} ${4-170*u+u*u*1500}) rotate(${a} ${X+130} 220)`);stub.setAttribute('opacity',u>.8?(1-u)*5:1);ry.setAttribute('opacity',(1-u)*.8)},()=>{stub.style.display='none'});
+ anim(900,u=>rc.setAttribute('r',860*(1-(1-u)**3)))}
+$('#otra').onclick=()=>{done=false;p=to=0;sec.classList.remove('cut');fr.textContent='Cortá con lo de antes.';stub.style.display='';stub.setAttribute('opacity',1);stub.setAttribute('tabindex','0');rc.setAttribute('r',0);draw()};
+drag(stub,{down(){dr=true},move(dx,dy){if(done)return;to=cl((dx*.9+dy*.7)/(tk.clientWidth*.2),0,1);kick()},up(m){dr=false;to=m?0:1;if(!done)kick()}});
+stub.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();to=1;kick()}});draw();
+demo(tk,()=>{if(dr||done)return;to=.34;kick();setTimeout(()=>{if(!dr&&!done&&to===.34){to=0;kick()}},650)},2600);
+sec.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!calm)$('#beams').style.setProperty('--m',-(e.clientX/innerWidth-.5)*16)})}
+
+/* ===== inicio: la entrada se despliega una sola vez ===== */
+{let q=3;const f=()=>(q=q*16807%2147483647)/2147483647;let b='',x=0;while(x<200){const w=3+f()*8;b+=`<rect x="${x}" width="${w}" height="74"/>`;x+=w+4+f()*6}$('#cb').innerHTML=b;
+const t=$('#tri');if(!calm){t.classList.add('pl');seen(t,()=>t.classList.replace('pl','ab'),.12)}}
+
+/* ===== reflector ===== */
+{const Z=[[85.3,26.5,'La O','La O es un destello.','Adentro le puse una estrella de cuatro puntas, como esos focos que en un show apuntan al público. Después la llevé a toda la marca: la vas a ver en las entradas, en las credenciales y también en esta página.'],[29,80,'El troquel','El ticket está entre la I y la C.','En el logo de antes, el ticket era un dibujito entre las dos palabras. Ahora está en el borde de la C, con las muescas que le quedan a una entrada cuando la cortás. Así, el ticket ya es parte del nombre.'],[8,86,'Las curvas','Las puntas se redondean.','La P, la U y la T terminan en una curva suave. Como son letras gruesas, esas curvas las hacen más amables. Y también hacen que PURO y TICKET se sientan parte de lo mismo.']];
+const f=$('#foco'),bx=$('.bx',f),hz=$('#haz'),fx=$('#fx');$('#fb').innerHTML=Z.map(z=>`<button>${z[2]}</button>`).join('');const bs=$$('#fb button');let x=50,y=50,gx=Z[0][0],gy=Z[0][1],raf=0,k=-1,used=false;
+const note=i=>{if(i===k)return;k=i;press(bs,bs[i]);$('h3',fx).textContent=Z[i][3];$('p',fx).textContent=Z[i][4]};
+const draw=()=>{f.style.setProperty('--x',x+'%');f.style.setProperty('--y',y+'%');const W=bx.clientWidth,H=bx.clientHeight,off=hz.clientHeight-H,r=W*.155,cx=x/100*W,cy=y/100*H+off,lx=W*.5;$('path',hz).setAttribute('d',`M${lx-10} 0L${lx+10} 0L${cx+r} ${cy}L${cx-r} ${cy}Z`);const e=$('ellipse',hz);e.setAttribute('cx',cx);e.setAttribute('cy',cy);e.setAttribute('rx',r);e.setAttribute('ry',r);e.setAttribute('opacity',.8)};
+const tick=()=>{raf=0;x+=(gx-x)*(calm?1:.14);y+=(gy-y)*(calm?1:.14);draw();let n=-1,m=17;Z.forEach((z,i)=>{const d=Math.hypot(x-z[0],(y-z[1])*.585);if(d<m){m=d;n=i}});if(n>=0)note(n);if(Math.hypot(gx-x,gy-y)>.1)kick()};const kick=()=>raf||=requestAnimationFrame(tick);
+const at=e=>{used=true;const b=bx.getBoundingClientRect();gx=cl((e.clientX-b.left)/b.width*100,-4,104);gy=cl((e.clientY-b.top)/b.height*100,-6,106);kick()};f.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||e.pressure)at(e)});f.addEventListener('pointerdown',e=>{f.setPointerCapture(e.pointerId);at(e)});
+bs.forEach((b,i)=>b.onclick=()=>{used=true;[gx,gy]=Z[i];note(i);kick()});note(0);fija(fx,Z.map(z=>`<h3>${z[3]}</h3><p>${z[4]}</p>`));new ResizeObserver(draw).observe(bx);kick();
+demo(f,n=>{if(used)return;[gx,gy]=[[60,60],...Z][(n+1)%4===0?0:(n+1)%4];kick()},2300)}
+
+/* ===== formatos ===== */
+{const bx=$('#caja'),r=$('#rs'),asa=$('#asa'),ls=$$('svg.lg',r),D=[['Marquesina','100%','38%','Horizontal. Va en los lugares anchos, como una marquesina, una pulsera o el encabezado de una web.'],['Afiche','62%','92%','Vertical. Una palabra va arriba de la otra, y así todo se ve más grande. Queda bien en afiches, credenciales y portadas.'],['Ícono','104px','104px','Sello. Quedan solo la P y la T, para los lugares chiquitos: la foto de perfil, el ícono de la app o la pestaña del navegador.']],bb=$('#fmb');bb.innerHTML=D.map(d=>`<button>${d[0]}</button>`).join('');const bs=$$('button',bb);
+const pick=()=>{const w=r.clientWidth,h=r.clientHeight,i=w<150||h<50?2:w/h>2.25?0:1;ls.forEach((l,j)=>l.classList.toggle('v',j===i));press(bs,bs[i]);const t=D[i][3];if($('#fdic').textContent!==t)$('#fdic').textContent=t};
+new ResizeObserver(pick).observe(r);fija($('#fdic'),D.map(d=>d[3]));const set=(w,h)=>{r.style.setProperty('--w',w);r.style.setProperty('--h',h)};
+const pre=i=>{r.classList.add('an');set(D[i][1],D[i][2])};bs.forEach((b,i)=>b.onclick=()=>pre(i));demo(bx,n=>pre([1,2,0][n%3]),1900);let W,H;const sz=(w,h)=>set(cl(w,64,bx.clientWidth)+'px',cl(h,64,bx.clientHeight)+'px');
+drag(asa,{down(){r.classList.remove('an');W=r.clientWidth;H=r.clientHeight},move(dx,dy){sz(W+dx,H+dy)}});
+asa.addEventListener('keydown',e=>{const d={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[e.key];if(!d)return;e.preventDefault();r.classList.remove('an');sz(r.clientWidth+d[0],r.clientHeight+d[1])})}
+
+/* ===== luces ===== */
+{const n='#000228',C=[['Azul noche','#000228','Es el fondo de todo. Pensalo como la sala a oscuras, justo antes de que empiece el show.','#fff','rgba(255,255,255,.16)'],['Petróleo','#01466F','Es el paso del medio, entre la oscuridad y la luz. Le da profundidad al azul noche, para que el fondo no se vea plano.','#fff','rgba(0,255,236,.28)'],['Turquesa','#00FFEC','Es la luz que se prende. Está en la palabra TICKET y en lo que quiero que mires primero.',n,'rgba(255,255,255,.85)'],['Amarillo','#FFBA08','Es el cartel encendido. En la presentación está en los títulos, los números y las líneas, porque sobre el azul se ve enseguida.',n,'rgba(255,255,255,.7)'],['Grafito','#373E46','Es el más tranquilo de todos. Está para acompañar, y deja que el turquesa se lleve la atención.','#fff','rgba(255,255,255,.22)'],['El degradé','','Va de la noche al turquesa, en diagonal y con un poco de grano, como la luz cuando atraviesa el humo de un recital. Es el fondo de toda la presentación.','#fff','rgba(0,255,236,.4)']],g='linear-gradient(135deg,#000228,#01466F 25%,#01829A 50%,#01B6BF 75%,#00FFEC)',r=$('#riel'),s=$('#luces'),cp=$('#cop'),lo=$('.lx .lg');let c=0,tm;
+r.innerHTML=C.map((q,i)=>`<button class="lam" aria-label="Encender ${q[0]}" style="--hz:${q[4]}"><svg viewBox="0 0 84 84"><path d="M36 0h12v14H36z" fill="currentColor"/><path d="M14 22q0-10 10-10h36q10 0 10 10l6 40H8z" fill="#10131f" stroke="currentColor" stroke-width="3"/><path d="M4 62h76l4 14H0z" fill="${q[1]||'#01B6BF'}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></button>`).join('');const bs=$$('button',r);
+const set=i=>{c=i;const q=C[i];press(bs,bs[i]);s.style.background=q[1]||g;s.style.color=q[3];$('#ln').textContent=q[0];$('#ld').textContent=q[2]+(q[1]?` RGB ${q[1].match(/\w\w/g).map(h=>parseInt(h,16)).join(' ')}.`:'');cp.textContent=q[1]?'Copiar '+q[1]:'Copiar el degradé';const d=q[3]===n;lo.style.setProperty('--a',d?n:'#fff');lo.style.setProperty('--bb',d?n:'#00FFEC');if(!q[1])lo.style.setProperty('--bb','#fff')};
+bs.forEach((b,i)=>b.onclick=()=>set(i));cp.onclick=async()=>{let k=true;try{await navigator.clipboard.writeText(C[c][1]||g)}catch{k=false}cp.textContent=k?'¡Copiado!':C[c][1]||'Copialo a mano';clearTimeout(tm);tm=setTimeout(()=>set(c),1400)};set(0);fija($('#ld'),C.map(q=>q[2]+(q[1]?' RGB 255 255 255.':'')));
+demo(r,n=>set((n+1)%6),3200)}
+
+/* ===== boletería ===== */
+{const a=$('#i1'),b=$('#i2'),p=$('#pap'),bs=$$('#tb button');const f=()=>{const t=a.value||'Tu show';$('#o1').textContent=t;$('#o2').textContent=b.value||'Tus datos';$('#o1').style.fontSize=t.length>15?'min(11cqw,10cqh)':''};a.oninput=b.oninput=f;f();
+const go=()=>{p.classList.remove('go');void p.offsetWidth;p.classList.add('go')};$('#prt').onclick=()=>{go();if(innerWidth<=820)$('#imp').scrollIntoView({behavior:calm?'auto':'smooth',block:'center'})};bs.forEach(x=>x.onclick=()=>{press(bs,x);$('#o3').textContent=x.textContent;go()});[a,b].forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter'){i.blur();$('#prt').click()}}));seen($('#imp'),go,.5);
+/* la frase se escribe sola */
+{const W=['¡Otra, otra!','Noche en vivo','¡Una más!'];let t;['focus','pointerdown'].forEach(e=>a.addEventListener(e,()=>clearInterval(t)));$('#letra').addEventListener('pointerdown',()=>clearInterval(t));demo(a,n=>{const w=W[n%3];let k=0;clearInterval(t);t=setInterval(()=>{a.value=w.slice(0,++k);f();if(k>=w.length)clearInterval(t)},75)},3200)}}
+
+/* ===== presentación: antes y ahora ===== */
+{const T=[['Portada','Antes era el nombre solo, sobre un fondo de ondas. Ahora la portada se enciende con el logo nuevo, y se sabe quién habla desde el primer segundo.'],['Beneficios','Los beneficios ahora van numerados con tickets, así la lista también habla de lo que hacen. Las fotos muestran un show, una cancha y los datos en una pantalla.'],['Gestión','El azul liso pasó a ser el degradé de la marca. Y si mirás la foto, vas a ver que tiene las mismas curvas que el logo.'],['Métricas','El número gigante se llevaba toda la atención. Lo achiqué para que lo primero que leas sea el beneficio.'],['Pagos','Había un montón de logos de tarjetas, uno al lado del otro. Los cambié por una sola escena, alguien pagando, que se entiende sin leer nada.'],['Infraestructura','En la lámina de antes, el texto se cortaba al final y la idea quedaba por la mitad. Ahora se lee completa.'],['Soporte','La foto de antes era oscura y mostraba el local. Como acá se habla del equipo que te ayuda, puse a personas conversando frente a una compu.'],['Liquidación','Era un párrafo largo y costaba encontrar lo importante. Lo ordené en dos ideas: cuándo cobrás y qué informe recibís.'],['Cierre','Antes, la última lámina mostraba solo los datos de contacto. Ahora primero te pregunta «¿Listos para comenzar?», y los datos vienen después.']],w=$('#pres'),pn=$('#pn'),pa=$('#pa'),pan=$('#pan'),l=$('#lla'),nu=$('#nu');nu.innerHTML=T.map((t,i)=>`<button aria-label="Lámina ${i+1}: ${t[0]}">${i+1}</button>`).join('');const bs=$$('button',nu);let i=0,on=true;
+const lab=()=>{l.setAttribute('aria-checked',on);w.classList.toggle('ant',!on);$('#llt').textContent=on?'Ahora':'Antes';$('#pq').textContent=on?'Ahora':'Antes'};
+const show=n=>{i=n;press(bs,bs[i]);pn.src=`img/ahora-${i+1}.webp`;pa.src=`img/antes-${i+1}.webp`;pn.alt=`Lámina nueva: ${T[i][0]}`;pa.alt=`Lámina anterior: ${T[i][0]}`;$('#pt').textContent=T[i][1]};
+const tog=()=>{on=!on;pan.classList.remove('ap');void pan.offsetWidth;pan.classList.add('ap');lab()};l.onclick=tog;pan.onclick=tog;pan.style.cursor='pointer';bs.forEach((b,k)=>b.onclick=()=>show(k));lab();show(0);fija($('#pt'),T.map(t=>t[1]));demo(pan,()=>tog(),2600,4)}
+
+/* ===== álbum: se corta el talón y la foto se abre ===== */
+{const d=$('#lb'),im=$('img',d);$$('#alb .en').forEach(b=>{seen(b,()=>b.classList.add('ve'),.45);b.onclick=()=>{b.classList.add('cor');setTimeout(()=>{const o=$('.ft img',b);im.src=o.src;im.alt=o.alt;d.showModal();setTimeout(()=>b.classList.remove('cor','ve'),300)},calm?0:330)}});d.onclick=e=>{if(e.target!==im)d.close()}}
+
+/* ===== acceso ===== */
+{const K=[['General','#00FFEC','Pasás al campo, con tu pulsera turquesa.'],['VIP','#FFBA08','Pasás al sector VIP, con tu pulsera amarilla.'],['Staff','#FFFFFF','Hoy te toca trabajar: entrás por atrás, con tu pulsera blanca.']],pu=$('#puer'),ce=$('#cel'),le=$('.lec',pu),bs=$$('#ac button');let k=0,ok=false,tm;
+const F=['general','vip','staff'];const precarga=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;precarga.disconnect();for(const n of F)for(const x of ['celular','pulsera'])new Image().src=`img/${x}-${n}.webp`},{rootMargin:'350px'});precarga.observe($('#puer'));
+const reset=()=>{ok=false;pu.classList.remove('pasa');$('#lv2').textContent='Acercá la entrada';$('#ok').textContent=''};
+const pass=()=>{if(ok)return;ok=true;pu.classList.add('pasa');$('#lv2').textContent='¡Adentro!';$('#ok').textContent=K[k][2]};
+const set=i=>{k=i;reset();press(bs,bs[i]);pu.style.setProperty('--k',K[i][1]);$('#ci').src=`img/celular-${F[i]}.webp`;$('#pi').src=`img/pulsera-${F[i]}.webp`};
+const mv=(x,y,r)=>{ce.style.setProperty('--dx',x+'px');ce.style.setProperty('--dy',y+'px');ce.style.setProperty('--dr',r+'deg')};const home=()=>{ce.classList.add('vu');mv(0,0,-4)};
+const auto=()=>{ce.classList.add('vu');mv(pu.clientWidth*.42,pu.clientHeight*.06,3);clearTimeout(tm);tm=setTimeout(()=>{pass();setTimeout(home,650)},480)};
+bs.forEach((b,i)=>b.onclick=()=>set(i));drag(ce,{down(){ce.classList.remove('vu')},move(dx,dy){if(ok&&Math.hypot(dx,dy)>8&&!ce._r){ce._r=1;reset()}mv(dx,dy,-4+dx/40);const a=ce.getBoundingClientRect(),b=le.getBoundingClientRect();if(a.left+a.width*.5>b.left&&a.top<b.bottom&&a.bottom>b.top)pass()},up(m){ce._r=0;m?home():(reset(),auto())}});ce.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reset();auto()}});set(0);demo(pu,n=>{set(n%3);auto()},3400);
+const t=$('#tar');t.onclick=()=>t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true');demo(t,()=>t.click(),2400,4)}
+}
+</script>
+</body>
+</html>
