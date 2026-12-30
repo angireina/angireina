@@ -5,6 +5,13 @@ El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.0
 
 ---
 
+## [2.1.0] - 2026-12-29
+
+### Añadido
+- Microsoft Clarity sin cookies, con aviso de privacidad y eventos de clic en WhatsApp y email
+
+---
+
 ## [2.0.0] - 2026-12-29
 
 ### Cambiado
