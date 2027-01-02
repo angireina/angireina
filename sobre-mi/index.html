@@ -535,8 +535,16 @@ a.cv-client:hover .cv-client__head strong { color: var(--cv-pear); }
 .cv-toolbox li:hover .cv-app { transform: translateY(-5px) rotate(-4deg); }
 }.cv-education {
 display: grid;
-grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+grid-template-columns: 1fr;
 gap: 20px 28px;
+}@media (min-width: 600px) {
+.cv-education { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.cv-education li { grid-column: span 3; }
+.cv-education li:last-child { grid-column: 1 / -1; }
+}@media (min-width: 960px) {
+.cv-education li { grid-column: span 2; }
+.cv-education li:nth-child(n + 4),
+.cv-education li:last-child { grid-column: span 3; }
 }.cv-education li {
 padding-top: 16px;
 border-top: 2px solid var(--cv-indigo);
@@ -720,8 +728,9 @@ cursor: var(--cur-texto);
       <section class="cv-section" aria-labelledby="cv-education">
         <h2 class="reveal" id="cv-education">Formación</h2>
         <ul class="cv-education" data-stagger="60">
-          <li class="reveal"><strong>Diseño Multimedial</strong>Da Vinci, 1 año cursado</li>
-          <li class="reveal"><strong>Diseño Gráfico</strong>ESD Rosario, 6 meses cursados</li>
+          <li class="reveal"><strong>Diseño Gráfico</strong>ESD Rosario, 2023 · 6 meses cursados</li>
+          <li class="reveal"><strong>Diseño Multimedial</strong>Da Vinci, 2022 · 1 año cursado</li>
+          <li class="reveal"><strong>Diseño Gráfico y Comunicación Visual</strong>UAI, 2021 · 6 meses cursados</li>
           <li class="reveal"><strong>Autodidacta</strong>Video, community y redes</li>
           <li class="reveal"><strong>Idiomas</strong>Español nativo, inglés básico</li>
         </ul>

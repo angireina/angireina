@@ -333,8 +333,21 @@
 /* Formación */
 .cv-education {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  grid-template-columns: 1fr;
   gap: 20px 28px;
+}
+
+/* 5 ítems sin huecos: de a dos con Idiomas a lo ancho; en escritorio, 3 estudios arriba y 2 abajo */
+@media (min-width: 600px) {
+  .cv-education { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cv-education li { grid-column: span 3; }
+  .cv-education li:last-child { grid-column: 1 / -1; }
+}
+
+@media (min-width: 960px) {
+  .cv-education li { grid-column: span 2; }
+  .cv-education li:nth-child(n + 4),
+  .cv-education li:last-child { grid-column: span 3; }
 }
 
 .cv-education li {
